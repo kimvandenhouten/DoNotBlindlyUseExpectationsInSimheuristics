@@ -1,3 +1,5 @@
+import random
+
 import numpy as np
 import vrplib
 from scipy.stats import geom, poisson
@@ -146,3 +148,20 @@ class CVRPProblem(Problem):
         objective = distance_costs + penalty_costs
 
         return objective
+
+    def random_solution(self):
+        "Triggering a new random solution"
+        num_items = self.num_customers
+        num_groups = random.randint(1, round(num_items / 2))  # Randomly choose the number of groups (routes)
+        values = list(range(1, num_items))
+        random.shuffle(values)
+
+        # Start by giving every group one item
+        solution = [[values[i]] for i in range(num_groups)]
+
+        # Randomly assign all remaining items
+        for value in values[num_groups:]:
+            group = random.randrange(num_groups)
+            solution[group].append(value)
+
+        return solution

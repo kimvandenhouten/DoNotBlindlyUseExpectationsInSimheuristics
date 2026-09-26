@@ -70,6 +70,8 @@ class PFSPSolver(Solver):
             def solution(self):
                 return self.schedule
 
+        self.Solution = Solution
+
         def all_insert_cost(schedule: List[int], job: int) -> List[Tuple[int, float]]:
             """
             Computes all partial makespans when inserting a job in the schedule.
@@ -210,6 +212,12 @@ class PFSPSolver(Solver):
         self.accept = accept
 
         super(PFSPSolver, self).__init__(config, self.init, self.best, self.current)
+
+    def restart(self, schedule):
+        self.current = self.Solution(schedule)
+        self.best = self.Solution(schedule)
+
+        self.accept = SimulatedAnnealing(**self.config["accept_kwargs"])
 
     def run_solver_fixed_budget(self, epochs):
         stop = MaxIterations(epochs)

@@ -28,3 +28,6 @@ class Problem:
 
     def set_deterministic_representation(self, mode: str, p: float):
         raise NotImplementedError("Subclasses should implement this!")
+
+    def random_solution(self):
+        raise NotImplementedError("Subclasses should implement this!")

@@ -83,6 +83,10 @@ level = "INFO"
 # Module names containing dots must be fully enclosed in quotes.
 level = "WARNING"
 
+[tool.logging.loggers."src.solvers.ALNS"]
+# Module names containing dots must be fully enclosed in quotes.
+level = "WARNING"
+
 [tool.logging.loggers."problems.scvrp.simulator_cvrp"]
 # Module names containing dots must be fully enclosed in quotes.
 level = "WARNING"

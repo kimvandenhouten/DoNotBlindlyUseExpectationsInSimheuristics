@@ -75,6 +75,8 @@ class CVRPSolver(Solver):
             def solution(self):
                 return self.routes
 
+        self.Solution = Solution
+
         def excessive_demand(route):
             excessive_demand = max(problem.demand[route].sum() - problem.capacity, 0)
             return excessive_demand
@@ -234,6 +236,14 @@ class CVRPSolver(Solver):
         self.accept = accept
 
         super(CVRPSolver, self).__init__(config, self.init, self.best, self.current)
+
+    def restart(self, routes):
+        solution = self.Solution(routes)
+
+        self.current = solution
+        self.best = solution.copy()
+
+        self.accept = SimulatedAnnealing(**self.config["accept_kwargs"])
 
     def run_solver_fixed_budget(self, epochs):
         stop = MaxIterations(epochs)

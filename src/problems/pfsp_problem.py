@@ -1,3 +1,5 @@
+import random
+
 import numpy as np
 from scipy.stats import geom, poisson
 
@@ -142,3 +144,14 @@ class PFSPTardinessProblem(Problem):
             return np.max(lateness)
 
         return compute_tardiness()
+
+    def random_solution(self):
+        """
+        Generate a random feasible PFSP solution.
+
+        A feasible PFSP solution is a permutation of all jobs.
+        """
+        solution = list(range(self.n_jobs))
+        random.shuffle(solution)
+
+        return solution
