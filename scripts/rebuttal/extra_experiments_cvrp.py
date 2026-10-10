@@ -30,8 +30,8 @@ eta = 50
 for seed in [20, 30, 2210, 98, 32]:
     for instance_name in ["CMT1", "CMT2"]:
         instance_location = f"data/{instance_name}.vrp"
-        for var_factor in [0.5, 1]:
-            for beta in [50000]:
+        for var_factor in [0.001]:
+            for beta in [500000, 100000, 150000, 200000]:
                 method = "random_restart"
                 strategy = "mean"
                 config = config_base
@@ -45,7 +45,7 @@ for seed in [20, 30, 2210, 98, 32]:
                 config["eta"] = eta
                 config["beta"] = beta
                 config["method"] = method
-                config["strategy"] = "mean"
+
                 if strategy == "adaptive" or strategy == "quantile":
                     config["strategies"] = ["mean"]
                 else:

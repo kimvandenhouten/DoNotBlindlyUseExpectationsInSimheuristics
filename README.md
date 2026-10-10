@@ -39,3 +39,7 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 `uv run python -m scripts.rebuttal.extra_experiments_cvrp`
 
 `uv run python -m scripts.rebuttal.extra_experiments_pfsp`
+
+`uv run python -m scripts.rebuttal.extra_skewness_experiments_cvrp`
+
+`uv run python -m scripts.rebuttal.extra_skewness_experiments_pfsp`

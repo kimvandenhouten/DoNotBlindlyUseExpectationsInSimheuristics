@@ -27,11 +27,11 @@ eta = 50
 
 
 # Run experiments
-for seed in [20, 30, 2210, 98, 32]:
+for seed in [20, 30, 2210]:
     for instance_name in ["tai50_20_1_deadlines", "tai50_20_8_deadlines"]:
         instance_location = f"data/{instance_name}.txt"
-        for var_factor in [0.5, 1]:
-            for beta in [50000]:
+        for var_factor in [0.001]:
+            for beta in [50000, 100000, 150000, 200000]:
                 method = "random_restart"
                 strategy = "mean"
                 config = config_base
@@ -44,7 +44,7 @@ for seed in [20, 30, 2210, 98, 32]:
                 config["eta"] = eta
                 config["beta"] = beta
                 config["method"] = method
-                config["strategy"] = "mean"
+                config["strategy"] = strategy
                 if strategy == "adaptive" or strategy == "quantile":
                     config["strategies"] = ["mean"]
                 else:

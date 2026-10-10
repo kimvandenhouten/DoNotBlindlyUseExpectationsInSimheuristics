@@ -33,8 +33,8 @@ eta = 50
 for seed in [20, 30, 2210, 98, 32]:
     for instance_name in ["CMT1", "CMT2"]:
         instance_location = f"data/{instance_name}.vrp"
-        for var_factor in [0.001, 0.5, 1]:
-            for beta in [50000, 100000, 150000, 200000]:
+        for var_factor in [0.5, 1]:
+            for beta in [5000, 100000]:
                 strategy: Union[str, object]
                 method: Union[str, object]
                 for strategy in ["quantile", "adaptive", "mean", "dcop", "standard", 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]:
