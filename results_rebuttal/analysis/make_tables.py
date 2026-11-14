@@ -1,0 +1,126 @@
+"""
+Writes every results table of the paper as a LaTeX tabular, one .tex file per table, for use with \\input in the manuscript.
+
+Costs are min-max normalized within each (instance, seed, noise level) group over all methods in the table, so 0 is the
+best and 1 the worst cost found for that group.
+
+Usage: python results_rebuttal/analysis/make_tables.py --results-dir results_rebuttal/results_paper --out-dir tables
+"""
+
+import argparse
+import os
+from itertools import combinations
+from typing import Dict, List, Optional
+
+import numpy as np
+import pandas as pd
+import scipy.stats as stats
+
+SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30]}
+BETAS = [50000, 100000, 150000, 200000]
+SINGLE_STRATEGIES = ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1"]
+QUANTILE_METHODS = ["adaptive", "quantile"]
+BASELINES = ["dcop", "mean", "restart", "standard"]
+METHODS = sorted(QUANTILE_METHODS + BASELINES)
+MACROS = {s: f"\\{s}" for s in METHODS}
+
+
+def load(results_dir: str, file: str, problem: str, noise_levels: List[float]) -> pd.DataFrame:
+    df = pd.read_csv(os.path.join(results_dir, f"{file}_{problem}.csv"), index_col=0)
+    df["strategy"] = df["strategy"].astype(str)
+    df.loc[df["method"] == "random_restart", "strategy"] = "restart"
+    return df[df["seed"].isin(SEEDS[problem]) & df["var_factor"].isin(noise_levels) & df["beta"].isin(BETAS)]
+
+
+def normalize(df: pd.DataFrame, strategies: List[str]) -> pd.DataFrame:
+    df = df[df["strategy"].isin(strategies)].copy()
+    groups = df.groupby(["instance", "seed", "var_factor"])["best_scop"]
+    df["normalized"] = (df["best_scop"] - groups.transform("min")) / (groups.transform("max") - groups.transform("min"))
+    return df
+
+
+def mean_with_ci(values: pd.Series) -> str:
+    mean, n = values.mean(), len(values)
+    half_width = stats.t.ppf(0.975, n - 1) * values.std() / np.sqrt(n)
+    return f"{mean:.2f} [{mean - half_width:.2f}, {mean + half_width:.2f}]"
+
+
+def main_table(df: pd.DataFrame) -> str:
+    cells = df.groupby(["strategy", "beta"])["normalized"].apply(mean_with_ci)
+    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{beta}}}" for beta in BETAS) + " \\\\"
+
+    def rows(strategies: List[str]) -> List[str]:
+        return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in BETAS]) + " \\\\" for s in strategies]
+
+    lines = ["\\begin{tabular}{lllll}", "\\toprule", header, "\\midrule"]
+    for title, strategies in [
+        ("quantile methods", QUANTILE_METHODS),
+        ("single strategies", SINGLE_STRATEGIES),
+        ("baseline methods", BASELINES),
+    ]:
+        lines += [f"\\multicolumn{{5}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
+        lines[-1] += "" if title == "baseline methods" else " \\hline"
+    return "\n".join(lines + ["\\bottomrule", "\\end{tabular}"]) + "\n"
+
+
+def test_table(df: pd.DataFrame, alpha: float = 0.05) -> str:
+    """Paired t-tests of the quantile methods against each other and the baselines, pooled over budgets and noise levels.
+    Significance (*) uses a Sidak correction for the number of tests in the table."""
+    keys = ["instance", "seed", "var_factor", "beta"]
+    pairs = [(a, b) for a, b in combinations(METHODS, 2) if a in QUANTILE_METHODS or b in QUANTILE_METHODS]
+    corrected_alpha = 1 - (1 - alpha) ** (1 / len(pairs))
+    lines = ["\\begin{tabular}{lrr}", "\\hline", "\\textbf{Strategy Pair} & \\textbf{t-stat.} & \\textbf{p} \\\\ \\hline"]
+    for a, b in pairs:
+        paired = df[df["strategy"] == a].merge(df[df["strategy"] == b], on=keys, suffixes=("_a", "_b"))
+        t_stat, p_value = stats.ttest_rel(paired["normalized_a"], paired["normalized_b"])
+        p_text = "<0.001" if p_value < 0.001 else f"{p_value:.3f}"
+        mark = "*" if p_value < corrected_alpha else ""
+        lines.append(f"{MACROS[a]} \\ vs {MACROS[b]} & {t_stat:.3f} & {p_text}{mark} \\\\")
+    return "\n".join(lines + ["\\hline", "\\end{tabular}"]) + "\n"
+
+
+def costs_table(df: pd.DataFrame, noise_levels: List[float], noise_label: Optional[Dict[float, str]] = None) -> str:
+    """Mean normalized cost per method and budget, one block of columns per noise level. Missing cells are shown as --."""
+    means = df.groupby(["strategy", "var_factor", "beta"])["normalized"].mean()
+    columns = [(noise, beta) for noise in noise_levels for beta in BETAS]
+    budget_header = " & ".join(f"\\textbf{{{beta // 1000}}}" for beta in BETAS)
+    lines = ["\\begin{tabular}{l" + "|rrrr" * len(noise_levels) + "}" if noise_label else "\\begin{tabular}{lrrrr}", "\\hline"]
+    if noise_label:
+        blocks = [f"\\multicolumn{{4}}{{|c}}{{\\textbf{{{noise_label[noise]}}}}}" for noise in noise_levels]
+        lines.append(" & " + " & ".join(blocks) + " \\\\ \\hline")
+    lines.append("\\textbf{$\\beta$ (in thousands)} & " + " & ".join([budget_header] * len(noise_levels)) + " \\\\ \\hline")
+    for s in METHODS:
+        cells = [f"{means[s, noise, beta]:.2f}" if (s, noise, beta) in means.index else "--" for noise, beta in columns]
+        lines.append(" & ".join([MACROS[s]] + cells) + " \\\\")
+    return "\n".join(lines + ["\\hline", "\\end{tabular}"]) + "\n"
+
+
+def make_tables(results_dir: str) -> Dict[str, str]:
+    tables = {}
+    noise_label = {0.001: "$\\epsilon=0.001$", 0.5: "$\\epsilon=0.5$", 1.0: "$\\epsilon=1$"}
+    for problem in ["cvrp", "pfsp"]:
+        main = load(results_dir, "main_experiments", problem, [0.5, 1])
+        main_normalized = normalize(main, METHODS + SINGLE_STRATEGIES)
+        tables[f"main_{problem}"] = main_table(main_normalized)
+        tables[f"stat_{problem}"] = test_table(main_normalized)
+
+        low_variance = load(results_dir, "experiments_low_variance", problem, [0.001])
+        variance = normalize(pd.concat([low_variance, main]), METHODS)
+        tables[f"effect_variances_{problem}"] = costs_table(variance, [0.001, 0.5, 1.0], noise_label)
+
+        skewed = normalize(load(results_dir, "experiments_skewed", problem, [0.1]), METHODS)
+        tables[f"skewness_{problem}_0.1"] = costs_table(skewed, [0.1])
+    return tables
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--results-dir", default="results_rebuttal/results_paper")
+    parser.add_argument("--out-dir", default="tables")
+    args = parser.parse_args()
+
+    os.makedirs(args.out_dir, exist_ok=True)
+    for name, table in make_tables(args.results_dir).items():
+        with open(os.path.join(args.out_dir, f"{name}.tex"), "w") as f:
+            f.write(table)
+        print(f"Wrote {os.path.join(args.out_dir, name)}.tex")
