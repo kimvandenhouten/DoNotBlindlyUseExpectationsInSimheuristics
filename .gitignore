@@ -351,3 +351,8 @@ Temporary Items
 
 # End of https://www.toptal.com/developers/gitignore/api/macos
 results/
+
+# Output of scripts/rebuttal/run_experiments.py
+runs/
+results_new/
+slurm-*.out

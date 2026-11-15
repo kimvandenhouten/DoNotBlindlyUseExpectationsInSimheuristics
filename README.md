@@ -118,3 +118,19 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 `uv run python -m scripts.rebuttal.extra_skewness_experiments_cvrp`
 
 `uv run python -m scripts.rebuttal.extra_skewness_experiments_pfsp`
+
+## Running the experiments in parallel
+
+`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) in parallel, with one result file per run, and merges these into the result CSVs. It gives the same results as the scripts above. Results identical to the published ones require numpy without AVX-512:
+
+`export NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"`
+
+`uv run python -m scripts.rebuttal.run_experiments run --experiment main_pfsp --workers 8`
+
+`uv run python -m scripts.rebuttal.run_experiments merge --experiment main_pfsp`
+
+`uv run python -m scripts.rebuttal.run_experiments compare --experiment main_pfsp`
+
+`uv run python results_rebuttal/analysis/make_tables.py --results-dir results_new --out-dir tables_new`
+
+See [docs/snellius.md](docs/snellius.md) for running them on the Snellius cluster with Slurm.
