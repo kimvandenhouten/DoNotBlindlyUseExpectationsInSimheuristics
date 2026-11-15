@@ -5,19 +5,29 @@ The run grids and configurations are those behind the results tables of the pape
 skewness, each including restart). Each run is seeded through its own configuration, so results do not depend on the
 order or the number of parallel workers.
 
+Every set of runs gets a label (for instance the phase of the revision it belongs to), which keeps the run files, merged
+results and logs of different code versions apart: runs/<label>/, results_new/<label>/ and logs/<label>/.
+
 Usage:
-    python -m scripts.rebuttal.run_experiments run --experiment main_cvrp --out-dir runs --workers 8
-    python -m scripts.rebuttal.run_experiments merge --experiment main_cvrp --out-dir runs --results-dir results_new
-    python -m scripts.rebuttal.run_experiments compare --experiment main_cvrp --results-dir results_new \
-        --reference-dir results_rebuttal/results_paper
+    python -m scripts.rebuttal.run_experiments run --label test --experiment main_cvrp --workers 8
+    python -m scripts.rebuttal.run_experiments status --label test
+    python -m scripts.rebuttal.run_experiments merge --label test --experiment main_cvrp
+    python -m scripts.rebuttal.run_experiments compare --label test --experiment main_cvrp
 
 For results identical to the published ones, numpy must not use AVX-512 (see README):
     NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"
 """
 
 import argparse
+import contextlib
 import copy
+import logging
 import os
+import re
+import shutil
+import socket
+import subprocess
+import sys
 import time
 from multiprocessing import Pool
 from typing import Dict, List, Tuple, Union
@@ -122,20 +132,12 @@ def build_config(run: dict) -> Tuple[dict, str]:
     return config, method
 
 
-def execute(run: dict, out_dir: str) -> str:
-    path = os.path.join(out_dir, run["experiment"], f"{run_name(run)}.csv")
+def execute(run: dict, run_dir: str, provenance: Dict[str, str]) -> str:
+    path = os.path.join(run_dir, run["experiment"], f"{run_name(run)}.csv")
     if os.path.exists(path):
         return f"skipped {path}"
 
     config, method = build_config(run)
-    problem: Union[CVRPProblem, PFSPTardinessProblem]
-    solver: Union[CVRPSolver, PFSPSolver]
-    if config["problem"] == "cvrp":
-        problem = CVRPProblem(config)
-        solver = CVRPSolver(problem, config)
-    else:
-        problem = PFSPTardinessProblem(config)
-        solver = PFSPSolver(problem, config)
     runner_class = {
         "adaptive": AdaptiveSimHeuristic,
         "dcop": DCOPSimHeuristic,
@@ -143,8 +145,19 @@ def execute(run: dict, out_dir: str) -> str:
         "random_restart": RandomRestartSimHeuristic,
     }[method]
 
-    start = time.time()
-    result = runner_class(problem, solver, config).run()
+    # The methods log (partly at level WARNING) and print every iteration; keep only errors and the progress lines of the runner
+    logging.disable(logging.WARNING)
+    with open(os.devnull, "w") as devnull, contextlib.redirect_stdout(devnull):
+        problem: Union[CVRPProblem, PFSPTardinessProblem]
+        solver: Union[CVRPSolver, PFSPSolver]
+        if config["problem"] == "cvrp":
+            problem = CVRPProblem(config)
+            solver = CVRPSolver(problem, config)
+        else:
+            problem = PFSPTardinessProblem(config)
+            solver = PFSPSolver(problem, config)
+        start = time.time()
+        result = runner_class(problem, solver, config).run()
     best_scop = result[1] if method == "dcop" else result
     row = {
         "beta": run["beta"],
@@ -157,6 +170,10 @@ def execute(run: dict, out_dir: str) -> str:
         "var_factor": run["var_factor"],
         "method": method,
         "strategy": "mean" if method == "random_restart" else run["strategy"],
+        # Provenance of the run: label, git commit and Slurm job (see the task log), node and finishing time
+        **provenance,
+        "host": socket.gethostname(),
+        "finished_at": time.strftime("%Y-%m-%d %H:%M:%S"),
     }
 
     # Write to a temporary file first, so that an interrupted run never leaves an incomplete result file
@@ -166,19 +183,74 @@ def execute(run: dict, out_dir: str) -> str:
     return f"wrote {path} ({row['time']:.0f} s)"
 
 
-def _execute(arguments: Tuple[dict, str]) -> str:
+def _execute(arguments: Tuple[dict, str, Dict[str, str]]) -> str:
     return execute(*arguments)
 
 
+def code_version() -> Tuple[str, bool]:
+    """Returns the current git commit and whether the tracked files are unchanged since that commit."""
+    try:
+        commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        changes = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], capture_output=True, text=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown", False
+    return commit, not changes.stdout.strip()
+
+
+def finished_runs(run_dir: str, experiment: str) -> List[str]:
+    folder = os.path.join(run_dir, experiment)
+    if not os.path.isdir(folder):
+        return []
+    names = {run_name(r) for r in runs(experiment)}
+    return sorted(f[: -len(".csv")] for f in os.listdir(folder) if f.endswith(".csv") and f[: -len(".csv")] in names)
+
+
 def run_experiment(args: argparse.Namespace):
-    if not os.environ.get("NPY_DISABLE_CPU_FEATURES"):
-        print("Warning: NPY_DISABLE_CPU_FEATURES is not set; results may differ from the published ones on AVX-512 CPUs.")
     selected = [r for r in runs(args.experiment) if not args.betas or r["beta"] in args.betas]
     # Longest runs first for a balanced load; task k of n takes every n-th run
     selected = sorted(selected, key=lambda r: -r["beta"])[args.task_id :: args.num_tasks]
-    with Pool(args.workers) as pool:
-        for message in pool.imap_unordered(_execute, [(r, args.out_dir) for r in selected]):
-            print(message, flush=True)
+
+    job = os.environ.get("SLURM_ARRAY_JOB_ID", os.environ.get("SLURM_JOB_ID", "local"))
+    commit, clean = code_version()
+    # On the cluster, every result must belong to a commit, so that it can be traced back to the code that produced it
+    if not clean and job != "local":
+        sys.exit(f"The code ({commit}) has uncommitted changes or is not a git checkout. Commit and push it before running on the cluster.")
+
+    # One log per task, named after its start time, next to the printed output (the Slurm output file on Snellius)
+    log_path = os.path.join(args.log_dir, args.label, f"{time.strftime('%Y%m%d-%H%M%S')}_{args.experiment}_job{job}_task{args.task_id}.log")
+    os.makedirs(os.path.dirname(log_path), exist_ok=True)
+    with open(log_path, "a") as log:
+
+        def report(message: str):
+            line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {message}"
+            print(line, flush=True)
+            log.write(line + "\n")
+            log.flush()
+
+        report(f"label {args.label}, experiment {args.experiment}, task {args.task_id} of {args.num_tasks}, {len(selected)} runs")
+        version = commit if clean else f"{commit} with uncommitted changes"
+        report(f"code {version}, host {socket.gethostname()}, {args.workers} workers, Slurm job {job}")
+        if not clean:
+            report("Warning: the code has uncommitted changes, so these results cannot be traced back to a commit.")
+        if not os.environ.get("NPY_DISABLE_CPU_FEATURES"):
+            report("Warning: NPY_DISABLE_CPU_FEATURES is not set; results may differ from the published ones on AVX-512 CPUs.")
+        run_dir = os.path.join(args.out_dir, args.label)
+        provenance = {"label": args.label, "code_version": version, "slurm_job": job}
+        with Pool(args.workers) as pool:
+            for i, message in enumerate(pool.imap_unordered(_execute, [(r, run_dir, provenance) for r in selected]), start=1):
+                report(f"[{i}/{len(selected)}] {message}")
+        report("finished")
+
+
+def status(args: argparse.Namespace):
+    run_dir = os.path.join(args.out_dir, args.label)
+    for experiment in [args.experiment] if args.experiment else list(EXPERIMENTS):
+        done = finished_runs(run_dir, experiment)
+        line = f"{experiment}: {len(done)} of {len(runs(experiment))} runs done"
+        if done:
+            last = max(os.path.getmtime(os.path.join(run_dir, experiment, f"{name}.csv")) for name in done)
+            line += f", last result {time.strftime('%Y-%m-%d %H:%M', time.localtime(last))}"
+        print(line)
 
 
 def label(df: pd.DataFrame) -> pd.DataFrame:
@@ -188,45 +260,77 @@ def label(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+def copy_logs(log_dir: str, label_name: str, destination: str) -> int:
+    """Copies the task logs of a label, and the Slurm output file of each task, to destination."""
+    source = os.path.join(log_dir, label_name)
+    if not os.path.isdir(source):
+        return 0
+    os.makedirs(destination, exist_ok=True)
+    copied = 0
+    for name in sorted(os.listdir(source)):
+        shutil.copy2(os.path.join(source, name), destination)
+        copied += 1
+        match = re.search(r"_job(.+)_task(\d+)\.log$", name)
+        slurm_output = os.path.join(log_dir, f"slurm_{match.group(1)}_{match.group(2)}.out") if match else ""
+        if os.path.exists(slurm_output):
+            shutil.copy2(slurm_output, destination)
+            copied += 1
+    return copied
+
+
 def merge(args: argparse.Namespace):
-    files = {run_name(r): r for r in runs(args.experiment)}
-    run_dir = os.path.join(args.out_dir, args.experiment)
-    found = {f[: -len(".csv")] for f in os.listdir(run_dir) if f.endswith(".csv")} if os.path.isdir(run_dir) else set()
-    missing = sorted(set(files) - found)
+    run_dir = os.path.join(args.out_dir, args.label)
+    done = finished_runs(run_dir, args.experiment)
+    missing = sorted({run_name(r) for r in runs(args.experiment)} - set(done))
     if missing:
-        print(f"{len(missing)} of {len(files)} runs missing, e.g. {missing[:5]}")
-    rows = [pd.read_csv(os.path.join(run_dir, f"{name}.csv")) for name in sorted(found & set(files))]
-    if not rows:
-        print(f"No finished runs in {run_dir}")
+        print(f"{len(missing)} of {len(runs(args.experiment))} runs missing, e.g. {missing[:5]}")
+    if not done:
+        print(f"No finished runs in {os.path.join(run_dir, args.experiment)}")
         return
-    os.makedirs(args.results_dir, exist_ok=True)
-    path = os.path.join(args.results_dir, RESULT_FILES[args.experiment])
+    rows = [pd.read_csv(os.path.join(run_dir, args.experiment, f"{name}.csv")) for name in done]
+    path = os.path.join(args.results_dir, args.label, RESULT_FILES[args.experiment])
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     pd.concat(rows, ignore_index=True).to_csv(path)
     print(f"Wrote {len(rows)} runs to {path}")
+    copied = copy_logs(args.log_dir, args.label, os.path.join(args.results_dir, args.label, "logs"))
+    print(f"Copied {copied} log files to {os.path.join(args.results_dir, args.label, 'logs')}")
 
 
 def compare(args: argparse.Namespace):
-    new = label(pd.read_csv(os.path.join(args.results_dir, RESULT_FILES[args.experiment]), index_col=0))
-    reference = label(pd.read_csv(os.path.join(args.reference_dir, RESULT_FILES[args.experiment]), index_col=0))
+    new_path = os.path.join(args.results_dir, args.label, RESULT_FILES[args.experiment])
+    reference_path = os.path.join(args.reference_dir, RESULT_FILES[args.experiment])
+    new, reference = label(pd.read_csv(new_path, index_col=0)), label(pd.read_csv(reference_path, index_col=0))
     both = new.merge(reference, on=KEYS, how="outer", suffixes=("", "_reference"), indicator=True)
     matched = both[both["_merge"] == "both"]
     equal = (matched["best_scop"] - matched["best_scop_reference"]).abs() <= args.tolerance
-    print(f"{args.experiment}: {equal.sum()} of {len(matched)} common runs equal (tolerance {args.tolerance})")
-    print(f"  only in new results: {(both['_merge'] == 'left_only').sum()}, only in reference: {(both['_merge'] == 'right_only').sum()}")
+    lines = [
+        f"{time.strftime('%Y-%m-%d %H:%M:%S')} comparison of {new_path} with {reference_path}",
+        f"{args.experiment}: {equal.sum()} of {len(matched)} common runs equal (tolerance {args.tolerance})",
+        f"  only in new results: {(both['_merge'] == 'left_only').sum()}, only in reference: {(both['_merge'] == 'right_only').sum()}",
+    ]
     if (~equal).any():
-        print(matched.loc[~equal, KEYS + ["best_scop", "best_scop_reference"]].to_string(index=False))
+        lines.append(matched.loc[~equal, KEYS + ["best_scop", "best_scop_reference"]].to_string(index=False))
+    report = "\n".join(lines) + "\n"
+    print(report, end="")
+    report_path = os.path.join(args.results_dir, args.label, f"compare_{args.experiment}.txt")
+    with open(report_path, "w") as f:
+        f.write(report)
+    print(f"Wrote {report_path}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ["run", "merge", "compare"]:
+    for name in ["run", "status", "merge", "compare"]:
         command = commands.add_parser(name)
-        command.add_argument("--experiment", required=True, choices=list(EXPERIMENTS))
-        if name in ["run", "merge"]:
-            command.add_argument("--out-dir", default="runs", help="folder with one result file per run")
+        command.add_argument("--label", required=True, help="name of this set of runs, e.g. verify or revision")
+        command.add_argument("--experiment", required=name != "status", choices=list(EXPERIMENTS))
+        if name in ["run", "status", "merge"]:
+            command.add_argument("--out-dir", default="runs", help="folder with one result file per run, per label")
         if name in ["merge", "compare"]:
-            command.add_argument("--results-dir", default="results_new", help="folder with the merged result CSVs")
+            command.add_argument("--results-dir", default="results_new", help="folder with the merged result CSVs, per label")
+        if name in ["run", "merge"]:
+            command.add_argument("--log-dir", default="logs", help="folder with one log per task, per label")
         if name == "run":
             command.add_argument("--workers", type=int, default=os.cpu_count())
             command.add_argument("--task-id", type=int, default=0, help="index of this task when the runs are split over tasks")
@@ -236,4 +340,4 @@ if __name__ == "__main__":
             command.add_argument("--reference-dir", default="results_rebuttal/results_paper")
             command.add_argument("--tolerance", type=float, default=1e-6)
     arguments = parser.parse_args()
-    {"run": run_experiment, "merge": merge, "compare": compare}[arguments.command](arguments)
+    {"run": run_experiment, "status": status, "merge": merge, "compare": compare}[arguments.command](arguments)

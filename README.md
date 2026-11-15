@@ -125,12 +125,16 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 `export NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"`
 
-`uv run python -m scripts.rebuttal.run_experiments run --experiment main_pfsp --workers 8`
+`uv run python -m scripts.rebuttal.run_experiments run --label test --experiment main_pfsp --workers 8`
 
-`uv run python -m scripts.rebuttal.run_experiments merge --experiment main_pfsp`
+`uv run python -m scripts.rebuttal.run_experiments status --label test`
 
-`uv run python -m scripts.rebuttal.run_experiments compare --experiment main_pfsp`
+`uv run python -m scripts.rebuttal.run_experiments merge --label test --experiment main_pfsp`
 
-`uv run python results_rebuttal/analysis/make_tables.py --results-dir results_new --out-dir tables_new`
+`uv run python -m scripts.rebuttal.run_experiments compare --label test --experiment main_pfsp`
+
+`uv run python results_rebuttal/analysis/make_tables.py --results-dir results_new/test --out-dir tables_test`
+
+The label keeps runs of different code versions apart: run files, merged results and logs go to `runs/<label>/`, `results_new/<label>/` and `logs/<label>/`. Each result row also records the label, the git commit of the code, the Slurm job, the node and the finishing time.
 
 See [docs/snellius.md](docs/snellius.md) for running them on the Snellius cluster with Slurm.

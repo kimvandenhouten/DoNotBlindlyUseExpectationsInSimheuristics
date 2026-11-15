@@ -355,4 +355,5 @@ results/
 # Output of scripts/rebuttal/run_experiments.py
 runs/
 results_new/
-slurm-*.out
+logs/*
+!logs/.gitkeep
