@@ -1,4 +1,3 @@
-import copy
 import random
 
 import numpy.random as rnd
@@ -32,46 +31,27 @@ class DCOPSimHeuristic(BaseSimHeuristicSolver):
         self.initialize_accept(config)
 
     def run_initialization(self):
-        # Start from the mean
+        # Optimize the DCOP with the mean as deterministic representation
         self.problem.set_deterministic_representation(mode="mean")
-        self.current = SimHeuristicSolution(
-            self.solver.current, self.solver.current.objective(), self._simulate_solution(self.solver.current)
-        )
-        self.best = copy.deepcopy(self.current)
-
-        if self.use_wandb:
-            self.log_to_wandb(self.current.objective(scop=False))
 
     def log_to_wandb(self, new_best_dcop_objective):
-        wandb.log(
-            {
-                "DCOP_value": new_best_dcop_objective,
-                "SCOP_value": self.current.objective(scop=True),
-                "total_budget_used": self.total_budget_used,
-            }
-        )
+        wandb.log({"DCOP_value": new_best_dcop_objective, "total_budget_used": self.total_budget_used})
 
     def run_main_loop(self):
-        # The budget left after the simulation of the initial solution, keeping eta for the simulation of the result
-        budget = self.config["beta"] - self.total_budget_used - self.eta
-
-        iterations = self.solver.run_solver_fixed_budget(budget)
+        # Spend the full budget on the DCOP. The result is not simulated within the budget: only at the end, with the
+        # long simulation that evaluates the result of every method
+        iterations = self.solver.run_solver_fixed_budget(self.config["beta"])
         self.total_budget_used += iterations
         logger.info(f"Ran DCOP with {iterations} iterations")
 
-        new_best_dcop_solution = self.solver.best
-        new_best_dcop_objective = new_best_dcop_solution.objective()
-        new_best_scop_objective = self._simulate_solution(new_best_dcop_solution)
-        self.best = SimHeuristicSolution(new_best_dcop_solution, new_best_dcop_objective, new_best_scop_objective)
-        self.current = copy.deepcopy(self.best)
+        self.best = SimHeuristicSolution(self.solver.best, self.solver.best.objective(), None)
         if self.use_wandb:
-            self.log_to_wandb(self.current.objective(scop=False))
+            self.log_to_wandb(self.best.objective(scop=False))
 
     def run(self):
         logger.info(f'Start new adaptive algorithm for seed {self.config["seed"]}')
         self.run_initialization()
         self.run_main_loop()
-        logger.info(f"Best SCOP objective at the end of the run: {self.best.objective(scop=True)}")
         logger.info(f"Total budget used: {self.total_budget_used}")
 
         best_solution = self.best.solution
