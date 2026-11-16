@@ -350,7 +350,11 @@ Temporary Items
 *.icloud
 
 # End of https://www.toptal.com/developers/gitignore/api/macos
-results/
+results/*
+# Committed results of the Snellius runs, see docs/snellius.md
+!results/verify/
+!results/revision/
+!results/*/logs/*.log
 
 # Output of scripts/rebuttal/run_experiments.py
 runs/
