@@ -52,10 +52,6 @@ SINGLE_STRATEGIES: List[object] = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 
 METHODS = ["quantile", "adaptive", "mean", "dcop", "standard", "restart"]
 ETA = 50
 
-# The main experiments of the paper used the outer acceptance below for the adaptive configuration; the low-variance
-# and skewness experiments used hill climbing, as in the configs.
-WORSE_ACCEPT = {"accept_simheuristic": "worse_accept", "accept_simheuristic_kwargs": {"start_prob": 0, "end_prob": 0, "step": 0}}
-
 EXPERIMENTS: Dict[str, dict] = {
     "main_cvrp": {"problem": "cvrp", "seeds": SEEDS_CVRP, "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
     "main_pfsp": {"problem": "pfsp_tardiness", "seeds": SEEDS_PFSP, "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
@@ -64,8 +60,6 @@ EXPERIMENTS: Dict[str, dict] = {
     "skewed_cvrp": {"problem": "cvrp", "seeds": SEEDS_CVRP, "noise": [0.1], "strategies": METHODS, "skewed": True},
     "skewed_pfsp": {"problem": "pfsp_tardiness", "seeds": SEEDS_PFSP, "noise": [0.1], "strategies": METHODS, "skewed": True},
 }
-for _name in ["main_cvrp", "main_pfsp"]:
-    EXPERIMENTS[_name]["adaptive_overrides"] = WORSE_ACCEPT
 
 # File names of the merged results, as read by results_rebuttal/analysis/make_tables.py
 RESULT_FILES = {
@@ -106,7 +100,6 @@ def build_config(run: dict) -> Tuple[dict, str]:
         method, config = "adaptive", copy.deepcopy(configs.base_config_quantile)
     elif strategy in ["adaptive", "mean"] + SINGLE_STRATEGIES:
         method, config = "adaptive", copy.deepcopy(configs.base_config_adaptive)
-        config.update(copy.deepcopy(spec.get("adaptive_overrides", {})))
     elif strategy == "restart":
         method, config = "random_restart", copy.deepcopy(configs.base_config)
     else:

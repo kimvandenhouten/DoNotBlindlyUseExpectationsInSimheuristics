@@ -3,7 +3,6 @@ import numpy.random as rnd
 import wandb
 from alns.accept import GreatDeluge, HillClimbing, RecordToRecordTravel, SimulatedAnnealing
 
-from src.accept.WorseAccept import WorseAccept
 from src.problem import Problem
 from src.solver import Solver
 from src.utils import get_logger
@@ -83,8 +82,6 @@ class BaseSimHeuristicSolver:
             self.accept = SimulatedAnnealing(**accept_params)
         elif acceptance == "record_to_record_travel":
             self.accept = RecordToRecordTravel(**accept_params)
-        elif acceptance == "worse_accept":
-            self.accept = WorseAccept(**accept_params)
         elif acceptance == "hill_climbing":
             self.accept = HillClimbing()
         else:
