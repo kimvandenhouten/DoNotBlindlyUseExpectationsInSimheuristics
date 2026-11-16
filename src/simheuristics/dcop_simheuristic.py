@@ -52,7 +52,8 @@ class DCOPSimHeuristic(BaseSimHeuristicSolver):
         )
 
     def run_main_loop(self):
-        budget = self.config["beta"]
+        # The budget left after the simulation of the initial solution, keeping eta for the simulation of the result
+        budget = self.config["beta"] - self.total_budget_used - self.eta
 
         iterations = self.solver.run_solver_fixed_budget(budget)
         self.total_budget_used += iterations

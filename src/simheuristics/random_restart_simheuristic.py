@@ -55,8 +55,9 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
             self.log_to_wandb(self.current.objective(scop=False))
 
     def run_main_loop(self):
-        while self.total_budget_used < self.config["beta"]:
-            remaining_budget = self.config["beta"] - self.total_budget_used
+        # Continue while the budget allows at least one search iteration and the simulation of its result
+        while self.total_budget_used + self.eta < self.config["beta"]:
+            remaining_budget = self.config["beta"] - self.total_budget_used - self.eta
 
             # Start this local-search run from a new random solution.
             self._random_restart()

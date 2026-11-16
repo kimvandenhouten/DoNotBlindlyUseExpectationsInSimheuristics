@@ -84,7 +84,8 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
 
         # Initialize the current solution and the best solution of the adaptive simheuristic
         if self.config["warmstart_with_mean"]:
-            iterations = self.solver.run_solver_max_iters_no_improv(self.config["max_iters_warmstart"], self.config["beta"])
+            max_budget = self.config["beta"] - self.total_budget_used - self.eta
+            iterations = self.solver.run_solver_max_iters_no_improv(self.config["max_iters_warmstart"], max_budget)
             self.total_budget_used += iterations
 
             # Update and log to wandb
@@ -98,8 +99,12 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
 
     def run_main_loop(self):
         s_idx = 0
-        while self.total_budget_used < self.config["beta"]:
-            max_budget = self.config["beta"] - self.total_budget_used
+        # The last simulated solution and its estimate; the common random numbers make a new simulation of the same
+        # solution give the same estimate, so it is reused instead of spending eta of the budget again
+        last_simulated, last_scop_objective = copy.deepcopy(self.current.solution.solution()), self.current.objective()
+        # Continue while the budget allows at least one search iteration and the simulation of its result
+        while self.total_budget_used + self.eta < self.config["beta"]:
+            max_budget = self.config["beta"] - self.total_budget_used - self.eta
             logger.info(f"With the previous p-strategy the DCOP value of the current solution is {self.current.objective(scop=False)}")
 
             if self.config["current_update"]:
@@ -111,7 +116,11 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
 
             new_best_dcop_solution = self.solver.best
             new_best_dcop_objective = new_best_dcop_solution.objective()
-            new_best_scop_objective = self._simulate_solution(new_best_dcop_solution)
+            if new_best_dcop_solution.solution() == last_simulated:
+                new_best_scop_objective = last_scop_objective
+            else:
+                new_best_scop_objective = self._simulate_solution(new_best_dcop_solution)
+                last_simulated, last_scop_objective = copy.deepcopy(new_best_dcop_solution.solution()), new_best_scop_objective
             candidate = SimHeuristicSolution(new_best_dcop_solution, new_best_dcop_objective, new_best_scop_objective)
 
             logger.info(f"Candidate SCOP has objective {candidate.objective()} while best SCOP has objective " f"{self.best.objective()}")

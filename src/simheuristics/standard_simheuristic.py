@@ -53,7 +53,8 @@ class StandardSimHeuristic(BaseSimHeuristicSolver):
 
         # Begin iterative solving
         logger.info(f"Check beta {self.beta}")
-        while self.total_budget_used < self.beta:
+        # Continue while the budget allows one more iteration and, if it finds a new best DCOP solution, its simulation
+        while self.total_budget_used + self.eta < self.beta:
             self.solver.run_solver_fixed_budget(1)
             candidate = copy.deepcopy(self.solver.current)
             self.total_budget_used += 1

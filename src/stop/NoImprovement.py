@@ -14,6 +14,8 @@ class NoImprovement(StoppingCriterion):
     ----------
     max_iterations
         The maximum number of non-improving iterations.
+    max_budget
+        The maximum number of iterations.
     """
 
     def __init__(self, max_iterations: int, max_budget: int):
@@ -38,4 +40,5 @@ class NoImprovement(StoppingCriterion):
             self._counter += 1
         self._budget += 1
 
-        return self._counter >= self.max_iterations or self._budget >= self._max_budget
+        # The criterion is called before every iteration, so this allows exactly max_budget iterations, as MaxIterations does
+        return self._counter >= self.max_iterations or self._budget > self._max_budget

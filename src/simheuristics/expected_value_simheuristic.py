@@ -41,7 +41,8 @@ class ExpectedValueSimHeuristic(BaseSimHeuristicSolver):
             self.log_to_wandb(self.current.objective(scop=False))
 
         if self.config["warmstart_with_mean"]:
-            iterations = self.solver.run_solver_max_iters_no_improv(self.config["max_iters_warmstart"], self.config["beta"])
+            max_budget = self.config["beta"] - self.total_budget_used - self.eta
+            iterations = self.solver.run_solver_max_iters_no_improv(self.config["max_iters_warmstart"], max_budget)
             self.total_budget_used += iterations
 
             # Update and log to wandb
@@ -54,8 +55,9 @@ class ExpectedValueSimHeuristic(BaseSimHeuristicSolver):
                 self.log_to_wandb(self.current.objective(scop=False))
 
     def run_main_loop(self):
-        while self.total_budget_used < self.config["beta"]:
-            max_budget = self.config["beta"] - self.total_budget_used
+        # Continue while the budget allows at least one search iteration and the simulation of its result
+        while self.total_budget_used + self.eta < self.config["beta"]:
+            max_budget = self.config["beta"] - self.total_budget_used - self.eta
 
             if self.config["current_update"]:
                 self.solver.current = copy.deepcopy(self.current.solution)
