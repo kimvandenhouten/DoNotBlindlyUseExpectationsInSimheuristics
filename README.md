@@ -1,9 +1,9 @@
-# Quantile-Simheuristics 
+# Quantile-Simheuristics
 
-This repository contains the implementation of the algorithms described in the paper "Do not use expectations in Simheuristics". Simheuristics are a class of optimization algorithms that combine simulation and heuristics to solve stochastic combinatorial optimization problems. 
+This repository contains the implementation of the algorithms described in the paper "Do not use expectations in Simheuristics". Simheuristics are a class of optimization algorithms that combine simulation and heuristics to solve stochastic combinatorial optimization problems.
 
 ## Description
-Note that we use ALNS-based metaheuristics using (adjusted) implementations from https://alns.readthedocs.io/en/latest/index.html. 
+Note that we use ALNS-based metaheuristics using (adjusted) implementations from https://alns.readthedocs.io/en/latest/index.html.
 
 The stochastic optimization problems that are included in this library are:
  - Capacitated vehicle routing problem with uncertain demand.
