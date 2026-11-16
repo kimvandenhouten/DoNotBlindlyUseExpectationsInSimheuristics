@@ -27,9 +27,8 @@ class PFSPTardinessProblem(Problem):
         if mode == "mean":
             self.processing_times = self.get_mean()
         elif mode == "quantile":
-            self.processing_times = self.get_p_quantile(p)
-            if p == 1:
-                self.processing_times = self.get_p_quantile(0.9999)
+            # The strategy labelled 1 uses p = 0.9999, since quantiles are defined for p in (0, 1); see the paper
+            self.processing_times = self.get_p_quantile(0.9999 if p == 1 else p)
         else:
             raise NotImplementedError("Unknown mode {}".format(mode))
 
@@ -111,8 +110,9 @@ class PFSPTardinessProblem(Problem):
         """
         if self.distribution == "uniform" or self.distribution == "uniform_from_geom":
             lb, ub = self.get_bounds()
-            p_quantile = lb + p * (ub - lb + 1) - 1
-            return np.round(p_quantile).astype(int)
+            # p-quantile inf{x : G(x) >= p} of the discrete uniform distribution on {lb, ..., ub}
+            n = ub - lb + 1
+            return (lb + np.ceil(p * n) - 1).astype(int)
         elif self.distribution == "poisson":
             a = self.deterministic_processing_times
             p_quantile = a + poisson.ppf(q=p, mu=self.var_factor)

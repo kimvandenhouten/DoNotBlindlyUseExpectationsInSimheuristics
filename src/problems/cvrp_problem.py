@@ -32,9 +32,8 @@ class CVRPProblem(Problem):
         if mode == "mean":
             self.demand = self.get_mean()
         elif mode == "quantile":
-            self.demand = self.get_p_quantile(p)
-            if p == 1:
-                self.demand = self.get_p_quantile(0.9999)
+            # The strategy labelled 1 uses p = 0.9999, since quantiles are defined for p in (0, 1); see the paper
+            self.demand = self.get_p_quantile(0.9999 if p == 1 else p)
         else:
             raise NotImplementedError("Unknown mode {}".format(mode))
 
@@ -102,8 +101,9 @@ class CVRPProblem(Problem):
     def get_p_quantile(self, p):
         if self.distribution == "uniform" or self.distribution == "uniform_from_geom":
             lb, ub = self.get_bounds()
-            p_quantile = lb + p * (ub - lb + 1) - 1
-            return np.round(p_quantile).astype(int)
+            # p-quantile inf{x : G(x) >= p} of the discrete uniform distribution on {lb, ..., ub}
+            n = ub - lb + 1
+            return (lb + np.ceil(p * n) - 1).astype(int)
         elif self.distribution == "poisson":
             a = self.deterministic_demand
             p_quantile = poisson.ppf(p, mu=self.var_factor) + a
