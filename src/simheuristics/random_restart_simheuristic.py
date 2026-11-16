@@ -86,7 +86,7 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
             logger.info(f"Restart candidate SCOP objective: " f"{candidate.objective(scop=True)}")
 
             # Keep your existing acceptance/evaluation mechanism.
-            self.current, self.best = self._evaluate_candidate(
+            self.best, self.current = self._evaluate_candidate(
                 self.best,
                 self.current,
                 candidate,

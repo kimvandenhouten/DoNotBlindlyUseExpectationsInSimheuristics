@@ -70,7 +70,7 @@ class ExpectedValueSimHeuristic(BaseSimHeuristicSolver):
 
             logger.info(f"Candidate SCOP has objective {candidate.objective()} while best SCOP has objective " f"{self.best.objective()}")
 
-            self.current, self.best = self._evaluate_candidate(self.best, self.current, candidate)
+            self.best, self.current = self._evaluate_candidate(self.best, self.current, candidate)
             logger.info(f"Total budget used is {self.total_budget_used}")
             logger.info(f"The best SCOP is {self.best.solution.solution()}")
             logger.info(f"The best SCOP has objective {self.best.objective(scop=True)}")

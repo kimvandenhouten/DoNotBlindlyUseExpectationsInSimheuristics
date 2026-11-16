@@ -67,7 +67,7 @@ class StandardSimHeuristic(BaseSimHeuristicSolver):
 
                 candidate = SimHeuristicSolution(candidate, candidate.objective(), scop_value)
                 logger.warning(f"Candidate with SCOP objective {candidate.objective()}")
-                self.current, self.best = self._evaluate_candidate(self.best, self.current, candidate)
+                self.best, self.current = self._evaluate_candidate(self.best, self.current, candidate)
 
                 logger.warning(f"Best SCOP objective {self.best.objective()}")
                 self.best_dcop = copy.deepcopy(candidate.solution)

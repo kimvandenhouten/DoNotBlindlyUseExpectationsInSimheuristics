@@ -123,7 +123,7 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
                 new_best_scop=new_best_scop_objective,
             )
 
-            self.current, self.best = self._evaluate_candidate(self.best, self.current, candidate)
+            self.best, self.current = self._evaluate_candidate(self.best, self.current, candidate)
             self.select.update(s_idx, outcome)
 
             logger.info(f"Total budget used is {self.total_budget_used}")
