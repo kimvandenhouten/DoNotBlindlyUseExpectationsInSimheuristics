@@ -112,7 +112,6 @@ class PFSPTardinessProblem(Problem):
         if self.distribution == "uniform" or self.distribution == "uniform_from_geom":
             lb, ub = self.get_bounds()
             p_quantile = lb + p * (ub - lb + 1) - 1
-            print(np.round(p_quantile[0]))
             return np.round(p_quantile).astype(int)
         elif self.distribution == "poisson":
             a = self.deterministic_processing_times

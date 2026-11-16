@@ -42,8 +42,7 @@ src/
 └── utils.py                            logging setup (reads pyproject.toml)
 configs/
 ├── base_configs.py                     hyperparameters per method, uniform distributions
-├── skewness_configs.py                 same, geometric distributions (skewness experiments)
-└── base_configs_not_adaptive.py        not used by any script
+└── skewness_configs.py                 same, geometric distributions (skewness experiments)
 scripts/                                experiment drivers; each writes one CSV row per run to the working directory
 ├── main_experiments/                   main, low-variance (ε = 0.001) and skewness experiments
 ├── sensitivity_analysis/               sensitivity to η and ρ
@@ -84,7 +83,7 @@ A problem class provides `set_deterministic_representation` (sets the parameter 
 
 The ALNS state (current solution, best DCOP solution, temperature, operator weights) is kept between outer iterations; only the representation changes. Because `objective()` reads the current representation, all stored solutions are evaluated under the new p as soon as it is set. The budget counts one unit per ALNS iteration and η units per short simulation.
 
-# Installation and reproduing our results
+# Installation and reproducing our results
 ## Installation with uv (after cloning or forking the repository)
 
 We make use of uv (https://github.com/astral-sh/uv) for the installation and testing.

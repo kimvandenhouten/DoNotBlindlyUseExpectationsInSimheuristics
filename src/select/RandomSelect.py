@@ -1,4 +1,4 @@
-from src.select_strategies.SelectionScheme import StrategySelectionScheme
+from src.select.SelectionScheme import StrategySelectionScheme
 
 
 class RandomSelect(StrategySelectionScheme):
