@@ -88,7 +88,7 @@ class CVRPProblem(Problem):
     def get_mean(self):
         if self.distribution == "uniform" or self.distribution == "uniform_from_geom":
             lb, ub = self.get_bounds()
-            mean = np.round((lb + ub) / 2)
+            mean = (lb + ub) / 2
         elif self.distribution == "poisson":
             mean = self.deterministic_demand + self.var_factor
         elif self.distribution == "geometric":

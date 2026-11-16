@@ -54,7 +54,7 @@ class PFSPTardinessProblem(Problem):
         if self.distribution == "uniform":
 
             def get_bounds(a):
-                lb = max(1, np.round(a - self.var_factor * np.sqrt(a)))
+                lb = max(0, np.round(a - self.var_factor * np.sqrt(a)))
                 ub = np.round(a + self.var_factor * np.sqrt(a))
                 return int(lb), int(ub)
 
@@ -90,7 +90,7 @@ class PFSPTardinessProblem(Problem):
     def get_mean(self):
         if self.distribution == "uniform" or self.distribution == "uniform_from_geom":
             lb, ub = self.get_bounds()
-            mean = np.round((lb + ub) / 2)
+            mean = (lb + ub) / 2
             return mean
         elif self.distribution == "poisson":
             a = self.deterministic_processing_times
