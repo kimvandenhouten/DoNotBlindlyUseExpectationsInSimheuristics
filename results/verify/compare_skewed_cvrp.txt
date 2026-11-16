@@ -1,0 +1,3 @@
+2026-11-15 19:54:07 comparison of results_new/verify/experiments_skewed_cvrp.csv with results_rebuttal/results_paper/experiments_skewed_cvrp.csv
+skewed_cvrp: 240 of 240 common runs equal (tolerance 1e-06)
+  only in new results: 0, only in reference: 200

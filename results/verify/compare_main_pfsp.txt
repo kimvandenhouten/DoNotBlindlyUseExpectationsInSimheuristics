@@ -1,0 +1,3 @@
+2026-11-15 19:53:46 comparison of results_new/verify/main_experiments_pfsp.csv with results_rebuttal/results_paper/main_experiments_pfsp.csv
+main_pfsp: 512 of 512 common runs equal (tolerance 1e-06)
+  only in new results: 0, only in reference: 124
