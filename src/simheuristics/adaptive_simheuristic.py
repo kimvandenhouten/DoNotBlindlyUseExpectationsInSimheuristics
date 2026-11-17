@@ -128,7 +128,7 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
                 new_best_dcop_found=new_best_dcop_found,
             )
 
-            if candidate.objective() <= self.best.objective():
+            if candidate.objective() < self.best.objective():
                 self.best = candidate
             self.select.update(s_idx, outcome)
 
