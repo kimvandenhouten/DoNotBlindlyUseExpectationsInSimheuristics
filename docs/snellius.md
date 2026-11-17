@@ -49,16 +49,18 @@ Every result can be traced back to the code and the job that produced it.
 
 ## Experiments
 
-Each experiment corresponds to one result CSV and to the tables built from it. The run grid is the same as in the original scripts in `scripts/main_experiments/` and `scripts/rebuttal/`: every combination of seed, instance, distribution parameter, budget β ∈ {50,000, 100,000, 150,000, 200,000} and method. The CVRP instances are CMT1 and CMT2, the PFSP instances tai50_20_1 and tai50_20_8 with deadlines (`data/`).
+Each experiment corresponds to one result CSV and to the tables built from it. The run grids are those of the paper: every combination of seed, instance, distribution parameter, budget β ∈ {50,000, 100,000, 150,000, 200,000} and method, with η = 50 and τ = 50. The CVRP instances are CMT1 and CMT2, the PFSP instances tai50_20_1 and tai50_20_8 with deadlines (`data/`). The preliminary check of η and τ (`tuning_*`) uses one instance per problem (CMT1, tai50_20_1), β ∈ {50,000, 200,000} and its own seeds 1, 2 and 3, which the other experiments do not use, and varies η or τ over {10, 50, 100, 200} with the other at 50: η for `mean`, since it sets the simulation budget per solution in the same way for all methods, and τ for `mean`, `quantile` and `restart`, since it also sets how often `quantile` switches between p-strategies and how often `restart` restarts. Run it before the other experiments, since η and τ are chosen from its results; the other experiments use η = τ = 50 unless the check shows a clearly better value.
 
 | `--experiment` | Problem and distributions | Seeds | Parameter (`var_factor`) | Methods | Runs | Result file |
 |---|---|---|---|---|---|---|
 | `main_cvrp` | CVRP, uniform demands | 20, 30, 2210, 98, 32 | ε ∈ {0.5, 1} | 6 methods + single p = 0.1, ..., 1 | 1,280 | `main_experiments_cvrp.csv` |
-| `main_pfsp` | PFSP, uniform processing times | 20, 30 | ε ∈ {0.5, 1} | 6 methods + single p = 0.1, ..., 1 | 512 | `main_experiments_pfsp.csv` |
+| `main_pfsp` | PFSP, uniform processing times | 20, 30, 2210, 98, 32 | ε ∈ {0.5, 1} | 6 methods + single p = 0.1, ..., 1 | 1,280 | `main_experiments_pfsp.csv` |
 | `low_variance_cvrp` | CVRP, uniform demands | 20, 30, 2210, 98, 32 | ε = 0.001 | 6 methods | 240 | `experiments_low_variance_cvrp.csv` |
-| `low_variance_pfsp` | PFSP, uniform processing times | 20, 30 | ε = 0.001 | 6 methods | 96 | `experiments_low_variance_pfsp.csv` |
+| `low_variance_pfsp` | PFSP, uniform processing times | 20, 30, 2210, 98, 32 | ε = 0.001 | 6 methods | 240 | `experiments_low_variance_pfsp.csv` |
 | `skewed_cvrp` | CVRP, nominal demand + geometric | 20, 30, 2210, 98, 32 | λ = 0.1 | 6 methods | 240 | `experiments_skewed_cvrp.csv` |
-| `skewed_pfsp` | PFSP, nominal processing time + geometric | 20, 30 | λ = 0.1 | 6 methods | 96 | `experiments_skewed_pfsp.csv` |
+| `skewed_pfsp` | PFSP, nominal processing time + geometric | 20, 30, 2210, 98, 32 | λ = 0.1 | 6 methods | 240 | `experiments_skewed_pfsp.csv` |
+| `tuning_cvrp` | CVRP CMT1, uniform demands | 1, 2, 3 | ε = 1 | η for `mean`, τ for `mean`, `quantile` and `restart` (15 settings) | 90 | `tuning_cvrp.csv` |
+| `tuning_pfsp` | PFSP tai50_20_1, uniform processing times | 1, 2, 3 | ε = 1 | η for `mean`, τ for `mean`, `quantile` and `restart` (15 settings) | 90 | `tuning_pfsp.csv` |
 
 The six methods are `quantile`, `adaptive`, `mean`, `dcop`, `standard` and `restart`. In the skewness experiments, λ is the success probability of the geometric distribution (appendix of the paper), and `quantile` and `adaptive` use the mean and p = 0.1, ..., 0.9, since the 1-quantile of a geometric distribution is unbounded. `build_config` in the runner sets the configuration of each run as the original scripts do, with the outer acceptance `hill_climbing` from `configs/` in all experiments. The published main experiments ran `adaptive`, `mean` and the single-p strategies with a different outer acceptance (accept only strictly better solutions, drawing a random number otherwise); the code that reproduces the published results exactly is tagged `results-first-submission`.
 
@@ -94,7 +96,7 @@ Useful commands on the login node.
 
 ### How many nodes
 
-Use one node per experiment (`--array=0`) and submit all experiments at once; they then run at the same time as separate jobs. A node runs 128 runs at once, and an experiment cannot finish faster than its longest single run, about 50 minutes for PFSP at β = 200,000. The paper reports 121 hours of sequential computation for the main PFSP table and 56 hours for the main CVRP table, which on 128 cores comes down to one to two hours per experiment. More nodes would hardly shorten this but leave more cores idle while the last runs finish, and Snellius charges a full node per hour regardless of how many cores are busy. Use `--array=0-1` only if the trial run shows that an experiment would come close to the 12-hour limit on one node, for instance after increasing the number of PFSP seeds.
+Use one node per experiment (`--array=0`) and submit all experiments at once; they then run at the same time as separate jobs. A node runs 128 runs at once, and an experiment cannot finish faster than its longest single run, about 50 minutes for PFSP at β = 200,000. The paper reports 121 hours of sequential computation for the main PFSP table and 56 hours for the main CVRP table, which on 128 cores comes down to one to two hours per experiment. More nodes would hardly shorten this but leave more cores idle while the last runs finish, and Snellius charges a full node per hour regardless of how many cores are busy. Use `--array=0-1` only if the trial run shows that an experiment would come close to the 12-hour limit on one node, which is most likely for `main_pfsp` with its 1,280 runs.
 
 ## Progress and logs
 

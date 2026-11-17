@@ -120,7 +120,7 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 ## Running the experiments in parallel
 
-`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) in parallel, with one result file per run, and merges these into the result CSVs. It gives the same results as the scripts above. The code at the tag `results-first-submission` reproduces the results of the first submission exactly only with numpy's AVX-512 code switched off; see the README at that tag.
+`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) and the preliminary check of η and τ in parallel, with one result file per run, and merges these into the result CSVs. Its run grids are those of the paper (`docs/snellius.md`); a run with the same settings gives the same result as with the scripts above. The code at the tag `results-first-submission` reproduces the results of the first submission exactly only with numpy's AVX-512 code switched off; see the README at that tag.
 
 `uv run python -m scripts.rebuttal.run_experiments run --label test --experiment main_pfsp --workers 8`
 

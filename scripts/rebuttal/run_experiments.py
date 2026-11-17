@@ -2,8 +2,8 @@
 Runs the experiments of the paper in parallel, one result file per run, and merges them into the result CSVs.
 
 The run grids and configurations are those behind the results tables of the paper (main experiments, low variance,
-skewness, each including restart). Each run is seeded through its own configuration, so results do not depend on the
-order or the number of parallel workers.
+skewness, each including restart) and the preliminary check of eta and tau in its appendix. Each run is seeded
+through its own configuration, so results do not depend on the order or the number of parallel workers.
 
 Every set of runs gets a label (for instance the phase of the revision it belongs to), which keeps the run files, merged
 results and logs of different code versions apart: runs/<label>/, results_new/<label>/ and logs/<label>/.
@@ -41,21 +41,35 @@ from src.simheuristics.standard_simheuristic import StandardSimHeuristic
 from src.solvers.cvrp_solver import CVRPSolver
 from src.solvers.pfsp_solver import PFSPSolver
 
-SEEDS_CVRP = [20, 30, 2210, 98, 32]
-SEEDS_PFSP = [20, 30]
+SEEDS = [20, 30, 2210, 98, 32]
 INSTANCES = {"cvrp": ["CMT1", "CMT2"], "pfsp_tardiness": ["tai50_20_1_deadlines", "tai50_20_8_deadlines"]}
 BETAS = [50000, 100000, 150000, 200000]
 SINGLE_STRATEGIES: List[object] = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
 METHODS = ["quantile", "adaptive", "mean", "dcop", "standard", "restart"]
+# Simulation budget per solution and number of iterations without improvement that ends a search (max_iters_no_improv)
 ETA = 50
+TAU = 50
+# The preliminary check of eta and tau, on seeds that the other experiments do not use, varies one of them over these
+# values with the other at 50: eta for mean, as it sets the simulation budget per solution in the same way for all
+# methods, and tau for mean, quantile (where it also sets how often p switches) and restart (where it sets how often the
+# search restarts)
+TUNING_VALUES = [10, 50, 100, 200]
+TUNING_SETTINGS: List[Tuple[int, int, object]] = sorted(
+    {(value, TAU, "mean") for value in TUNING_VALUES}
+    | {(ETA, value, strategy) for value in TUNING_VALUES for strategy in ["mean", "quantile", "restart"]},
+    key=str,
+)
+TUNING_SPEC = {"seeds": [1, 2, 3], "betas": [50000, 200000], "noise": [1], "settings": TUNING_SETTINGS}
 
 EXPERIMENTS: Dict[str, dict] = {
-    "main_cvrp": {"problem": "cvrp", "seeds": SEEDS_CVRP, "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
-    "main_pfsp": {"problem": "pfsp_tardiness", "seeds": SEEDS_PFSP, "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
-    "low_variance_cvrp": {"problem": "cvrp", "seeds": SEEDS_CVRP, "noise": [0.001], "strategies": METHODS},
-    "low_variance_pfsp": {"problem": "pfsp_tardiness", "seeds": SEEDS_PFSP, "noise": [0.001], "strategies": METHODS},
-    "skewed_cvrp": {"problem": "cvrp", "seeds": SEEDS_CVRP, "noise": [0.1], "strategies": METHODS, "skewed": True},
-    "skewed_pfsp": {"problem": "pfsp_tardiness", "seeds": SEEDS_PFSP, "noise": [0.1], "strategies": METHODS, "skewed": True},
+    "main_cvrp": {"problem": "cvrp", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
+    "main_pfsp": {"problem": "pfsp_tardiness", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
+    "low_variance_cvrp": {"problem": "cvrp", "noise": [0.001], "strategies": METHODS},
+    "low_variance_pfsp": {"problem": "pfsp_tardiness", "noise": [0.001], "strategies": METHODS},
+    "skewed_cvrp": {"problem": "cvrp", "noise": [0.1], "strategies": METHODS, "skewed": True},
+    "skewed_pfsp": {"problem": "pfsp_tardiness", "noise": [0.1], "strategies": METHODS, "skewed": True},
+    "tuning_cvrp": {"problem": "cvrp", "instances": ["CMT1"], **TUNING_SPEC},
+    "tuning_pfsp": {"problem": "pfsp_tardiness", "instances": ["tai50_20_1_deadlines"], **TUNING_SPEC},
 }
 
 # File names of the merged results, as read by results_rebuttal/analysis/make_tables.py
@@ -66,6 +80,8 @@ RESULT_FILES = {
     "low_variance_pfsp": "experiments_low_variance_pfsp.csv",
     "skewed_cvrp": "experiments_skewed_cvrp.csv",
     "skewed_pfsp": "experiments_skewed_pfsp.csv",
+    "tuning_cvrp": "tuning_cvrp.csv",
+    "tuning_pfsp": "tuning_pfsp.csv",
 }
 KEYS = ["instance", "seed", "var_factor", "beta", "strategy"]
 
@@ -73,17 +89,28 @@ KEYS = ["instance", "seed", "var_factor", "beta", "strategy"]
 def runs(experiment: str) -> List[dict]:
     spec = EXPERIMENTS[experiment]
     return [
-        {"experiment": experiment, "instance": instance, "seed": seed, "var_factor": noise, "beta": beta, "strategy": strategy}
-        for seed in spec["seeds"]
-        for instance in INSTANCES[spec["problem"]]
+        {
+            "experiment": experiment,
+            "instance": instance,
+            "seed": seed,
+            "var_factor": noise,
+            "beta": beta,
+            "strategy": strategy,
+            "eta": eta,
+            "tau": tau,
+        }
+        for seed in spec.get("seeds", SEEDS)
+        for instance in spec.get("instances", INSTANCES[spec["problem"]])
         for noise in spec["noise"]
-        for beta in BETAS
-        for strategy in spec["strategies"]
+        for beta in spec.get("betas", BETAS)
+        for eta, tau, strategy in spec.get("settings", [(ETA, TAU, strategy) for strategy in spec.get("strategies", [])])
     ]
 
 
 def run_name(run: dict) -> str:
-    return f"{run['instance']}_eps{run['var_factor']}_beta{run['beta']}_seed{run['seed']}_{run['strategy']}"
+    # Only the runs of the preliminary check name eta and tau, so the names of the other runs are as before
+    varied = f"_eta{run['eta']}_tau{run['tau']}" if "settings" in EXPERIMENTS[run["experiment"]] else ""
+    return f"{run['instance']}_eps{run['var_factor']}_beta{run['beta']}{varied}_seed{run['seed']}_{run['strategy']}"
 
 
 def build_config(run: dict) -> Tuple[dict, str]:
@@ -112,7 +139,8 @@ def build_config(run: dict) -> Tuple[dict, str]:
         instance_name=run["instance"],
         instance_location=f"data/{run['instance']}.{extension}",
         var_factor=run["var_factor"],
-        eta=ETA,
+        eta=run["eta"],
+        max_iters_no_improv=run["tau"],
         beta=run["beta"],
         method=method,
         strategies=all_strategies if strategy in ["adaptive", "quantile"] else ["mean" if strategy == "restart" else strategy],
@@ -154,7 +182,8 @@ def execute(run: dict, run_dir: str, provenance: Dict[str, str]) -> str:
         "nsim_long": config["nsim_long"],
         "seed": run["seed"],
         "instance": run["instance"],
-        "eta": ETA,
+        "eta": run["eta"],
+        "tau": run["tau"],
         "best_scop": best_scop,
         "time": time.time() - start,
         "var_factor": run["var_factor"],
@@ -285,6 +314,8 @@ def merge(args: argparse.Namespace):
 
 
 def compare(args: argparse.Namespace):
+    if "settings" in EXPERIMENTS[args.experiment]:
+        sys.exit("compare only supports the experiments of the results tables, not the preliminary check of eta and tau")
     new_path = os.path.join(args.results_dir, args.label, RESULT_FILES[args.experiment])
     reference_path = os.path.join(args.reference_dir, RESULT_FILES[args.experiment])
     new, reference = label(pd.read_csv(new_path, index_col=0)), label(pd.read_csv(reference_path, index_col=0))
