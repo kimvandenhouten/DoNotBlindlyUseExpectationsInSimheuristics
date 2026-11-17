@@ -13,9 +13,6 @@ Usage:
     python -m scripts.rebuttal.run_experiments status --label test
     python -m scripts.rebuttal.run_experiments merge --label test --experiment main_cvrp
     python -m scripts.rebuttal.run_experiments compare --label test --experiment main_cvrp
-
-For results identical to the published ones, numpy must not use AVX-512 (see README):
-    NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"
 """
 
 import argparse
@@ -225,8 +222,6 @@ def run_experiment(args: argparse.Namespace):
         report(f"code {version}, host {socket.gethostname()}, {args.workers} workers, Slurm job {job}")
         if not clean:
             report("Warning: the code has uncommitted changes, so these results cannot be traced back to a commit.")
-        if not os.environ.get("NPY_DISABLE_CPU_FEATURES"):
-            report("Warning: NPY_DISABLE_CPU_FEATURES is not set; results may differ from the published ones on AVX-512 CPUs.")
         run_dir = os.path.join(args.out_dir, args.label)
         provenance = {"label": args.label, "code_version": version, "slurm_job": job}
         with Pool(args.workers) as pool:

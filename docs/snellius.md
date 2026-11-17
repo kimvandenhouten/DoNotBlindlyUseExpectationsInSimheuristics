@@ -72,7 +72,7 @@ The `#SBATCH` lines at the top of `snellius_job.sh` are the request.
 
 | Line | Meaning |
 |---|---|
-| `--partition=rome` | node type: AMD Rome, 128 cores, no AVX-512 (the alternative `genoa` has 192 cores and AVX-512) |
+| `--partition=rome` | node type: AMD Rome, 128 cores (the alternative `genoa` has 192 cores) |
 | `--nodes=1`, `--ntasks=1`, `--cpus-per-task=128` | one full node for one program that uses all 128 cores |
 | `--time=12:00:00` | maximum wall-clock time; Slurm stops the job after this |
 | `--output=logs/slurm_%A_%a.out` | file for all output, with the job id (`%A`) and the array index (`%a`) |
@@ -81,10 +81,7 @@ A job array starts the same script several times as separate jobs, each on its o
 
 `--export=ALL,LABEL=verify,EXPERIMENT=main_pfsp` passes environment variables to the job. `LABEL` and `EXPERIMENT` are required; the optional `BETAS` restricts the budgets, for instance for a trial run.
 
-The script also sets two kinds of environment variables.
-
-- `NPY_DISABLE_CPU_FEATURES` switches off numpy's AVX-512 code. On CPUs with AVX-512, numpy 1.26 sorts ties in a different order, which changes the runs. Rome nodes have no AVX-512, so the variable is a safeguard in case the script is moved to Genoa.
-- `OMP_NUM_THREADS=1` and similar keep numpy from starting extra threads in each run, since the 128 runs already occupy all cores.
+The script also sets `OMP_NUM_THREADS=1` and similar environment variables, which keep numpy from starting extra threads in each run, since the 128 runs already occupy all cores.
 
 Useful commands on the login node.
 

@@ -170,7 +170,7 @@ class CVRPSolver(Solver):
             """
             Return the nearest neighbors of the customer, excluding the depot.
             """
-            locations = np.argsort(problem.edge_weight[customer])
+            locations = np.argsort(problem.edge_weight[customer], kind="stable")
             return locations[locations != 0]
 
         def nearest_neighbor():

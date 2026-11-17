@@ -120,9 +120,7 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 ## Running the experiments in parallel
 
-`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) in parallel, with one result file per run, and merges these into the result CSVs. It gives the same results as the scripts above. Results identical to the published ones require numpy without AVX-512:
-
-`export NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"`
+`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) in parallel, with one result file per run, and merges these into the result CSVs. It gives the same results as the scripts above. The code at the tag `results-first-submission` reproduces the results of the first submission exactly only with numpy's AVX-512 code switched off; see the README at that tag.
 
 `uv run python -m scripts.rebuttal.run_experiments run --label test --experiment main_pfsp --workers 8`
 

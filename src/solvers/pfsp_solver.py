@@ -107,7 +107,7 @@ class PFSPSolver(Solver):
             # Partial makespan; drop the last (dummy) row of q
             M = np.max(f + q, axis=0)
 
-            return [(idx, M[idx]) for idx in np.argsort(M)]
+            return [(idx, M[idx]) for idx in np.argsort(M, kind="stable")]
 
         def random_removal(state: Solution, rnd_state, n_remove=2) -> Solution:
             """
@@ -156,7 +156,7 @@ class PFSPSolver(Solver):
             [1] Nawaz, M., Enscore Jr, E. E., & Ham, I. (1983). A heuristic algorithm
             for the m-machine, n-job flow-shop sequencing problem. Omega, 11(1), 91-95.
             """
-            largest_first = np.argsort(processing_times.sum(axis=0)).tolist()[::-1]
+            largest_first = np.argsort(processing_times.sum(axis=0), kind="stable").tolist()[::-1]
             solution = Solution([largest_first.pop(0)], [])
 
             for job in largest_first:
