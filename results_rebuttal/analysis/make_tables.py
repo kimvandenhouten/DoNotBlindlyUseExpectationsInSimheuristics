@@ -1,8 +1,9 @@
 """
 Writes every results table of the paper as a LaTeX tabular, one .tex file per table, for use with \\input in the manuscript.
 
-Costs are min-max normalized within each (instance, seed, noise level) group over all methods in the table, so 0 is the
-best and 1 the worst cost found for that group.
+Costs are shown as the relative gap 100 * (cost - best) / best, in percent, where best is the lowest cost found for the
+same instance, seed and noise level by any method at any budget in the table. The tables of the preliminary check of eta
+and tau show the mean cost and its standard deviation over the seeds; they are only made if its results are present.
 
 Usage: python results_rebuttal/analysis/make_tables.py --results-dir results_rebuttal/results_paper --out-dir tables
 """
@@ -16,7 +17,8 @@ import numpy as np
 import pandas as pd
 import scipy.stats as stats
 
-SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30]}
+# The seeds of the experiments in scripts/run_experiments.py; the published results also contain runs with other seeds
+SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30, 2210, 98, 32]}
 BETAS = [50000, 100000, 150000, 200000]
 SINGLE_STRATEGIES = ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1"]
 QUANTILE_METHODS = ["adaptive", "quantile"]
@@ -33,9 +35,10 @@ def load(results_dir: str, file: str, problem: str, noise_levels: List[float]) -
 
 
 def normalize(df: pd.DataFrame, strategies: List[str]) -> pd.DataFrame:
+    """Adds the relative gap in percent to the lowest cost per (instance, seed, noise level) over all methods and budgets."""
     df = df[df["strategy"].isin(strategies)].copy()
-    groups = df.groupby(["instance", "seed", "var_factor"])["best_scop"]
-    df["normalized"] = (df["best_scop"] - groups.transform("min")) / (groups.transform("max") - groups.transform("min"))
+    best = df.groupby(["instance", "seed", "var_factor"])["best_scop"].transform("min")
+    df["normalized"] = 100 * (df["best_scop"] - best) / best
     return df
 
 
@@ -95,6 +98,34 @@ def costs_table(df: pd.DataFrame, noise_levels: List[float], noise_label: Option
     return "\n".join(lines + ["\\hline", "\\end{tabular}"]) + "\n"
 
 
+def tuning_table(df: pd.DataFrame, default: int = 50) -> str:
+    """Mean cost and standard deviation over the seeds per method and budget: first eta varied for mean, then tau varied for
+    each method, with the other parameter at its default. Missing cells are shown as --."""
+    df = df.copy()
+    df["strategy"] = df["strategy"].astype(str)
+    df.loc[df["method"] == "random_restart", "strategy"] = "restart"
+    betas = sorted(df["beta"].unique())
+    cells = df.groupby(["eta", "tau", "strategy", "beta"])["best_scop"].agg(["mean", "std"])
+
+    def row(label: str, eta: int, tau: int, strategy: str) -> str:
+        values = [
+            f"{cells.loc[(eta, tau, strategy, beta), 'mean']:.1f} ({cells.loc[(eta, tau, strategy, beta), 'std']:.1f})"
+            if (eta, tau, strategy, beta) in cells.index
+            else "--"
+            for beta in betas
+        ]
+        return " & ".join([label, MACROS.get(strategy, strategy)] + values) + " \\\\"
+
+    header = "\\textbf{Setting} & \\textbf{Method} & " + " & ".join(f"$\\beta = {beta}$" for beta in betas) + " \\\\"
+    lines = ["\\begin{tabular}{ll" + "r" * len(betas) + "}", "\\hline", header, "\\hline"]
+    settings = cells.index.droplevel("beta").unique()
+    lines += [row(f"$\\eta = {eta}$", eta, tau, s) for eta, tau, s in sorted(settings) if tau == default and s == "mean"]
+    lines.append("\\hline")
+    for strategy in sorted({s for eta, tau, s in settings if eta == default}):
+        lines += [row(f"$\\tau = {tau}$", eta, tau, s) for eta, tau, s in sorted(settings) if eta == default and s == strategy]
+    return "\n".join(lines + ["\\hline", "\\end{tabular}"]) + "\n"
+
+
 def make_tables(results_dir: str) -> Dict[str, str]:
     tables = {}
     noise_label = {0.001: "$\\epsilon=0.001$", 0.5: "$\\epsilon=0.5$", 1.0: "$\\epsilon=1$"}
@@ -110,6 +141,10 @@ def make_tables(results_dir: str) -> Dict[str, str]:
 
         skewed = normalize(load(results_dir, "experiments_skewed", problem, [0.1]), METHODS)
         tables[f"skewness_{problem}_0.1"] = costs_table(skewed, [0.1])
+
+        tuning_path = os.path.join(results_dir, f"tuning_{problem}.csv")
+        if os.path.exists(tuning_path):
+            tables[f"tuning_{problem}"] = tuning_table(pd.read_csv(tuning_path, index_col=0))
     return tables
 
 
