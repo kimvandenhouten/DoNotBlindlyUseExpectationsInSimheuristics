@@ -40,7 +40,8 @@ class BaseSimHeuristicSolver:
         self.common_random_numbers = [self.problem.sampling() for _ in range(self.eta)]
         logger.debug(f"Common random numbers idx 0 is {self.common_random_numbers[0]}")
 
-        np.random.seed(self.config["seed_simulation"])
+        # The final evaluation uses its own scenarios, independent of the eta scenarios on which the solution was chosen
+        np.random.seed([self.config["seed_simulation"], 1])
         self.common_random_numbers_long = [self.problem.sampling() for _ in range(self.nsim_long)]
 
         self.seed = config["seed"]
