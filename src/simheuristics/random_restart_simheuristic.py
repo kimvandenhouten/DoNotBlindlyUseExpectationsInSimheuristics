@@ -22,20 +22,11 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
         self.total_budget_used = 0
         self.restart = 0
 
-        self.initialize_accept(config)
-
     def _random_restart(self):
         """
         Replace solver.current with a random feasible solution.
-
-        Adapt this method to however your Solver/Problem represents
-        and generates solutions.
         """
-
-        random_solution = self.problem.random_solution()
-        print(f"Random restart: {random_solution}")
-        print(random_solution)
-        self.solver.restart(random_solution)
+        self.solver.restart(self.problem.random_solution())
 
     def run_initialization(self):
         self.problem.set_deterministic_representation(mode="mean")
@@ -43,16 +34,12 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
         # Start with a random solution instead of the existing current solution.
         self._random_restart()
 
-        self.current = SimHeuristicSolution(
-            self.solver.current,
-            self.solver.current.objective(),
-            self._simulate_solution(self.solver.current),
+        self.best = copy.deepcopy(
+            SimHeuristicSolution(self.solver.current, self.solver.current.objective(), self._simulate_solution(self.solver.current))
         )
 
-        self.best = copy.deepcopy(self.current)
-
         if self.use_wandb:
-            self.log_to_wandb(self.current.objective(scop=False))
+            self.log_to_wandb(self.best.objective(scop=False))
 
     def run_main_loop(self):
         # Continue while the budget allows at least one search iteration and the simulation of its result
@@ -86,12 +73,8 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
 
             logger.info(f"Restart candidate SCOP objective: " f"{candidate.objective(scop=True)}")
 
-            # Keep your existing acceptance/evaluation mechanism.
-            self.best, self.current = self._evaluate_candidate(
-                self.best,
-                self.current,
-                candidate,
-            )
+            if candidate.objective() < self.best.objective():
+                self.best = candidate
 
             logger.info(f"Best SCOP objective: " f"{self.best.objective(scop=True)}")
             logger.info(f"Total budget used: {self.total_budget_used}")
@@ -103,7 +86,6 @@ class RandomRestartSimHeuristic(BaseSimHeuristicSolver):
         wandb.log(
             {
                 "DCOP_value": dcop_objective,
-                "SCOP_value": self.current.objective(scop=True),
                 "best_SCOP_value": self.best.objective(scop=True),
                 "total_budget_used": self.total_budget_used,
                 "restart": self.restart,
