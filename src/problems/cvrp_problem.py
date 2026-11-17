@@ -50,7 +50,8 @@ class CVRPProblem(Problem):
                 random_sample[i] = a + np.random.poisson(self.var_factor)
         elif self.distribution == "geometric":
             a = self.deterministic_demand
-            random_sample = a + geom(p=self.var_factor).rvs(1)
+            # One independent draw per customer, as X = a + Z holds for each parameter
+            random_sample = a + geom(p=self.var_factor).rvs(len(a))
         else:
             print(f"Unknown distribution {self.distribution}")
         return random_sample
