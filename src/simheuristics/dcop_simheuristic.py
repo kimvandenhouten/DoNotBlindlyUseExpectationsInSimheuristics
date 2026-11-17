@@ -24,11 +24,6 @@ class DCOPSimHeuristic(BaseSimHeuristicSolver):
         self.current_scop_solution = None
         self.best_scop_solution = None
 
-        if config["use_wandb"]:
-            wandb.init(project=config["project_name"])
-
-        # Initialize accept
-        self.initialize_accept(config)
 
     def run_initialization(self):
         # Optimize the DCOP with the mean as deterministic representation

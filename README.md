@@ -32,8 +32,7 @@ src/
 │   ├── adaptive_simheuristic.py        AdaptiveSimHeuristic
 │   ├── dcop_simheuristic.py            DCOPSimHeuristic
 │   ├── standard_simheuristic.py        StandardSimHeuristic
-│   ├── random_restart_simheuristic.py  RandomRestartSimHeuristic
-│   └── expected_value_simheuristic.py  ExpectedValueSimHeuristic (not used in the paper; same runs as mean)
+│   └── random_restart_simheuristic.py  RandomRestartSimHeuristic
 ├── select/                             strategy selection for AdaptiveSimHeuristic
 │   ├── SelectionScheme.py              StrategySelectionScheme: base class
 │   ├── RouletteWheel.py                used in the paper
@@ -43,10 +42,10 @@ src/
 configs/
 ├── base_configs.py                     hyperparameters per method, uniform distributions
 └── skewness_configs.py                 same, geometric distributions (skewness experiments)
-scripts/                                experiment drivers; each writes one CSV row per run to the working directory
-├── main_experiments/                   main, low-variance (ε = 0.001) and skewness experiments
-├── sensitivity_analysis/               sensitivity to η and ρ
-└── rebuttal/                           restart baseline runs for the revision
+scripts/
+└── rebuttal/
+    ├── run_experiments.py              runs all experiments of the paper in parallel, one result file per run
+    └── snellius_job.sh                 job script for the Snellius cluster (docs/snellius.md)
 results/
 ├── results_paper/                      collected results of the paper's experiments
 ├── tuning/, small_budgets/             tuning runs and small-budget runs
@@ -71,8 +70,6 @@ A problem class provides `set_deterministic_representation` (sets the parameter 
 | `standard` | `StandardSimHeuristic` | ALNS with the mean; every new best DCOP solution is simulated |
 | `restart` | `RandomRestartSimHeuristic` | ALNS with the mean from a new random solution in every outer iteration |
 
-`ExpectedValueSimHeuristic` implements the `mean` loop without strategy selection. The experiments in the paper use `AdaptiveSimHeuristic` with `["mean"]` instead; both give identical runs for the same seed.
-
 ### One run of `AdaptiveSimHeuristic`
 
 1. Set the representation of the first strategy and simulate the initial solution.
@@ -84,13 +81,15 @@ A problem class provides `set_deterministic_representation` (sets the parameter 
 The ALNS state (current solution, best DCOP solution, temperature, operator weights) is kept between outer iterations; only the representation changes. Because `objective()` reads the current representation, all stored solutions are evaluated under the new p as soon as it is set. The budget counts one unit per ALNS iteration and η units per short simulation.
 
 # Installation and reproducing our results
-## Installation with uv (after cloning or forking the repository)
+## Installation with uv
 
-We make use of uv (https://github.com/astral-sh/uv) for the installation and testing.
+We make use of uv (https://github.com/astral-sh/uv) for the installation and testing. `--frozen` installs the exact versions in `uv.lock`.
 
-`cd quantile-simheuristics`
+`git clone https://github.com/kimvandenhouten/DoNotUseExpectationsInSimheuristics.git`
 
-`uv sync --all-extras --all-groups`
+`cd DoNotUseExpectationsInSimheuristics`
+
+`uv sync --frozen --all-extras --all-groups`
 
 ## Before committing / pushing
 
@@ -102,25 +101,11 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 ## Running the experiments
 
-`uv run python -m scripts.main_experiments.main_experiments_pfsp`
+`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) and the preliminary check of η and τ in parallel, with one result file per run, and merges these into the result CSVs. Its run grids are those of the paper (`docs/snellius.md`). The code behind the results of the first submission is at the tag `results-first-submission`.
 
-`uv run python -m scripts.main_experiments.main_experiments_cvrp`
+Before the other experiments, `tuning_cvrp` and `tuning_pfsp` check the simulation budget η and the stopping parameter τ, on seeds 1, 2 and 3, which the other experiments do not use. One of the two is varied over {10, 50, 100, 200} with the other at 50: η for `mean`, and τ for `mean`, `quantile` and `restart`. The other experiments use the values `ETA` and `TAU` in the runner, which are set based on this check.
 
-`uv run python -m scripts.main_experiments.skewness_experiments_pfsp`
-
-`uv run python -m scripts.main_experiments.skewness_experiments_cvrp`
-
-`uv run python -m scripts.rebuttal.extra_experiments_cvrp`
-
-`uv run python -m scripts.rebuttal.extra_experiments_pfsp`
-
-`uv run python -m scripts.rebuttal.extra_skewness_experiments_cvrp`
-
-`uv run python -m scripts.rebuttal.extra_skewness_experiments_pfsp`
-
-## Running the experiments in parallel
-
-`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) and the preliminary check of η and τ in parallel, with one result file per run, and merges these into the result CSVs. Its run grids are those of the paper (`docs/snellius.md`); a run with the same settings gives the same result as with the scripts above. The code at the tag `results-first-submission` reproduces the results of the first submission exactly only with numpy's AVX-512 code switched off; see the README at that tag.
+The full experiments take about 1,000 core-hours, mostly PFSP, and are meant for a cluster (`docs/snellius.md`). Locally, `--betas 50000` limits a run to the smallest budget, for instance for a trial.
 
 `uv run python -m scripts.rebuttal.run_experiments run --label test --experiment main_pfsp --workers 8`
 
@@ -132,6 +117,6 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 `uv run python results_rebuttal/analysis/make_tables.py --results-dir results_new/test --out-dir tables_test`
 
-The label keeps runs of different code versions apart: run files, merged results and logs go to `runs/<label>/`, `results_new/<label>/` and `logs/<label>/`. Each result row also records the label, the git commit of the code, the Slurm job, the node and the finishing time.
+Every set of runs gets a label, a name you choose, for example `test` for a trial or `revision` for the runs of the paper. The run files, merged results and logs of a label go to `runs/<label>/`, `results_new/<label>/` and `logs/<label>/`, so sets of runs with different code versions or purposes stay apart. Repeating a command with the same label skips the runs that already have a result file, so an interrupted set can be resumed. Each result row also records the label, the git commit of the code, the Slurm job, the node and the finishing time.
 
 See [docs/snellius.md](docs/snellius.md) for running them on the Snellius cluster with Slurm.

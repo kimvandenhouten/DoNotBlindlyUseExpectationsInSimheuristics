@@ -62,7 +62,7 @@ Each experiment corresponds to one result CSV and to the tables built from it. T
 | `tuning_cvrp` | CVRP CMT1, uniform demands | 1, 2, 3 | ε = 1 | η for `mean`, τ for `mean`, `quantile` and `restart` (15 settings) | 90 | `tuning_cvrp.csv` |
 | `tuning_pfsp` | PFSP tai50_20_1, uniform processing times | 1, 2, 3 | ε = 1 | η for `mean`, τ for `mean`, `quantile` and `restart` (15 settings) | 90 | `tuning_pfsp.csv` |
 
-The six methods are `quantile`, `adaptive`, `mean`, `dcop`, `standard` and `restart`. In the skewness experiments, λ is the success probability of the geometric distribution (appendix of the paper), and `quantile` and `adaptive` use the mean and p = 0.1, ..., 0.9, since the 1-quantile of a geometric distribution is unbounded. `build_config` in the runner sets the configuration of each run as the original scripts do, with the outer acceptance `hill_climbing` from `configs/` in all experiments. The published main experiments ran `adaptive`, `mean` and the single-p strategies with a different outer acceptance (accept only strictly better solutions, drawing a random number otherwise); the code that reproduces the published results exactly is tagged `results-first-submission`.
+The six methods are `quantile`, `adaptive`, `mean`, `dcop`, `standard` and `restart`. In the skewness experiments, λ is the success probability of the geometric distribution (appendix of the paper), and `quantile` and `adaptive` use the mean and p = 0.1, ..., 0.9, since the 1-quantile of a geometric distribution is unbounded. `build_config` in the runner sets the configuration of each run from `configs/`. The code behind the results of the first submission is at the tag `results-first-submission`.
 
 Every run gets its seed from its own configuration. Results therefore do not depend on the order of the runs or on how many run at the same time.
 
@@ -119,7 +119,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh   # installs uv in your home dir
 uv sync --frozen                                  # installs Python 3.10 and the exact versions from uv.lock
 ```
 
-`--frozen` installs the versions in `uv.lock` without updating them. This matters because the results depend on the numpy version (1.26.4).
+`--frozen` installs the versions in `uv.lock` without updating them, so every run uses the same package versions.
 
 Cloning with `git@github.com:` and pushing from Snellius require an SSH key that GitHub knows. Create one with `ssh-keygen -t ed25519`, add the contents of `~/.ssh/id_ed25519.pub` to GitHub under Settings, SSH and GPG keys, and set your name and email with `git config --global user.name` and `git config --global user.email`.
 

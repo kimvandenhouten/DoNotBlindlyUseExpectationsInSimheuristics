@@ -3,12 +3,7 @@ base_config = {
     "distribution": "uniform",
     "max_iters_no_improv": 50,
     "problem": "pfsp_tardiness",
-    "current_update": False,
     "seed_simulation": 234,
-    "warmstart_with_mean": False,
-    "max_iters_warmstart": 0,
-    "accept_simheuristic": "hill_climbing",
-    "accept_simheuristic_kwargs": {},
     "accept": "simulated_annealing",
     "accept_kwargs": {
         "start_temperature": 500,
@@ -16,7 +11,6 @@ base_config = {
         "method": "exponential",
         "step": 0.99,
     },
-    "method": "expected_value",
 }
 
 base_config_adaptive = {
@@ -24,16 +18,11 @@ base_config_adaptive = {
     "distribution": "uniform",
     "max_iters_no_improv": 50,
     "problem": "pfsp_tardiness",
-    "current_update": False,
     "seed_simulation": 234,
     "strategies": ["mean", 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
-    "warmstart_with_mean": False,
-    "max_iters_warmstart": 0,
     "select_strategy": "roulette_wheel",
     "select_scores": [20, 5, 0.5],
     "select_decay": 0.8,
-    "accept_simheuristic": "hill_climbing",
-    "accept_simheuristic_kwargs": {},
     "accept": "simulated_annealing",
     "accept_kwargs": {
         "start_temperature": 500,
@@ -41,7 +30,6 @@ base_config_adaptive = {
         "method": "exponential",
         "step": 0.99,
     },
-    "method": "adaptive",
 }
 
 base_config_quantile = {
@@ -51,14 +39,9 @@ base_config_quantile = {
     "problem": "pfsp_tardiness",
     "seed_simulation": 234,
     "strategies": ["mean", 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
-    "current_update": False,
-    "warmstart_with_mean": False,
-    "max_iters_warmstart": 0,
     "select_strategy": "roulette_wheel",
     "select_scores": [0, 0, 0],
     "select_decay": 1,
-    "accept_simheuristic": "hill_climbing",
-    "accept_simheuristic_kwargs": {},
     "accept": "simulated_annealing",
     "accept_kwargs": {
         "start_temperature": 500,
@@ -66,5 +49,4 @@ base_config_quantile = {
         "method": "exponential",
         "step": 0.99,
     },
-    "method": "adaptive",
 }

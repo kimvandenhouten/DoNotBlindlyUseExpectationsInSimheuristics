@@ -28,9 +28,6 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
         self.current_scop_solution = None
         self.best_scop_solution = None
 
-        # Initialize accept
-        self.initialize_accept(config)
-
         # Initialize select
         self.initialize_select_strategy()
 
@@ -79,20 +76,6 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
 
         if self.use_wandb:
             self.log_to_wandb(self.best.objective(scop=False), self.best.objective(scop=True))
-
-        # Initialize the best solution of the adaptive simheuristic
-        if self.config["warmstart_with_mean"]:
-            max_budget = self.config["beta"] - self.total_budget_used - self.eta
-            iterations = self.solver.run_solver_max_iters_no_improv(self.config["max_iters_warmstart"], max_budget)
-            self.total_budget_used += iterations
-
-            # Update and log to wandb
-            self.best = copy.deepcopy(
-                SimHeuristicSolution(self.solver.current, self.solver.current.objective(), self._simulate_solution(self.solver.current))
-            )
-
-            if self.use_wandb:
-                self.log_to_wandb(self.best.objective(scop=False), self.best.objective(scop=True))
 
     def run_main_loop(self):
         s_idx = 0
