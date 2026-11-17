@@ -356,7 +356,7 @@ results/*
 !results/revision/
 !results/*/logs/*.log
 
-# Output of scripts/rebuttal/run_experiments.py
+# Output of scripts/run_experiments.py
 runs/
 results_new/
 logs/*

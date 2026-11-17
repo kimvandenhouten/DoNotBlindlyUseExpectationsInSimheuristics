@@ -43,9 +43,8 @@ configs/
 ├── base_configs.py                     hyperparameters per method, uniform distributions
 └── skewness_configs.py                 same, geometric distributions (skewness experiments)
 scripts/
-└── rebuttal/
-    ├── run_experiments.py              runs all experiments of the paper in parallel, one result file per run
-    └── snellius_job.sh                 job script for the Snellius cluster (docs/snellius.md)
+├── run_experiments.py                  runs all experiments of the paper in parallel, one result file per run
+└── snellius_job.sh                     job script for the Snellius cluster (docs/snellius.md)
 results/
 ├── results_paper/                      collected results of the paper's experiments
 ├── tuning/, small_budgets/             tuning runs and small-budget runs
@@ -101,19 +100,19 @@ We make use of pre-commit (https://pre-commit.com/) for formatting of our files.
 
 ## Running the experiments
 
-`scripts/rebuttal/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) and the preliminary check of η and τ in parallel, with one result file per run, and merges these into the result CSVs. Its run grids are those of the paper (`docs/snellius.md`). The code behind the results of the first submission is at the tag `results-first-submission`.
+`scripts/run_experiments.py` runs the experiments behind the results tables of the paper (main, low-variance and skewness experiments, each including `restart`) and the preliminary check of η and τ in parallel, with one result file per run, and merges these into the result CSVs. Its run grids are those of the paper (`docs/snellius.md`). The code behind the results of the first submission is at the tag `results-first-submission`.
 
 Before the other experiments, `tuning_cvrp` and `tuning_pfsp` check the simulation budget η and the stopping parameter τ, on seeds 1, 2 and 3, which the other experiments do not use. One of the two is varied over {10, 50, 100, 200} with the other at 50: η for `mean`, and τ for `mean`, `quantile` and `restart`. The other experiments use the values `ETA` and `TAU` in the runner, which are set based on this check.
 
 The full experiments take about 1,000 core-hours, mostly PFSP, and are meant for a cluster (`docs/snellius.md`). Locally, `--betas 50000` limits a run to the smallest budget, for instance for a trial.
 
-`uv run python -m scripts.rebuttal.run_experiments run --label test --experiment main_pfsp --workers 8`
+`uv run python -m scripts.run_experiments run --label test --experiment main_pfsp --workers 8`
 
-`uv run python -m scripts.rebuttal.run_experiments status --label test`
+`uv run python -m scripts.run_experiments status --label test`
 
-`uv run python -m scripts.rebuttal.run_experiments merge --label test --experiment main_pfsp`
+`uv run python -m scripts.run_experiments merge --label test --experiment main_pfsp`
 
-`uv run python -m scripts.rebuttal.run_experiments compare --label test --experiment main_pfsp`
+`uv run python -m scripts.run_experiments compare --label test --experiment main_pfsp`
 
 `uv run python results_rebuttal/analysis/make_tables.py --results-dir results_new/test --out-dir tables_test`
 

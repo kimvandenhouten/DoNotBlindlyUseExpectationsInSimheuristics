@@ -6,12 +6,12 @@ This guide explains how to run the experiments of the paper in parallel on Snell
 
 Two files do the work.
 
-- `scripts/rebuttal/run_experiments.py` is a Python runner with four subcommands.
+- `scripts/run_experiments.py` is a Python runner with four subcommands.
   - `run` executes the runs of one experiment in parallel and writes one small CSV per run.
   - `status` counts per experiment how many runs are done, also while a job is running.
   - `merge` collects the run files into one CSV per experiment, in the same format as the published results in `results_rebuttal/results_paper/`, and copies the logs of the label next to it.
   - `compare` matches the merged CSV row by row with the published CSV, reports every run whose cost differs and saves this report next to the merged CSV.
-- `scripts/rebuttal/snellius_job.sh` is a Slurm job script. It asks Snellius for a full compute node and starts `run_experiments.py run` on it.
+- `scripts/snellius_job.sh` is a Slurm job script. It asks Snellius for a full compute node and starts `run_experiments.py run` on it.
 
 The runner works the same on a laptop, so it can be tried locally first (see the README).
 
@@ -103,7 +103,7 @@ Use one node per experiment (`--array=0`) and submit all experiments at once; th
 There are three ways to follow a job.
 
 - `squeue --me` shows whether the job is still waiting or running.
-- `uv run python -m scripts.rebuttal.run_experiments status --label verify` shows for each experiment how many runs are done and when the last one finished.
+- `uv run python -m scripts.run_experiments status --label verify` shows for each experiment how many runs are done and when the last one finished.
 - The task log `logs/<label>/<start time>_<experiment>_job<job id>_task<k>.log` starts with the label, the experiment, the number of runs, the git commit of the code, the node and the job id, and then has one line per finished run with its time stamp, a counter and its run time, for example `2026-11-20 14:03:12 [183/512] wrote runs/verify/main_pfsp/... (412 s)`. It ends with `finished`. `tail -f` on the log follows it live.
 
 The methods themselves log every iteration; the runner suppresses this output, except for errors. If a job stops without `finished` in its log, the reason is in `logs/slurm_<job id>_<k>.out`.
@@ -128,14 +128,14 @@ Cloning with `git@github.com:` and pushing from Snellius require an SSH key that
 Submit from the repository root, because the job runs in the directory it was submitted from and reads the instances from `data/`.
 
 ```bash
-sbatch --array=0 --export=ALL,LABEL=verify,EXPERIMENT=main_cvrp,BETAS=50000 scripts/rebuttal/snellius_job.sh
+sbatch --array=0 --export=ALL,LABEL=verify,EXPERIMENT=main_cvrp,BETAS=50000 scripts/snellius_job.sh
 ```
 
 This runs the 320 runs of `main_cvrp` at β = 50,000 on one node. Afterwards:
 
 ```bash
-uv run python -m scripts.rebuttal.run_experiments merge --label verify --experiment main_cvrp
-uv run python -m scripts.rebuttal.run_experiments compare --label verify --experiment main_cvrp
+uv run python -m scripts.run_experiments merge --label verify --experiment main_cvrp
+uv run python -m scripts.run_experiments compare --label verify --experiment main_cvrp
 ```
 
 `merge` reports the missing runs (here all runs with β > 50,000). `compare` should report that all common runs are equal, and the remaining runs as only in the reference. The run times are in the task log and in the column `time` of the merged CSV, and `sacct` shows the memory use (the node has 2 GiB per core).
@@ -146,7 +146,7 @@ Submit each experiment under the same label; the trial runs are then skipped.
 
 ```bash
 for experiment in main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp; do
-    sbatch --array=0 --export=ALL,LABEL=verify,EXPERIMENT=$experiment scripts/rebuttal/snellius_job.sh
+    sbatch --array=0 --export=ALL,LABEL=verify,EXPERIMENT=$experiment scripts/snellius_job.sh
 done
 ```
 
@@ -157,8 +157,8 @@ A job that hit the time limit or failed can be submitted again with the same com
 For each experiment:
 
 ```bash
-uv run python -m scripts.rebuttal.run_experiments merge --label verify --experiment main_pfsp
-uv run python -m scripts.rebuttal.run_experiments compare --label verify --experiment main_pfsp
+uv run python -m scripts.run_experiments merge --label verify --experiment main_pfsp
+uv run python -m scripts.run_experiments compare --label verify --experiment main_pfsp
 ```
 
 When all experiments are merged, the tables follow from

@@ -9,10 +9,10 @@ Every set of runs gets a label (for instance the phase of the revision it belong
 results and logs of different code versions apart: runs/<label>/, results_new/<label>/ and logs/<label>/.
 
 Usage:
-    python -m scripts.rebuttal.run_experiments run --label test --experiment main_cvrp --workers 8
-    python -m scripts.rebuttal.run_experiments status --label test
-    python -m scripts.rebuttal.run_experiments merge --label test --experiment main_cvrp
-    python -m scripts.rebuttal.run_experiments compare --label test --experiment main_cvrp
+    python -m scripts.run_experiments run --label test --experiment main_cvrp --workers 8
+    python -m scripts.run_experiments status --label test
+    python -m scripts.run_experiments merge --label test --experiment main_cvrp
+    python -m scripts.run_experiments compare --label test --experiment main_cvrp
 """
 
 import argparse
