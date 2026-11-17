@@ -314,12 +314,14 @@ def merge(args: argparse.Namespace):
 
 
 def compare(args: argparse.Namespace):
-    if "settings" in EXPERIMENTS[args.experiment]:
-        sys.exit("compare only supports the experiments of the results tables, not the preliminary check of eta and tau")
+    # The runs of the preliminary check also differ in eta and tau
+    keys = KEYS + (["eta", "tau"] if "settings" in EXPERIMENTS[args.experiment] else [])
     new_path = os.path.join(args.results_dir, args.label, RESULT_FILES[args.experiment])
     reference_path = os.path.join(args.reference_dir, RESULT_FILES[args.experiment])
+    if not os.path.exists(reference_path):
+        sys.exit(f"No reference results {reference_path}; set --reference-dir, for example to results/revision")
     new, reference = label(pd.read_csv(new_path, index_col=0)), label(pd.read_csv(reference_path, index_col=0))
-    both = new.merge(reference, on=KEYS, how="outer", suffixes=("", "_reference"), indicator=True)
+    both = new.merge(reference, on=keys, how="outer", suffixes=("", "_reference"), indicator=True)
     matched = both[both["_merge"] == "both"]
     equal = (matched["best_scop"] - matched["best_scop_reference"]).abs() <= args.tolerance
     lines = [
@@ -328,7 +330,7 @@ def compare(args: argparse.Namespace):
         f"  only in new results: {(both['_merge'] == 'left_only').sum()}, only in reference: {(both['_merge'] == 'right_only').sum()}",
     ]
     if (~equal).any():
-        lines.append(matched.loc[~equal, KEYS + ["best_scop", "best_scop_reference"]].to_string(index=False))
+        lines.append(matched.loc[~equal, keys + ["best_scop", "best_scop_reference"]].to_string(index=False))
     report = "\n".join(lines) + "\n"
     print(report, end="")
     report_path = os.path.join(args.results_dir, args.label, f"compare_{args.experiment}.txt")
