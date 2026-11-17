@@ -124,7 +124,7 @@ The option `--experiment` selects one of these experiments; `docs/snellius.md` l
 | `skewed_cvrp`, `skewed_pfsp` | skewness, nominal value plus a geometric distribution with λ = 0.1; the six methods |
 | `tuning_cvrp`, `tuning_pfsp` | preliminary check of η and τ (see below) |
 
-Before the other experiments, `tuning_cvrp` and `tuning_pfsp` check the simulation budget η and the stopping parameter τ, on seeds 1, 2 and 3, which the other experiments do not use. One of the two is varied over {10, 50, 100, 200} with the other at 50: η for `mean`, and τ for `mean`, `quantile` and `restart`. The other experiments use the values `ETA` and `TAU` in the runner, which are set based on this check.
+Before the other experiments, `tuning_cvrp` and `tuning_pfsp` check the simulation budget η and the stopping parameter τ, on seeds 1, 2 and 3, which the other experiments do not use. One of the two is varied over {10, 50, 100, 200} with the other at 50: η for `mean`, and τ for `mean`, `quantile` and `restart`. The other experiments use the values `ETA`, `TAU` and `TAU_RESTART` in the runner, which are set based on this check: η = 50 and τ = 50, except for `restart`, where τ sets how often the search restarts from a random solution and τ = 100.
 
 The full experiments take about 1,000 core-hours, mostly PFSP, and are meant for a cluster (`docs/snellius.md`). Locally, `--betas 50000` limits a run to the smallest budget, for instance for a trial.
 

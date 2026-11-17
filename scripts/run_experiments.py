@@ -49,6 +49,9 @@ METHODS = ["quantile", "adaptive", "mean", "dcop", "standard", "restart"]
 # Simulation budget per solution and number of iterations without improvement that ends a search (max_iters_no_improv)
 ETA = 50
 TAU = 50
+# In restart, tau sets how often the search restarts from a random solution; the preliminary check showed that tau = 50
+# is clearly worse for restart than tau = 100, while 100 and 200 did not differ beyond the spread between the seeds
+TAU_RESTART = 100
 # The preliminary check of eta and tau, on seeds that the other experiments do not use, varies one of them over these
 # values with the other at 50: eta for mean, as it sets the simulation budget per solution in the same way for all
 # methods, and tau for mean, quantile (where it also sets how often p switches) and restart (where it sets how often the
@@ -103,7 +106,9 @@ def runs(experiment: str) -> List[dict]:
         for instance in spec.get("instances", INSTANCES[spec["problem"]])
         for noise in spec["noise"]
         for beta in spec.get("betas", BETAS)
-        for eta, tau, strategy in spec.get("settings", [(ETA, TAU, strategy) for strategy in spec.get("strategies", [])])
+        for eta, tau, strategy in spec.get(
+            "settings", [(ETA, TAU_RESTART if strategy == "restart" else TAU, strategy) for strategy in spec.get("strategies", [])]
+        )
     ]
 
 
