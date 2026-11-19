@@ -120,7 +120,7 @@ The option `--experiment` selects one of these experiments; `docs/snellius.md` l
 | `--experiment` | Experiment |
 |---|---|
 | `main_cvrp`, `main_pfsp` | main experiments, uniform distributions with ε ∈ {0.5, 1}; the six methods and the single-p strategies |
-| `low_variance_cvrp`, `low_variance_pfsp` | low variance, uniform distributions with ε = 0.001; the six methods |
+| `low_variance_cvrp`, `low_variance_pfsp` | lower variance, uniform distributions with ε = 0.25; the six methods |
 | `skewed_cvrp`, `skewed_pfsp` | skewness, nominal value plus a geometric distribution with λ = 0.1; the six methods |
 | `tuning_cvrp`, `tuning_pfsp` | preliminary check of η and τ (see below) |
 

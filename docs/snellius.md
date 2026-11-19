@@ -55,8 +55,8 @@ Each experiment corresponds to one result CSV and to the tables built from it. T
 |---|---|---|---|---|---|---|
 | `main_cvrp` | CVRP, uniform demands | 20, 30, 2210, 98, 32 | ε ∈ {0.5, 1} | 6 methods + single p = 0.1, ..., 1 | 1,280 | `main_experiments_cvrp.csv` |
 | `main_pfsp` | PFSP, uniform processing times | 20, 30, 2210, 98, 32 | ε ∈ {0.5, 1} | 6 methods + single p = 0.1, ..., 1 | 1,280 | `main_experiments_pfsp.csv` |
-| `low_variance_cvrp` | CVRP, uniform demands | 20, 30, 2210, 98, 32 | ε = 0.001 | 6 methods | 240 | `experiments_low_variance_cvrp.csv` |
-| `low_variance_pfsp` | PFSP, uniform processing times | 20, 30, 2210, 98, 32 | ε = 0.001 | 6 methods | 240 | `experiments_low_variance_pfsp.csv` |
+| `low_variance_cvrp` | CVRP, uniform demands | 20, 30, 2210, 98, 32 | ε = 0.25 | 6 methods | 240 | `experiments_low_variance_cvrp.csv` |
+| `low_variance_pfsp` | PFSP, uniform processing times | 20, 30, 2210, 98, 32 | ε = 0.25 | 6 methods | 240 | `experiments_low_variance_pfsp.csv` |
 | `skewed_cvrp` | CVRP, nominal demand + geometric | 20, 30, 2210, 98, 32 | λ = 0.1 | 6 methods | 240 | `experiments_skewed_cvrp.csv` |
 | `skewed_pfsp` | PFSP, nominal processing time + geometric | 20, 30, 2210, 98, 32 | λ = 0.1 | 6 methods | 240 | `experiments_skewed_pfsp.csv` |
 | `tuning_cvrp` | CVRP CMT1, uniform demands | 1, 2, 3 | ε = 1 | η for `mean`, τ for `mean`, `quantile` and `restart` (15 settings) | 90 | `tuning_cvrp.csv` |

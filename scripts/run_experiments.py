@@ -67,8 +67,8 @@ TUNING_SPEC = {"seeds": [1, 2, 3], "betas": [50000, 200000], "noise": [1], "sett
 EXPERIMENTS: Dict[str, dict] = {
     "main_cvrp": {"problem": "cvrp", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
     "main_pfsp": {"problem": "pfsp_tardiness", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES},
-    "low_variance_cvrp": {"problem": "cvrp", "noise": [0.001], "strategies": METHODS},
-    "low_variance_pfsp": {"problem": "pfsp_tardiness", "noise": [0.001], "strategies": METHODS},
+    "low_variance_cvrp": {"problem": "cvrp", "noise": [0.25], "strategies": METHODS},
+    "low_variance_pfsp": {"problem": "pfsp_tardiness", "noise": [0.25], "strategies": METHODS},
     "skewed_cvrp": {"problem": "cvrp", "noise": [0.1], "strategies": METHODS, "skewed": True},
     "skewed_pfsp": {"problem": "pfsp_tardiness", "noise": [0.1], "strategies": METHODS, "skewed": True},
     "tuning_cvrp": {"problem": "cvrp", "instances": ["CMT1"], **TUNING_SPEC},

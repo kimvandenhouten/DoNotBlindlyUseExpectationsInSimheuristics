@@ -128,16 +128,16 @@ def tuning_table(df: pd.DataFrame, default: int = 50) -> str:
 
 def make_tables(results_dir: str) -> Dict[str, str]:
     tables = {}
-    noise_label = {0.001: "$\\epsilon=0.001$", 0.5: "$\\epsilon=0.5$", 1.0: "$\\epsilon=1$"}
+    noise_label = {0.25: "$\\epsilon=0.25$", 0.5: "$\\epsilon=0.5$", 1.0: "$\\epsilon=1$"}
     for problem in ["cvrp", "pfsp"]:
         main = load(results_dir, "main_experiments", problem, [0.5, 1])
         main_normalized = normalize(main, METHODS + SINGLE_STRATEGIES)
         tables[f"main_{problem}"] = main_table(main_normalized)
         tables[f"stat_{problem}"] = test_table(main_normalized)
 
-        low_variance = load(results_dir, "experiments_low_variance", problem, [0.001])
+        low_variance = load(results_dir, "experiments_low_variance", problem, [0.25])
         variance = normalize(pd.concat([low_variance, main]), METHODS)
-        tables[f"effect_variances_{problem}"] = costs_table(variance, [0.001, 0.5, 1.0], noise_label)
+        tables[f"effect_variances_{problem}"] = costs_table(variance, [0.25, 0.5, 1.0], noise_label)
 
         skewed = normalize(load(results_dir, "experiments_skewed", problem, [0.1]), METHODS)
         tables[f"skewness_{problem}_0.1"] = costs_table(skewed, [0.1])
