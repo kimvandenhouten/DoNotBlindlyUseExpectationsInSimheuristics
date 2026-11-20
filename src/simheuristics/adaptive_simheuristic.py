@@ -6,6 +6,7 @@ import wandb
 
 from src.problem import Problem
 from src.select.Outcome import Outcome
+from src.select.RouletteWheel import RouletteWheel
 from src.simheuristic import BaseSimHeuristicSolver, SimHeuristicSolution
 from src.solver import Solver
 from src.utils import get_logger
@@ -32,23 +33,13 @@ class AdaptiveSimHeuristic(BaseSimHeuristicSolver):
         self.initialize_select_strategy()
 
     def initialize_select_strategy(self):
-        strategy_type = self.config["select_strategy"]
-        if strategy_type == "random_select":
-            from src.select.RandomSelect import RandomSelect
-
-            self.select = RandomSelect(num_strategies=len(self.strategies))
-        elif strategy_type == "roulette_wheel":
-            from src.select.RouletteWheel import RouletteWheel
-
-            self.select = RouletteWheel(
-                scores=self.config["select_scores"], decay=self.config["select_decay"], num_strategies=len(self.strategies)
-            )
-        elif strategy_type == "aUCB":
-            from src.select.AlphaUCB import AlphaUCB
-
-            self.select = AlphaUCB(scores=self.config["select_scores"], alpha=0.05, num_strategies=len(self.strategies))
-        else:
+        # quantile uses the Roulette Wheel with all scores 0 and decay 1, so that its weights stay equal and the strategy is
+        # selected uniformly at random; adaptive uses the scores and decay of the paper
+        if self.config["select_strategy"] != "roulette_wheel":
             raise NotImplementedError("Invalid select strategy")
+        self.select = RouletteWheel(
+            scores=self.config["select_scores"], decay=self.config["select_decay"], num_strategies=len(self.strategies)
+        )
 
     def determine_outcome(self, best_scop, new_best_scop, new_best_dcop_found) -> Outcome:
         if new_best_scop < best_scop:

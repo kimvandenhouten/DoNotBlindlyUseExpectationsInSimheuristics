@@ -24,7 +24,6 @@ class DCOPSimHeuristic(BaseSimHeuristicSolver):
         self.current_scop_solution = None
         self.best_scop_solution = None
 
-
     def run_initialization(self):
         # Optimize the DCOP with the mean as deterministic representation
         self.problem.set_deterministic_representation(mode="mean")
