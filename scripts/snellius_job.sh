@@ -3,12 +3,12 @@
 # See docs/snellius.md for the full workflow.
 #
 # Usage, from the repository root (uv installed, `uv sync --frozen` done once):
-#   sbatch --array=0 --export=ALL,LABEL=verify,EXPERIMENT=main_cvrp,BETAS=50000 scripts/snellius_job.sh   # trial run
-#   sbatch --array=0-1 --export=ALL,LABEL=verify,EXPERIMENT=main_pfsp scripts/snellius_job.sh
+#   sbatch --array=0 --export=ALL,LABEL=repro,EXPERIMENT=low_variance_cvrp,BETAS=50000 scripts/snellius_job.sh   # trial run
+#   sbatch --array=0-1 --export=ALL,LABEL=repro,EXPERIMENT=main_pfsp scripts/snellius_job.sh
 # Progress and results, on the login node:
-#   uv run python -m scripts.run_experiments status --label verify
-#   uv run python -m scripts.run_experiments merge --label verify --experiment main_pfsp
-#   uv run python -m scripts.run_experiments compare --label verify --experiment main_pfsp
+#   uv run python -m scripts.run_experiments status --label repro
+#   uv run python -m scripts.run_experiments merge --label repro --experiment main_pfsp
+#   uv run python -m scripts.run_experiments compare --label repro --experiment main_pfsp
 # Runs whose result file exists are skipped, so a job can simply be resubmitted after a time-out.
 
 #SBATCH --job-name=simheuristics
@@ -20,8 +20,8 @@
 #SBATCH --output=logs/slurm_%A_%a.out
 
 set -euo pipefail
-: "${LABEL:?Set LABEL, e.g. --export=ALL,LABEL=verify,EXPERIMENT=main_pfsp}"
-: "${EXPERIMENT:?Set EXPERIMENT, e.g. --export=ALL,LABEL=verify,EXPERIMENT=main_pfsp}"
+: "${LABEL:?Set LABEL, e.g. --export=ALL,LABEL=repro,EXPERIMENT=main_pfsp}"
+: "${EXPERIMENT:?Set EXPERIMENT, e.g. --export=ALL,LABEL=repro,EXPERIMENT=main_pfsp}"
 
 # One thread per run; the parallelism comes from running many runs at once
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1

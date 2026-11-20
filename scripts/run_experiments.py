@@ -349,7 +349,7 @@ if __name__ == "__main__":
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ["run", "status", "merge", "compare"]:
         command = commands.add_parser(name)
-        command.add_argument("--label", required=True, help="name of this set of runs, e.g. verify or revision")
+        command.add_argument("--label", required=True, help="name of this set of runs, e.g. test or repro")
         command.add_argument("--experiment", required=name != "status", choices=list(EXPERIMENTS))
         if name in ["run", "status", "merge"]:
             command.add_argument("--out-dir", default="runs", help="folder with one result file per run, per label")
