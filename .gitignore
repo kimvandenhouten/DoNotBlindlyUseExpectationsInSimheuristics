@@ -351,10 +351,9 @@ Temporary Items
 
 # End of https://www.toptal.com/developers/gitignore/api/macos
 results/*
-# Committed results of the Snellius runs, see docs/snellius.md
-!results/verify/
+# The results in the paper, see docs/snellius.md
 !results/revision/
-!results/*/logs/*.log
+!results/revision/logs/*.log
 
 # Output of scripts/run_experiments.py
 runs/

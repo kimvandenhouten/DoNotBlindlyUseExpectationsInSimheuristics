@@ -1,7 +1,0 @@
-,beta,nsim_long,seed,instance,eta,best_scop,time,var_factor,method,strategy
-0,50000,5000,20,tai50_20_1_deadlines,50,2888.5048,412.0047550201416,0.5,random_restart,mean
-1,50000,5000,20,tai50_20_1_deadlines,50,2920.4096,422.9680268764496,1.0,random_restart,mean
-2,50000,5000,20,tai50_20_8_deadlines,50,2701.5422,429.7974908351898,0.5,random_restart,mean
-3,50000,5000,20,tai50_20_8_deadlines,50,2740.0862,431.6408460140228,1.0,random_restart,mean
-4,50000,5000,30,tai50_20_1_deadlines,50,2972.0,496.70456409454346,0.5,random_restart,mean
-5,50000,5000,30,tai50_20_1_deadlines,50,3012.7442,455.4831783771515,1.0,random_restart,mean

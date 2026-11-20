@@ -5,7 +5,7 @@ Costs are shown as the relative gap 100 * (cost - best) / best, in percent, wher
 same instance, seed and noise level by any method at any budget in the table. The tables of the preliminary check of eta
 and tau show the mean cost and its standard deviation over the seeds; they are only made if its results are present.
 
-Usage: python results_rebuttal/analysis/make_tables.py --results-dir results_rebuttal/results_paper --out-dir tables
+Usage, from the repository root: python -m scripts.make_tables --results-dir results/revision --out-dir tables
 """
 
 import argparse
@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 import scipy.stats as stats
 
-# The seeds of the experiments in scripts/run_experiments.py; the published results also contain runs with other seeds
+# The seeds and budgets of the experiments in scripts/run_experiments.py
 SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30, 2210, 98, 32]}
 BETAS = [50000, 100000, 150000, 200000]
 SINGLE_STRATEGIES = ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1"]
@@ -150,7 +150,7 @@ def make_tables(results_dir: str) -> Dict[str, str]:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--results-dir", default="results_rebuttal/results_paper")
+    parser.add_argument("--results-dir", default="results/revision")
     parser.add_argument("--out-dir", default="tables")
     args = parser.parse_args()
 

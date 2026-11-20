@@ -1,3 +1,0 @@
-2026-11-15 19:54:00 comparison of results_new/verify/experiments_low_variance_pfsp.csv with results_rebuttal/results_paper/experiments_low_variance_pfsp.csv
-low_variance_pfsp: 84 of 84 common runs equal (tolerance 1e-06)
-  only in new results: 12, only in reference: 14

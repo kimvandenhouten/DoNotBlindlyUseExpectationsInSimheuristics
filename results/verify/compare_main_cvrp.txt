@@ -1,3 +1,0 @@
-2026-11-15 19:53:38 comparison of results_new/verify/main_experiments_cvrp.csv with results_rebuttal/results_paper/main_experiments_cvrp.csv
-main_cvrp: 1280 of 1280 common runs equal (tolerance 1e-06)
-  only in new results: 0, only in reference: 0

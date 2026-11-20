@@ -1,7 +1,7 @@
 """
 Runs the experiments of the paper in parallel, one result file per run, and merges them into the result CSVs.
 
-The run grids and configurations are those behind the results tables of the paper (main experiments, low variance,
+The run grids and configurations are those behind the results tables of the paper (main experiments, lower variance,
 skewness, each including restart) and the preliminary check of eta and tau in its appendix. Each run is seeded
 through its own configuration, so results do not depend on the order or the number of parallel workers.
 
@@ -75,7 +75,7 @@ EXPERIMENTS: Dict[str, dict] = {
     "tuning_pfsp": {"problem": "pfsp_tardiness", "instances": ["tai50_20_1_deadlines"], **TUNING_SPEC},
 }
 
-# File names of the merged results, as read by results_rebuttal/analysis/make_tables.py
+# File names of the merged results, as read by scripts/make_tables.py
 RESULT_FILES = {
     "main_cvrp": "main_experiments_cvrp.csv",
     "main_pfsp": "main_experiments_pfsp.csv",
@@ -324,7 +324,7 @@ def compare(args: argparse.Namespace):
     new_path = os.path.join(args.results_dir, args.label, RESULT_FILES[args.experiment])
     reference_path = os.path.join(args.reference_dir, RESULT_FILES[args.experiment])
     if not os.path.exists(reference_path):
-        sys.exit(f"No reference results {reference_path}; set --reference-dir, for example to results/revision")
+        sys.exit(f"No reference results {reference_path}; set --reference-dir")
     new, reference = label(pd.read_csv(new_path, index_col=0)), label(pd.read_csv(reference_path, index_col=0))
     both = new.merge(reference, on=keys, how="outer", suffixes=("", "_reference"), indicator=True)
     matched = both[both["_merge"] == "both"]
@@ -363,7 +363,7 @@ if __name__ == "__main__":
             command.add_argument("--num-tasks", type=int, default=1)
             command.add_argument("--betas", type=int, nargs="*", help="only run these budgets, e.g. for a trial run")
         if name == "compare":
-            command.add_argument("--reference-dir", default="results_rebuttal/results_paper")
+            command.add_argument("--reference-dir", default="results/revision")
             command.add_argument("--tolerance", type=float, default=1e-6)
     arguments = parser.parse_args()
     {"run": run_experiment, "status": status, "merge": merge, "compare": compare}[arguments.command](arguments)

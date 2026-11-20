@@ -1,5 +1,0 @@
-/gpfs/home5/jberkhout/DoNotUseExpectationsInSimheuristics/.venv/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
-  from pkg_resources import parse_version  # type: ignore
-2026-11-17 16:41:08 label tuning, experiment tuning_cvrp, task 0 of 1, 90 runs
-2026-11-17 16:41:08 code be0d9e9, host tcn515.local.snellius.surf.nl, 128 workers, Slurm job 29380008
-[2026-11-17T16:41:19.558] error: *** JOB 29380008 ON tcn515 CANCELLED AT 2026-11-17T16:41:19 DUE to SIGNAL Terminated ***
