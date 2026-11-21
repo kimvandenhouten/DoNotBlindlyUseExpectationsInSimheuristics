@@ -21,10 +21,16 @@ import scipy.stats as stats
 SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30, 2210, 98, 32]}
 BETAS = [50000, 100000, 150000, 200000]
 SINGLE_STRATEGIES = ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1"]
-QUANTILE_METHODS = ["adaptive", "quantile"]
-BASELINES = ["dcop", "mean", "restart", "standard"]
-METHODS = sorted(QUANTILE_METHODS + BASELINES)
+# The order of the rows in the tables: first the quantile methods, then the baselines
+QUANTILE_METHODS = ["quantile", "adaptive"]
+BASELINES = ["dcop", "standard", "mean", "restart"]
+METHODS = QUANTILE_METHODS + BASELINES
 MACROS = {s: f"\\{s}" for s in METHODS}
+
+
+def budget(beta: int, math: bool = False) -> str:
+    """Formats a budget with a thousands separator, e.g., 50,000 (with {,} in math mode for the spacing)."""
+    return f"{beta:,}".replace(",", "{,}" if math else ",")
 
 
 def load(results_dir: str, file: str, problem: str, noise_levels: List[float]) -> pd.DataFrame:
@@ -50,19 +56,20 @@ def mean_with_ci(values: pd.Series) -> str:
 
 def main_table(df: pd.DataFrame) -> str:
     cells = df.groupby(["strategy", "beta"])["normalized"].apply(mean_with_ci)
-    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{beta}}}" for beta in BETAS) + " \\\\"
+    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{budget(beta)}}}" for beta in BETAS) + " \\\\"
 
     def rows(strategies: List[str]) -> List[str]:
         return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in BETAS]) + " \\\\" for s in strategies]
 
     lines = ["\\begin{tabular}{lllll}", "\\toprule", header, "\\midrule"]
-    for title, strategies in [
+    groups = [
         ("quantile methods", QUANTILE_METHODS),
-        ("single strategies", SINGLE_STRATEGIES),
         ("baseline methods", BASELINES),
-    ]:
+        ("single strategies", SINGLE_STRATEGIES),
+    ]
+    for i, (title, strategies) in enumerate(groups):
         lines += [f"\\multicolumn{{5}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
-        lines[-1] += "" if title == "baseline methods" else " \\hline"
+        lines[-1] += "" if i == len(groups) - 1 else " \\hline"
     return "\n".join(lines + ["\\bottomrule", "\\end{tabular}"]) + "\n"
 
 
@@ -116,12 +123,13 @@ def tuning_table(df: pd.DataFrame, default: int = 50) -> str:
         ]
         return " & ".join([label, MACROS.get(strategy, strategy)] + values) + " \\\\"
 
-    header = "\\textbf{Setting} & \\textbf{Method} & " + " & ".join(f"$\\beta = {beta}$" for beta in betas) + " \\\\"
+    header = "\\textbf{Setting} & \\textbf{Method} & " + " & ".join(f"$\\beta = {budget(beta, math=True)}$" for beta in betas)
+    header += " \\\\"
     lines = ["\\begin{tabular}{ll" + "r" * len(betas) + "}", "\\hline", header, "\\hline"]
     settings = cells.index.droplevel("beta").unique()
     lines += [row(f"$\\eta = {eta}$", eta, tau, s) for eta, tau, s in sorted(settings) if tau == default and s == "mean"]
     lines.append("\\hline")
-    for strategy in sorted({s for eta, tau, s in settings if eta == default}):
+    for strategy in sorted({s for eta, tau, s in settings if eta == default}, key=METHODS.index):
         lines += [row(f"$\\tau = {tau}$", eta, tau, s) for eta, tau, s in sorted(settings) if eta == default and s == strategy]
     return "\n".join(lines + ["\\hline", "\\end{tabular}"]) + "\n"
 
