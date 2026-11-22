@@ -1,0 +1,963 @@
+2026-11-22 17:40:00 label small-budget, experiment small_budget_cvrp, task 0 of 1, 960 runs
+2026-11-22 17:40:00 code d5beb44, host tcn141.local.snellius.surf.nl, 128 workers, Slurm job 29594013
+2026-11-22 17:40:01 [1/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [2/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [3/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [4/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [5/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [6/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [7/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [8/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [9/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [10/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [11/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [12/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [13/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [14/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [15/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [16/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [17/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [18/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [19/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [20/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [21/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [22/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [23/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [24/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [25/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [26/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [27/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [28/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [29/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [30/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [31/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [32/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [33/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [34/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [35/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [36/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [37/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [38/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [39/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [40/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [41/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [42/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [43/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [44/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [45/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [46/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [47/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [48/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [49/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [50/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [51/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [52/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [53/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [54/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [55/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [56/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [57/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [58/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [59/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [60/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [61/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [62/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [63/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [64/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [65/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [66/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [67/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [68/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [69/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [70/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [71/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [72/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [73/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_mean.csv
+2026-11-22 17:40:01 [74/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_adaptive.csv
+2026-11-22 17:40:01 [75/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_dcop.csv
+2026-11-22 17:40:01 [76/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_standard.csv
+2026-11-22 17:40:01 [77/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_restart.csv
+2026-11-22 17:40:01 [78/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_quantile.csv
+2026-11-22 17:40:19 [79/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.5.csv (18 s)
+2026-11-22 17:40:19 [80/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.8.csv (18 s)
+2026-11-22 17:40:19 [81/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.4.csv (18 s)
+2026-11-22 17:40:19 [82/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_quantile.csv
+2026-11-22 17:40:19 [83/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_adaptive.csv
+2026-11-22 17:40:19 [84/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_mean.csv
+2026-11-22 17:40:19 [85/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_dcop.csv
+2026-11-22 17:40:19 [86/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_standard.csv
+2026-11-22 17:40:19 [87/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_restart.csv
+2026-11-22 17:40:19 [88/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.6.csv (18 s)
+2026-11-22 17:40:19 [89/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.3.csv (18 s)
+2026-11-22 17:40:19 [90/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.3.csv (18 s)
+2026-11-22 17:40:19 [91/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.3.csv (18 s)
+2026-11-22 17:40:19 [92/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.2.csv (18 s)
+2026-11-22 17:40:19 [93/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.3.csv (18 s)
+2026-11-22 17:40:19 [94/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.1.csv (19 s)
+2026-11-22 17:40:19 [95/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.9.csv (19 s)
+2026-11-22 17:40:19 [96/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.4.csv (18 s)
+2026-11-22 17:40:19 [97/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.6.csv (19 s)
+2026-11-22 17:40:19 [98/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_quantile.csv
+2026-11-22 17:40:19 [99/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_adaptive.csv
+2026-11-22 17:40:19 [100/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_mean.csv
+2026-11-22 17:40:19 [101/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_dcop.csv
+2026-11-22 17:40:19 [102/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_standard.csv
+2026-11-22 17:40:19 [103/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_restart.csv
+2026-11-22 17:40:19 [104/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_1.csv (19 s)
+2026-11-22 17:40:19 [105/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.5.csv (19 s)
+2026-11-22 17:40:19 [106/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.1.csv (19 s)
+2026-11-22 17:40:19 [107/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.4.csv (19 s)
+2026-11-22 17:40:19 [108/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.2.csv (19 s)
+2026-11-22 17:40:19 [109/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.5.csv (19 s)
+2026-11-22 17:40:19 [110/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.4.csv (19 s)
+2026-11-22 17:40:19 [111/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.2.csv (19 s)
+2026-11-22 17:40:19 [112/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.9.csv (19 s)
+2026-11-22 17:40:19 [113/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.1.csv (19 s)
+2026-11-22 17:40:19 [114/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_quantile.csv
+2026-11-22 17:40:19 [115/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_adaptive.csv
+2026-11-22 17:40:19 [116/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_mean.csv
+2026-11-22 17:40:19 [117/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_dcop.csv
+2026-11-22 17:40:19 [118/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_standard.csv
+2026-11-22 17:40:19 [119/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_restart.csv
+2026-11-22 17:40:19 [120/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.4.csv (19 s)
+2026-11-22 17:40:19 [121/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.6.csv (19 s)
+2026-11-22 17:40:20 [122/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.6.csv (19 s)
+2026-11-22 17:40:20 [123/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.1.csv (19 s)
+2026-11-22 17:40:20 [124/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.8.csv (19 s)
+2026-11-22 17:40:20 [125/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_1.csv (19 s)
+2026-11-22 17:40:20 [126/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.4.csv (19 s)
+2026-11-22 17:40:20 [127/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.7.csv (19 s)
+2026-11-22 17:40:20 [128/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.8.csv (19 s)
+2026-11-22 17:40:20 [129/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.5.csv (19 s)
+2026-11-22 17:40:20 [130/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_quantile.csv
+2026-11-22 17:40:20 [131/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_adaptive.csv
+2026-11-22 17:40:20 [132/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_mean.csv
+2026-11-22 17:40:20 [133/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_dcop.csv
+2026-11-22 17:40:20 [134/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_standard.csv
+2026-11-22 17:40:20 [135/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_restart.csv
+2026-11-22 17:40:20 [136/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.7.csv (19 s)
+2026-11-22 17:40:20 [137/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.2.csv (19 s)
+2026-11-22 17:40:20 [138/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.3.csv (19 s)
+2026-11-22 17:40:20 [139/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.7.csv (19 s)
+2026-11-22 17:40:20 [140/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.7.csv (19 s)
+2026-11-22 17:40:20 [141/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_1.csv (19 s)
+2026-11-22 17:40:20 [142/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.2.csv (19 s)
+2026-11-22 17:40:20 [143/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.6.csv (19 s)
+2026-11-22 17:40:20 [144/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.7.csv (19 s)
+2026-11-22 17:40:20 [145/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.3.csv (19 s)
+2026-11-22 17:40:20 [146/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_quantile.csv
+2026-11-22 17:40:20 [147/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_adaptive.csv
+2026-11-22 17:40:20 [148/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_mean.csv
+2026-11-22 17:40:20 [149/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_dcop.csv
+2026-11-22 17:40:20 [150/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_standard.csv
+2026-11-22 17:40:20 [151/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_restart.csv
+2026-11-22 17:40:20 [152/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_1.csv (19 s)
+2026-11-22 17:40:20 [153/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.2.csv (19 s)
+2026-11-22 17:40:20 [154/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.8.csv (20 s)
+2026-11-22 17:40:20 [155/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.5.csv (20 s)
+2026-11-22 17:40:20 [156/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.8.csv (20 s)
+2026-11-22 17:40:20 [157/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.6.csv (20 s)
+2026-11-22 17:40:20 [158/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.4.csv (20 s)
+2026-11-22 17:40:20 [159/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_1.csv (20 s)
+2026-11-22 17:40:20 [160/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.9.csv (20 s)
+2026-11-22 17:40:20 [161/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.5.csv (20 s)
+2026-11-22 17:40:20 [162/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_quantile.csv
+2026-11-22 17:40:20 [163/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_adaptive.csv
+2026-11-22 17:40:20 [164/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_mean.csv
+2026-11-22 17:40:20 [165/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_dcop.csv
+2026-11-22 17:40:20 [166/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_standard.csv
+2026-11-22 17:40:20 [167/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_restart.csv
+2026-11-22 17:40:20 [168/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.8.csv (20 s)
+2026-11-22 17:40:20 [169/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.9.csv (20 s)
+2026-11-22 17:40:20 [170/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.3.csv (20 s)
+2026-11-22 17:40:21 [171/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.2.csv (20 s)
+2026-11-22 17:40:21 [172/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.1.csv (20 s)
+2026-11-22 17:40:21 [173/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.6.csv (20 s)
+2026-11-22 17:40:21 [174/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_1.csv (20 s)
+2026-11-22 17:40:22 [175/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed30_0.9.csv (21 s)
+2026-11-22 17:40:22 [176/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.5.csv (21 s)
+2026-11-22 17:40:23 [177/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.8.csv (22 s)
+2026-11-22 17:40:23 [178/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_quantile.csv
+2026-11-22 17:40:23 [179/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_adaptive.csv
+2026-11-22 17:40:23 [180/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_mean.csv
+2026-11-22 17:40:23 [181/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_dcop.csv
+2026-11-22 17:40:23 [182/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_standard.csv
+2026-11-22 17:40:23 [183/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_restart.csv
+2026-11-22 17:40:23 [184/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed2210_0.9.csv (22 s)
+2026-11-22 17:40:24 [185/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed20_0.1.csv (23 s)
+2026-11-22 17:40:24 [186/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed20_0.7.csv (23 s)
+2026-11-22 17:40:25 [187/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed2210_0.1.csv (24 s)
+2026-11-22 17:40:25 [188/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed30_0.7.csv (25 s)
+2026-11-22 17:40:30 [189/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.3.csv (29 s)
+2026-11-22 17:40:31 [190/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.1.csv (31 s)
+2026-11-22 17:40:32 [191/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.3.csv (31 s)
+2026-11-22 17:40:32 [192/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.8.csv (31 s)
+2026-11-22 17:40:32 [193/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.9.csv (31 s)
+2026-11-22 17:40:32 [194/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.4.csv (31 s)
+2026-11-22 17:40:32 [195/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_quantile.csv
+2026-11-22 17:40:32 [196/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_adaptive.csv
+2026-11-22 17:40:32 [197/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_mean.csv
+2026-11-22 17:40:32 [198/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_dcop.csv
+2026-11-22 17:40:32 [199/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_standard.csv
+2026-11-22 17:40:32 [200/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_restart.csv
+2026-11-22 17:40:32 [201/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.5.csv (31 s)
+2026-11-22 17:40:32 [202/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.1.csv (31 s)
+2026-11-22 17:40:32 [203/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.2.csv (31 s)
+2026-11-22 17:40:32 [204/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.7.csv (31 s)
+2026-11-22 17:40:32 [205/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.4.csv (31 s)
+2026-11-22 17:40:32 [206/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.7.csv (31 s)
+2026-11-22 17:40:32 [207/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.9.csv (32 s)
+2026-11-22 17:40:32 [208/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_1.csv (32 s)
+2026-11-22 17:40:32 [209/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.3.csv (32 s)
+2026-11-22 17:40:32 [210/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.1.csv (32 s)
+2026-11-22 17:40:32 [211/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_quantile.csv
+2026-11-22 17:40:32 [212/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_adaptive.csv
+2026-11-22 17:40:32 [213/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_mean.csv
+2026-11-22 17:40:32 [214/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_dcop.csv
+2026-11-22 17:40:32 [215/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_standard.csv
+2026-11-22 17:40:32 [216/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_restart.csv
+2026-11-22 17:40:32 [217/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.7.csv (32 s)
+2026-11-22 17:40:33 [218/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_1.csv (32 s)
+2026-11-22 17:40:33 [219/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.4.csv (32 s)
+2026-11-22 17:40:33 [220/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.5.csv (32 s)
+2026-11-22 17:40:33 [221/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.2.csv (32 s)
+2026-11-22 17:40:33 [222/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.5.csv (32 s)
+2026-11-22 17:40:33 [223/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.8.csv (32 s)
+2026-11-22 17:40:33 [224/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.1.csv (32 s)
+2026-11-22 17:40:33 [225/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.2.csv (33 s)
+2026-11-22 17:40:33 [226/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_quantile.csv
+2026-11-22 17:40:33 [227/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_adaptive.csv
+2026-11-22 17:40:33 [228/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_mean.csv
+2026-11-22 17:40:33 [229/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_dcop.csv
+2026-11-22 17:40:33 [230/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_standard.csv
+2026-11-22 17:40:33 [231/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_restart.csv
+2026-11-22 17:40:33 [232/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.9.csv (33 s)
+2026-11-22 17:40:33 [233/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.6.csv (33 s)
+2026-11-22 17:40:33 [234/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.8.csv (33 s)
+2026-11-22 17:40:33 [235/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.9.csv (33 s)
+2026-11-22 17:40:33 [236/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.8.csv (33 s)
+2026-11-22 17:40:33 [237/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.6.csv (33 s)
+2026-11-22 17:40:33 [238/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.6.csv (33 s)
+2026-11-22 17:40:33 [239/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.7.csv (33 s)
+2026-11-22 17:40:34 [240/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.9.csv (33 s)
+2026-11-22 17:40:34 [241/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.7.csv (33 s)
+2026-11-22 17:40:34 [242/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_quantile.csv
+2026-11-22 17:40:34 [243/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_adaptive.csv
+2026-11-22 17:40:34 [244/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_mean.csv
+2026-11-22 17:40:34 [245/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_dcop.csv
+2026-11-22 17:40:34 [246/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_standard.csv
+2026-11-22 17:40:34 [247/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_restart.csv
+2026-11-22 17:40:34 [248/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.1.csv (33 s)
+2026-11-22 17:40:34 [249/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.8.csv (33 s)
+2026-11-22 17:40:34 [250/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.4.csv (33 s)
+2026-11-22 17:40:34 [251/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.9.csv (33 s)
+2026-11-22 17:40:35 [252/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.6.csv (35 s)
+2026-11-22 17:40:35 [253/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_1.csv (35 s)
+2026-11-22 17:40:37 [254/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.5.csv (18 s)
+2026-11-22 17:40:37 [255/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.1.csv (18 s)
+2026-11-22 17:40:37 [256/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.1.csv (36 s)
+2026-11-22 17:40:37 [257/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.3.csv (18 s)
+2026-11-22 17:40:37 [258/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_quantile.csv
+2026-11-22 17:40:37 [259/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_adaptive.csv
+2026-11-22 17:40:37 [260/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_mean.csv
+2026-11-22 17:40:37 [261/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_dcop.csv
+2026-11-22 17:40:37 [262/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_standard.csv
+2026-11-22 17:40:37 [263/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_restart.csv
+2026-11-22 17:40:37 [264/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.4.csv (18 s)
+2026-11-22 17:40:37 [265/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_0.9.csv (19 s)
+2026-11-22 17:40:37 [266/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.2.csv (19 s)
+2026-11-22 17:40:38 [267/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.4.csv (37 s)
+2026-11-22 17:40:38 [268/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed98_1.csv (19 s)
+2026-11-22 17:40:38 [269/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.8.csv (19 s)
+2026-11-22 17:40:38 [270/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.7.csv (19 s)
+2026-11-22 17:40:38 [271/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.1.csv (18 s)
+2026-11-22 17:40:38 [272/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_0.5.csv (37 s)
+2026-11-22 17:40:38 [273/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.3.csv (18 s)
+2026-11-22 17:40:38 [274/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_quantile.csv
+2026-11-22 17:40:38 [275/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_adaptive.csv
+2026-11-22 17:40:38 [276/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_mean.csv
+2026-11-22 17:40:38 [277/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_dcop.csv
+2026-11-22 17:40:38 [278/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_standard.csv
+2026-11-22 17:40:38 [279/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_restart.csv
+2026-11-22 17:40:38 [280/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_1.csv (19 s)
+2026-11-22 17:40:38 [281/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.6.csv (19 s)
+2026-11-22 17:40:38 [282/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.2.csv (18 s)
+2026-11-22 17:40:38 [283/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.4.csv (18 s)
+2026-11-22 17:40:38 [284/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.6.csv (18 s)
+2026-11-22 17:40:38 [285/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.4.csv (18 s)
+2026-11-22 17:40:38 [286/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed98_0.9.csv (19 s)
+2026-11-22 17:40:38 [287/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.7.csv (18 s)
+2026-11-22 17:40:39 [288/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_1.csv (19 s)
+2026-11-22 17:40:39 [289/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.2.csv (19 s)
+2026-11-22 17:40:39 [290/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_quantile.csv
+2026-11-22 17:40:39 [291/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_adaptive.csv
+2026-11-22 17:40:39 [292/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_mean.csv
+2026-11-22 17:40:39 [293/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_dcop.csv
+2026-11-22 17:40:39 [294/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_standard.csv
+2026-11-22 17:40:39 [295/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_restart.csv
+2026-11-22 17:40:39 [296/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.3.csv (19 s)
+2026-11-22 17:40:39 [297/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.5.csv (19 s)
+2026-11-22 17:40:39 [298/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.6.csv (38 s)
+2026-11-22 17:40:39 [299/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.9.csv (19 s)
+2026-11-22 17:40:39 [300/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.9.csv (19 s)
+2026-11-22 17:40:39 [301/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.1.csv (19 s)
+2026-11-22 17:40:39 [302/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta10000_seed32_0.8.csv (19 s)
+2026-11-22 17:40:39 [303/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.8.csv (19 s)
+2026-11-22 17:40:39 [304/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.7.csv (19 s)
+2026-11-22 17:40:39 [305/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.5.csv (19 s)
+2026-11-22 17:40:39 [306/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_quantile.csv
+2026-11-22 17:40:39 [307/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_adaptive.csv
+2026-11-22 17:40:39 [308/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_mean.csv
+2026-11-22 17:40:39 [309/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_dcop.csv
+2026-11-22 17:40:39 [310/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_standard.csv
+2026-11-22 17:40:39 [311/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_restart.csv
+2026-11-22 17:40:39 [312/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_1.csv (19 s)
+2026-11-22 17:40:39 [313/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta10000_seed32_0.6.csv (19 s)
+2026-11-22 17:40:40 [314/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.2.csv (39 s)
+2026-11-22 17:40:41 [315/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.2.csv (40 s)
+2026-11-22 17:40:42 [316/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.3.csv (41 s)
+2026-11-22 17:40:42 [317/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_1.csv (41 s)
+2026-11-22 17:40:42 [318/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.2.csv (41 s)
+2026-11-22 17:40:42 [319/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.5.csv (42 s)
+2026-11-22 17:40:43 [320/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_0.6.csv (42 s)
+2026-11-22 17:40:43 [321/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.4.csv (11 s)
+2026-11-22 17:40:43 [322/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_quantile.csv
+2026-11-22 17:40:43 [323/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_adaptive.csv
+2026-11-22 17:40:43 [324/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_mean.csv
+2026-11-22 17:40:43 [325/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_dcop.csv
+2026-11-22 17:40:43 [326/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.7.csv (42 s)
+2026-11-22 17:40:43 [327/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_restart.csv
+2026-11-22 17:40:43 [328/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_standard.csv
+2026-11-22 17:40:43 [329/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.2.csv (11 s)
+2026-11-22 17:40:43 [330/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.5.csv (11 s)
+2026-11-22 17:40:43 [331/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.3.csv (11 s)
+2026-11-22 17:40:43 [332/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed20_0.3.csv (43 s)
+2026-11-22 17:40:43 [333/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.6.csv (11 s)
+2026-11-22 17:40:43 [334/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed20_0.5.csv (43 s)
+2026-11-22 17:40:44 [335/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.7.csv (11 s)
+2026-11-22 17:40:44 [336/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.8.csv (11 s)
+2026-11-22 17:40:44 [337/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_1.csv (11 s)
+2026-11-22 17:40:44 [338/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_quantile.csv
+2026-11-22 17:40:44 [339/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_adaptive.csv
+2026-11-22 17:40:44 [340/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_mean.csv
+2026-11-22 17:40:44 [341/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_dcop.csv
+2026-11-22 17:40:44 [342/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_standard.csv
+2026-11-22 17:40:44 [343/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_restart.csv
+2026-11-22 17:40:44 [344/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.9.csv (11 s)
+2026-11-22 17:40:44 [345/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed20_0.1.csv (12 s)
+2026-11-22 17:40:44 [346/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.5.csv (11 s)
+2026-11-22 17:40:44 [347/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.4.csv (43 s)
+2026-11-22 17:40:44 [348/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.4.csv (11 s)
+2026-11-22 17:40:44 [349/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.1.csv (11 s)
+2026-11-22 17:40:44 [350/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.8.csv (11 s)
+2026-11-22 17:40:44 [351/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.6.csv (11 s)
+2026-11-22 17:40:44 [352/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.2.csv (12 s)
+2026-11-22 17:40:44 [353/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.3.csv (12 s)
+2026-11-22 17:40:44 [354/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_quantile.csv
+2026-11-22 17:40:44 [355/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_adaptive.csv
+2026-11-22 17:40:44 [356/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_mean.csv
+2026-11-22 17:40:44 [357/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.7.csv (11 s)
+2026-11-22 17:40:44 [358/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_dcop.csv
+2026-11-22 17:40:44 [359/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_standard.csv
+2026-11-22 17:40:44 [360/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_restart.csv
+2026-11-22 17:40:44 [361/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_1.csv (11 s)
+2026-11-22 17:40:44 [362/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed30_0.3.csv (44 s)
+2026-11-22 17:40:44 [363/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed2210_1.csv (44 s)
+2026-11-22 17:40:45 [364/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed30_1.csv (44 s)
+2026-11-22 17:40:45 [365/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed20_0.9.csv (12 s)
+2026-11-22 17:40:46 [366/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed2210_0.8.csv (46 s)
+2026-11-22 17:40:49 [367/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.8.csv (11 s)
+2026-11-22 17:40:49 [368/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.1.csv (11 s)
+2026-11-22 17:40:49 [369/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.6.csv (11 s)
+2026-11-22 17:40:49 [370/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_quantile.csv
+2026-11-22 17:40:49 [371/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_adaptive.csv
+2026-11-22 17:40:49 [372/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_mean.csv
+2026-11-22 17:40:49 [373/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_dcop.csv
+2026-11-22 17:40:49 [374/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_standard.csv
+2026-11-22 17:40:49 [375/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_restart.csv
+2026-11-22 17:40:49 [376/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.3.csv (11 s)
+2026-11-22 17:40:49 [377/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.4.csv (11 s)
+2026-11-22 17:40:49 [378/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.2.csv (12 s)
+2026-11-22 17:40:49 [379/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.3.csv (30 s)
+2026-11-22 17:40:49 [380/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.7.csv (30 s)
+2026-11-22 17:40:49 [381/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.2.csv (30 s)
+2026-11-22 17:40:49 [382/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.4.csv (11 s)
+2026-11-22 17:40:49 [383/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.2.csv (11 s)
+2026-11-22 17:40:49 [384/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.3.csv (11 s)
+2026-11-22 17:40:50 [385/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.9.csv (12 s)
+2026-11-22 17:40:50 [386/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_quantile.csv
+2026-11-22 17:40:50 [387/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_adaptive.csv
+2026-11-22 17:40:50 [388/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_mean.csv
+2026-11-22 17:40:50 [389/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_dcop.csv
+2026-11-22 17:40:50 [390/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_standard.csv
+2026-11-22 17:40:50 [391/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_restart.csv
+2026-11-22 17:40:50 [392/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.8.csv (30 s)
+2026-11-22 17:40:50 [393/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.7.csv (12 s)
+2026-11-22 17:40:50 [394/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.8.csv (11 s)
+2026-11-22 17:40:50 [395/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.5.csv (12 s)
+2026-11-22 17:40:50 [396/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.1.csv (12 s)
+2026-11-22 17:40:50 [397/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.7.csv (11 s)
+2026-11-22 17:40:50 [398/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.9.csv (30 s)
+2026-11-22 17:40:50 [399/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.6.csv (12 s)
+2026-11-22 17:40:50 [400/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.5.csv (30 s)
+2026-11-22 17:40:50 [401/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_0.9.csv (12 s)
+2026-11-22 17:40:50 [402/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_quantile.csv
+2026-11-22 17:40:50 [403/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_adaptive.csv
+2026-11-22 17:40:50 [404/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_mean.csv
+2026-11-22 17:40:50 [405/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_dcop.csv
+2026-11-22 17:40:50 [406/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_standard.csv
+2026-11-22 17:40:50 [407/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_restart.csv
+2026-11-22 17:40:50 [408/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.2.csv (31 s)
+2026-11-22 17:40:50 [409/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.4.csv (31 s)
+2026-11-22 17:40:50 [410/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.1.csv (31 s)
+2026-11-22 17:40:50 [411/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.3.csv (31 s)
+2026-11-22 17:40:51 [412/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.1.csv (31 s)
+2026-11-22 17:40:51 [413/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed30_1.csv (12 s)
+2026-11-22 17:40:51 [414/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.9.csv (31 s)
+2026-11-22 17:40:51 [415/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.4.csv (31 s)
+2026-11-22 17:40:51 [416/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_1.csv (31 s)
+2026-11-22 17:40:51 [417/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.5.csv (31 s)
+2026-11-22 17:40:51 [418/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_quantile.csv
+2026-11-22 17:40:51 [419/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_adaptive.csv
+2026-11-22 17:40:51 [420/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_mean.csv
+2026-11-22 17:40:51 [421/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_dcop.csv
+2026-11-22 17:40:51 [422/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_standard.csv
+2026-11-22 17:40:51 [423/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_restart.csv
+2026-11-22 17:40:51 [424/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.8.csv (30 s)
+2026-11-22 17:40:51 [425/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_1.csv (13 s)
+2026-11-22 17:40:51 [426/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.1.csv (18 s)
+2026-11-22 17:40:51 [427/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.6.csv (31 s)
+2026-11-22 17:40:51 [428/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.3.csv (31 s)
+2026-11-22 17:40:51 [429/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.4.csv (18 s)
+2026-11-22 17:40:51 [430/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.4.csv (31 s)
+2026-11-22 17:40:51 [431/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.6.csv (18 s)
+2026-11-22 17:40:51 [432/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.5.csv (32 s)
+2026-11-22 17:40:51 [433/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.2.csv (18 s)
+2026-11-22 17:40:51 [434/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_quantile.csv
+2026-11-22 17:40:51 [435/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_adaptive.csv
+2026-11-22 17:40:51 [436/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_mean.csv
+2026-11-22 17:40:51 [437/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_dcop.csv
+2026-11-22 17:40:51 [438/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_standard.csv
+2026-11-22 17:40:51 [439/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_restart.csv
+2026-11-22 17:40:51 [440/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.5.csv (18 s)
+2026-11-22 17:40:51 [441/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.7.csv (32 s)
+2026-11-22 17:40:51 [442/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed98_0.6.csv (32 s)
+2026-11-22 17:40:51 [443/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_0.8.csv (32 s)
+2026-11-22 17:40:51 [444/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed98_1.csv (32 s)
+2026-11-22 17:40:51 [445/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.7.csv (31 s)
+2026-11-22 17:40:52 [446/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.7.csv (18 s)
+2026-11-22 17:40:52 [447/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.9.csv (18 s)
+2026-11-22 17:40:52 [448/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.2.csv (31 s)
+2026-11-22 17:40:52 [449/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.3.csv (18 s)
+2026-11-22 17:40:52 [450/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_quantile.csv
+2026-11-22 17:40:52 [451/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_adaptive.csv
+2026-11-22 17:40:52 [452/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_mean.csv
+2026-11-22 17:40:52 [453/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_1.csv (18 s)
+2026-11-22 17:40:52 [454/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_dcop.csv
+2026-11-22 17:40:52 [455/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_standard.csv
+2026-11-22 17:40:52 [456/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_restart.csv
+2026-11-22 17:40:52 [457/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.3.csv (18 s)
+2026-11-22 17:40:52 [458/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.8.csv (19 s)
+2026-11-22 17:40:52 [459/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.1.csv (32 s)
+2026-11-22 17:40:52 [460/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.6.csv (31 s)
+2026-11-22 17:40:52 [461/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.4.csv (18 s)
+2026-11-22 17:40:53 [462/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed20_0.2.csv (19 s)
+2026-11-22 17:40:53 [463/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.1.csv (19 s)
+2026-11-22 17:40:53 [464/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.5.csv (19 s)
+2026-11-22 17:40:53 [465/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed30_0.5.csv (15 s)
+2026-11-22 17:40:53 [466/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_quantile.csv
+2026-11-22 17:40:53 [467/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_adaptive.csv
+2026-11-22 17:40:53 [468/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_mean.csv
+2026-11-22 17:40:53 [469/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_dcop.csv
+2026-11-22 17:40:53 [470/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_standard.csv
+2026-11-22 17:40:53 [471/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_restart.csv
+2026-11-22 17:40:54 [472/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.6.csv (18 s)
+2026-11-22 17:40:54 [473/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_0.9.csv (32 s)
+2026-11-22 17:40:54 [474/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.7.csv (19 s)
+2026-11-22 17:40:54 [475/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.3.csv (11 s)
+2026-11-22 17:40:54 [476/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.5.csv (11 s)
+2026-11-22 17:40:55 [477/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.2.csv (12 s)
+2026-11-22 17:40:55 [478/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.8.csv (18 s)
+2026-11-22 17:40:55 [479/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.4.csv (12 s)
+2026-11-22 17:40:55 [480/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_1.csv (11 s)
+2026-11-22 17:40:55 [481/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.4.csv (11 s)
+2026-11-22 17:40:55 [482/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_quantile.csv
+2026-11-22 17:40:55 [483/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_adaptive.csv
+2026-11-22 17:40:55 [484/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_mean.csv
+2026-11-22 17:40:55 [485/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_dcop.csv
+2026-11-22 17:40:55 [486/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_standard.csv
+2026-11-22 17:40:55 [487/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_restart.csv
+2026-11-22 17:40:55 [488/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.9.csv (11 s)
+2026-11-22 17:40:55 [489/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.8.csv (11 s)
+2026-11-22 17:40:55 [490/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.7.csv (11 s)
+2026-11-22 17:40:55 [491/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.3.csv (11 s)
+2026-11-22 17:40:55 [492/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.7.csv (12 s)
+2026-11-22 17:40:55 [493/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_0.9.csv (18 s)
+2026-11-22 17:40:55 [494/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.2.csv (12 s)
+2026-11-22 17:40:55 [495/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.1.csv (12 s)
+2026-11-22 17:40:56 [496/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.9.csv (12 s)
+2026-11-22 17:40:56 [497/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.6.csv (12 s)
+2026-11-22 17:40:56 [498/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_quantile.csv
+2026-11-22 17:40:56 [499/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_adaptive.csv
+2026-11-22 17:40:56 [500/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_mean.csv
+2026-11-22 17:40:56 [501/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_dcop.csv
+2026-11-22 17:40:56 [502/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_standard.csv
+2026-11-22 17:40:56 [503/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_restart.csv
+2026-11-22 17:40:56 [504/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_1.csv (12 s)
+2026-11-22 17:40:56 [505/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.3.csv (17 s)
+2026-11-22 17:40:57 [506/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.1.csv (18 s)
+2026-11-22 17:40:57 [507/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.3.csv (18 s)
+2026-11-22 17:40:57 [508/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.6.csv (18 s)
+2026-11-22 17:40:57 [509/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.8.csv (18 s)
+2026-11-22 17:40:57 [510/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.2.csv (18 s)
+2026-11-22 17:40:57 [511/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.1.csv (18 s)
+2026-11-22 17:40:58 [512/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.7.csv (19 s)
+2026-11-22 17:40:58 [513/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.2.csv (18 s)
+2026-11-22 17:40:58 [514/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_quantile.csv
+2026-11-22 17:40:58 [515/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_adaptive.csv
+2026-11-22 17:40:58 [516/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_mean.csv
+2026-11-22 17:40:58 [517/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.1.csv (35 s)
+2026-11-22 17:40:58 [518/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_dcop.csv
+2026-11-22 17:40:58 [519/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_standard.csv
+2026-11-22 17:40:58 [520/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_restart.csv
+2026-11-22 17:40:58 [521/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.8.csv (14 s)
+2026-11-22 17:40:58 [522/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.5.csv (19 s)
+2026-11-22 17:40:58 [523/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_1.csv (19 s)
+2026-11-22 17:40:58 [524/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.9.csv (19 s)
+2026-11-22 17:40:59 [525/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.6.csv (15 s)
+2026-11-22 17:40:59 [526/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed2210_0.5.csv (15 s)
+2026-11-22 17:41:00 [527/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.7.csv (31 s)
+2026-11-22 17:41:01 [528/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.5.csv (11 s)
+2026-11-22 17:41:01 [529/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.2.csv (11 s)
+2026-11-22 17:41:01 [530/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_quantile.csv
+2026-11-22 17:41:01 [531/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_adaptive.csv
+2026-11-22 17:41:01 [532/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_mean.csv
+2026-11-22 17:41:01 [533/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_dcop.csv
+2026-11-22 17:41:01 [534/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_standard.csv
+2026-11-22 17:41:01 [535/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_restart.csv
+2026-11-22 17:41:01 [536/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.3.csv (11 s)
+2026-11-22 17:41:01 [537/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.6.csv (11 s)
+2026-11-22 17:41:01 [538/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.1.csv (12 s)
+2026-11-22 17:41:01 [539/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed2210_0.1.csv (18 s)
+2026-11-22 17:41:01 [540/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.9.csv (11 s)
+2026-11-22 17:41:01 [541/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.4.csv (12 s)
+2026-11-22 17:41:01 [542/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.7.csv (12 s)
+2026-11-22 17:41:01 [543/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_0.8.csv (12 s)
+2026-11-22 17:41:01 [544/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.4.csv (11 s)
+2026-11-22 17:41:01 [545/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.5.csv (11 s)
+2026-11-22 17:41:01 [546/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_quantile.csv
+2026-11-22 17:41:01 [547/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_adaptive.csv
+2026-11-22 17:41:01 [548/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_mean.csv
+2026-11-22 17:41:01 [549/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_dcop.csv
+2026-11-22 17:41:01 [550/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_standard.csv
+2026-11-22 17:41:01 [551/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_restart.csv
+2026-11-22 17:41:01 [552/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.3.csv (11 s)
+2026-11-22 17:41:02 [553/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed98_1.csv (11 s)
+2026-11-22 17:41:02 [554/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.2.csv (17 s)
+2026-11-22 17:41:02 [555/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.9.csv (30 s)
+2026-11-22 17:41:02 [556/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.8.csv (31 s)
+2026-11-22 17:41:02 [557/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.7.csv (11 s)
+2026-11-22 17:41:02 [558/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.8.csv (11 s)
+2026-11-22 17:41:02 [559/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.1.csv (12 s)
+2026-11-22 17:41:02 [560/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.2.csv (12 s)
+2026-11-22 17:41:02 [561/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_1.csv (11 s)
+2026-11-22 17:41:02 [562/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_quantile.csv
+2026-11-22 17:41:02 [563/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_adaptive.csv
+2026-11-22 17:41:02 [564/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_mean.csv
+2026-11-22 17:41:02 [565/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_dcop.csv
+2026-11-22 17:41:02 [566/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_standard.csv
+2026-11-22 17:41:02 [567/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_restart.csv
+2026-11-22 17:41:02 [568/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.9.csv (12 s)
+2026-11-22 17:41:02 [569/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_1.csv (31 s)
+2026-11-22 17:41:03 [570/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed98_0.6.csv (12 s)
+2026-11-22 17:41:03 [571/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.2.csv (11 s)
+2026-11-22 17:41:03 [572/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.1.csv (11 s)
+2026-11-22 17:41:03 [573/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.5.csv (22 s)
+2026-11-22 17:41:03 [574/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.3.csv (19 s)
+2026-11-22 17:41:03 [575/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed30_0.4.csv (24 s)
+2026-11-22 17:41:03 [576/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.3.csv (12 s)
+2026-11-22 17:41:03 [577/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.6.csv (11 s)
+2026-11-22 17:41:03 [578/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_quantile.csv
+2026-11-22 17:41:03 [579/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_adaptive.csv
+2026-11-22 17:41:03 [580/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_mean.csv
+2026-11-22 17:41:03 [581/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_dcop.csv
+2026-11-22 17:41:03 [582/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_standard.csv
+2026-11-22 17:41:03 [583/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_restart.csv
+2026-11-22 17:41:03 [584/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.2.csv (6 s)
+2026-11-22 17:41:03 [585/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.1.csv (19 s)
+2026-11-22 17:41:03 [586/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.5.csv (12 s)
+2026-11-22 17:41:04 [587/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.4.csv (12 s)
+2026-11-22 17:41:04 [588/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.4.csv (24 s)
+2026-11-22 17:41:04 [589/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.3.csv (40 s)
+2026-11-22 17:41:04 [590/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.7.csv (19 s)
+2026-11-22 17:41:04 [591/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.5.csv (6 s)
+2026-11-22 17:41:04 [592/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.4.csv (40 s)
+2026-11-22 17:41:04 [593/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.7.csv (12 s)
+2026-11-22 17:41:04 [594/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_quantile.csv
+2026-11-22 17:41:04 [595/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_adaptive.csv
+2026-11-22 17:41:04 [596/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_mean.csv
+2026-11-22 17:41:04 [597/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_dcop.csv
+2026-11-22 17:41:04 [598/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_standard.csv
+2026-11-22 17:41:04 [599/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_restart.csv
+2026-11-22 17:41:04 [600/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.6.csv (6 s)
+2026-11-22 17:41:04 [601/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.4.csv (6 s)
+2026-11-22 17:41:04 [602/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.9.csv (11 s)
+2026-11-22 17:41:04 [603/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_1.csv (12 s)
+2026-11-22 17:41:05 [604/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta5000_seed32_0.8.csv (12 s)
+2026-11-22 17:41:05 [605/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.3.csv (11 s)
+2026-11-22 17:41:05 [606/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_1.csv (22 s)
+2026-11-22 17:41:05 [607/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.2.csv (11 s)
+2026-11-22 17:41:05 [608/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.7.csv (6 s)
+2026-11-22 17:41:05 [609/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.7.csv (23 s)
+2026-11-22 17:41:05 [610/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_quantile.csv
+2026-11-22 17:41:05 [611/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_adaptive.csv
+2026-11-22 17:41:05 [612/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_mean.csv
+2026-11-22 17:41:05 [613/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_dcop.csv
+2026-11-22 17:41:05 [614/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_standard.csv
+2026-11-22 17:41:05 [615/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_restart.csv
+2026-11-22 17:41:05 [616/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta10000_seed32_1.csv (43 s)
+2026-11-22 17:41:05 [617/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.2.csv (42 s)
+2026-11-22 17:41:05 [618/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.1.csv (8 s)
+2026-11-22 17:41:06 [619/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed20_1.csv (28 s)
+2026-11-22 17:41:06 [620/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.5.csv (11 s)
+2026-11-22 17:41:06 [621/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.4.csv (12 s)
+2026-11-22 17:41:06 [622/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.9.csv (6 s)
+2026-11-22 17:41:06 [623/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.8.csv (11 s)
+2026-11-22 17:41:06 [624/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.3.csv (8 s)
+2026-11-22 17:41:06 [625/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_0.8.csv (7 s)
+2026-11-22 17:41:06 [626/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_quantile.csv
+2026-11-22 17:41:06 [627/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_adaptive.csv
+2026-11-22 17:41:06 [628/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.6.csv (25 s)
+2026-11-22 17:41:06 [629/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_dcop.csv
+2026-11-22 17:41:06 [630/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_mean.csv
+2026-11-22 17:41:06 [631/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_standard.csv
+2026-11-22 17:41:06 [632/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_restart.csv
+2026-11-22 17:41:06 [633/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.7.csv (12 s)
+2026-11-22 17:41:06 [634/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.8.csv (24 s)
+2026-11-22 17:41:06 [635/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed20_1.csv (6 s)
+2026-11-22 17:41:06 [636/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_1.csv (12 s)
+2026-11-22 17:41:06 [637/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.1.csv (6 s)
+2026-11-22 17:41:06 [638/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.1.csv (18 s)
+2026-11-22 17:41:07 [639/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.2.csv (18 s)
+2026-11-22 17:41:07 [640/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.2.csv (6 s)
+2026-11-22 17:41:07 [641/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.9.csv (12 s)
+2026-11-22 17:41:07 [642/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_quantile.csv
+2026-11-22 17:41:07 [643/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_adaptive.csv
+2026-11-22 17:41:07 [644/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_mean.csv
+2026-11-22 17:41:07 [645/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_dcop.csv
+2026-11-22 17:41:07 [646/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_standard.csv
+2026-11-22 17:41:07 [647/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_restart.csv
+2026-11-22 17:41:07 [648/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed30_0.9.csv (24 s)
+2026-11-22 17:41:07 [649/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.6.csv (12 s)
+2026-11-22 17:41:07 [650/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_1.csv (18 s)
+2026-11-22 17:41:07 [651/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.3.csv (6 s)
+2026-11-22 17:41:07 [652/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.9.csv (18 s)
+2026-11-22 17:41:07 [653/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.4.csv (18 s)
+2026-11-22 17:41:07 [654/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.6.csv (42 s)
+2026-11-22 17:41:07 [655/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.4.csv (6 s)
+2026-11-22 17:41:07 [656/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.7.csv (6 s)
+2026-11-22 17:41:07 [657/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.6.csv (6 s)
+2026-11-22 17:41:07 [658/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_quantile.csv
+2026-11-22 17:41:07 [659/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_adaptive.csv
+2026-11-22 17:41:07 [660/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_mean.csv
+2026-11-22 17:41:07 [661/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_dcop.csv
+2026-11-22 17:41:07 [662/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_standard.csv
+2026-11-22 17:41:07 [663/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_restart.csv
+2026-11-22 17:41:07 [664/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.8.csv (6 s)
+2026-11-22 17:41:07 [665/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_1.csv (18 s)
+2026-11-22 17:41:07 [666/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_1.csv (6 s)
+2026-11-22 17:41:07 [667/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.9.csv (6 s)
+2026-11-22 17:41:07 [668/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.8.csv (18 s)
+2026-11-22 17:41:07 [669/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.5.csv (18 s)
+2026-11-22 17:41:08 [670/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.3.csv (19 s)
+2026-11-22 17:41:08 [671/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.7.csv (19 s)
+2026-11-22 17:41:08 [672/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.9.csv (19 s)
+2026-11-22 17:41:08 [673/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed2210_0.6.csv (19 s)
+2026-11-22 17:41:08 [674/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_quantile.csv
+2026-11-22 17:41:08 [675/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_adaptive.csv
+2026-11-22 17:41:08 [676/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_mean.csv
+2026-11-22 17:41:08 [677/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_dcop.csv
+2026-11-22 17:41:08 [678/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_standard.csv
+2026-11-22 17:41:08 [679/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_restart.csv
+2026-11-22 17:41:09 [680/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.2.csv (18 s)
+2026-11-22 17:41:09 [681/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta5000_seed32_0.1.csv (16 s)
+2026-11-22 17:41:09 [682/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.7.csv (18 s)
+2026-11-22 17:41:09 [683/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.1.csv (6 s)
+2026-11-22 17:41:09 [684/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.1.csv (18 s)
+2026-11-22 17:41:09 [685/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.3.csv (6 s)
+2026-11-22 17:41:09 [686/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.2.csv (6 s)
+2026-11-22 17:41:09 [687/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.4.csv (6 s)
+2026-11-22 17:41:09 [688/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.8.csv (18 s)
+2026-11-22 17:41:09 [689/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.4.csv (19 s)
+2026-11-22 17:41:09 [690/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_quantile.csv
+2026-11-22 17:41:09 [691/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_adaptive.csv
+2026-11-22 17:41:09 [692/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_mean.csv
+2026-11-22 17:41:09 [693/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_dcop.csv
+2026-11-22 17:41:09 [694/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_standard.csv
+2026-11-22 17:41:09 [695/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_restart.csv
+2026-11-22 17:41:10 [696/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.5.csv (6 s)
+2026-11-22 17:41:10 [697/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.3.csv (18 s)
+2026-11-22 17:41:10 [698/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.8.csv (23 s)
+2026-11-22 17:41:10 [699/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.9.csv (18 s)
+2026-11-22 17:41:10 [700/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta10000_seed32_0.5.csv (45 s)
+2026-11-22 17:41:10 [701/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.8.csv (6 s)
+2026-11-22 17:41:10 [702/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.2.csv (18 s)
+2026-11-22 17:41:10 [703/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.9.csv (6 s)
+2026-11-22 17:41:10 [704/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.3.csv (6 s)
+2026-11-22 17:41:10 [705/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed20_0.5.csv (9 s)
+2026-11-22 17:41:10 [706/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_quantile.csv
+2026-11-22 17:41:10 [707/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_adaptive.csv
+2026-11-22 17:41:10 [708/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_mean.csv
+2026-11-22 17:41:10 [709/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_dcop.csv
+2026-11-22 17:41:10 [710/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_standard.csv
+2026-11-22 17:41:10 [711/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_restart.csv
+2026-11-22 17:41:10 [712/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.4.csv (6 s)
+2026-11-22 17:41:10 [713/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_1.csv (18 s)
+2026-11-22 17:41:10 [714/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.2.csv (6 s)
+2026-11-22 17:41:10 [715/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.7.csv (19 s)
+2026-11-22 17:41:10 [716/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.4.csv (26 s)
+2026-11-22 17:41:10 [717/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_1.csv (19 s)
+2026-11-22 17:41:10 [718/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.1.csv (6 s)
+2026-11-22 17:41:10 [719/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.6.csv (19 s)
+2026-11-22 17:41:10 [720/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.5.csv (6 s)
+2026-11-22 17:41:10 [721/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.5.csv (19 s)
+2026-11-22 17:41:10 [722/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_quantile.csv
+2026-11-22 17:41:10 [723/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_adaptive.csv
+2026-11-22 17:41:10 [724/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_mean.csv
+2026-11-22 17:41:10 [725/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_dcop.csv
+2026-11-22 17:41:10 [726/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_standard.csv
+2026-11-22 17:41:10 [727/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_restart.csv
+2026-11-22 17:41:10 [728/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.6.csv (19 s)
+2026-11-22 17:41:10 [729/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.4.csv (19 s)
+2026-11-22 17:41:10 [730/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.8.csv (19 s)
+2026-11-22 17:41:10 [731/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.1.csv (9 s)
+2026-11-22 17:41:10 [732/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.6.csv (6 s)
+2026-11-22 17:41:10 [733/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.5.csv (9 s)
+2026-11-22 17:41:10 [734/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.3.csv (9 s)
+2026-11-22 17:41:10 [735/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.9.csv (19 s)
+2026-11-22 17:41:11 [736/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.2.csv (9 s)
+2026-11-22 17:41:11 [737/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.4.csv (9 s)
+2026-11-22 17:41:11 [738/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_quantile.csv
+2026-11-22 17:41:11 [739/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_adaptive.csv
+2026-11-22 17:41:11 [740/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_mean.csv
+2026-11-22 17:41:11 [741/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_dcop.csv
+2026-11-22 17:41:11 [742/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_standard.csv
+2026-11-22 17:41:11 [743/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_restart.csv
+2026-11-22 17:41:11 [744/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.7.csv (6 s)
+2026-11-22 17:41:11 [745/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.1.csv (20 s)
+2026-11-22 17:41:11 [746/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed98_0.5.csv (19 s)
+2026-11-22 17:41:11 [747/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.9.csv (6 s)
+2026-11-22 17:41:11 [748/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.8.csv (9 s)
+2026-11-22 17:41:11 [749/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.7.csv (9 s)
+2026-11-22 17:41:11 [750/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.6.csv (9 s)
+2026-11-22 17:41:11 [751/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.6.csv (26 s)
+2026-11-22 17:41:11 [752/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_0.9.csv (9 s)
+2026-11-22 17:41:11 [753/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.2.csv (9 s)
+2026-11-22 17:41:11 [754/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_quantile.csv
+2026-11-22 17:41:11 [755/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_adaptive.csv
+2026-11-22 17:41:11 [756/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_mean.csv
+2026-11-22 17:41:11 [757/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_dcop.csv
+2026-11-22 17:41:11 [758/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_standard.csv
+2026-11-22 17:41:11 [759/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_restart.csv
+2026-11-22 17:41:11 [760/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed20_1.csv (9 s)
+2026-11-22 17:41:11 [761/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.1.csv (9 s)
+2026-11-22 17:41:11 [762/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.3.csv (9 s)
+2026-11-22 17:41:12 [763/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.7.csv (8 s)
+2026-11-22 17:41:12 [764/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_1.csv (8 s)
+2026-11-22 17:41:12 [765/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.5.csv (9 s)
+2026-11-22 17:41:12 [766/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.6.csv (9 s)
+2026-11-22 17:41:12 [767/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed2210_0.5.csv (27 s)
+2026-11-22 17:41:12 [768/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.4.csv (9 s)
+2026-11-22 17:41:12 [769/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.8.csv (9 s)
+2026-11-22 17:41:12 [770/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_quantile.csv
+2026-11-22 17:41:12 [771/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_adaptive.csv
+2026-11-22 17:41:12 [772/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_mean.csv
+2026-11-22 17:41:12 [773/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_dcop.csv
+2026-11-22 17:41:12 [774/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_standard.csv
+2026-11-22 17:41:12 [775/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_restart.csv
+2026-11-22 17:41:12 [776/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.3.csv (6 s)
+2026-11-22 17:41:12 [777/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_1.csv (9 s)
+2026-11-22 17:41:12 [778/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.7.csv (6 s)
+2026-11-22 17:41:13 [779/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.8.csv (17 s)
+2026-11-22 17:41:13 [780/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.1.csv (6 s)
+2026-11-22 17:41:13 [781/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.6.csv (6 s)
+2026-11-22 17:41:13 [782/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_1.csv (8 s)
+2026-11-22 17:41:13 [783/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.5.csv (6 s)
+2026-11-22 17:41:13 [784/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.4.csv (6 s)
+2026-11-22 17:41:13 [785/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.5.csv (18 s)
+2026-11-22 17:41:13 [786/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_quantile.csv
+2026-11-22 17:41:13 [787/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_adaptive.csv
+2026-11-22 17:41:13 [788/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_mean.csv
+2026-11-22 17:41:13 [789/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_dcop.csv
+2026-11-22 17:41:13 [790/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_standard.csv
+2026-11-22 17:41:13 [791/960] skipped runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_restart.csv
+2026-11-22 17:41:13 [792/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_1.csv (6 s)
+2026-11-22 17:41:13 [793/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.4.csv (6 s)
+2026-11-22 17:41:13 [794/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.8.csv (6 s)
+2026-11-22 17:41:13 [795/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.9.csv (6 s)
+2026-11-22 17:41:13 [796/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.3.csv (18 s)
+2026-11-22 17:41:13 [797/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.3.csv (6 s)
+2026-11-22 17:41:13 [798/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.2.csv (6 s)
+2026-11-22 17:41:13 [799/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.7.csv (6 s)
+2026-11-22 17:41:13 [800/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.5.csv (6 s)
+2026-11-22 17:41:13 [801/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.1.csv (6 s)
+2026-11-22 17:41:13 [802/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_quantile.csv
+2026-11-22 17:41:13 [803/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_adaptive.csv
+2026-11-22 17:41:13 [804/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_mean.csv
+2026-11-22 17:41:13 [805/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_dcop.csv
+2026-11-22 17:41:13 [806/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_standard.csv
+2026-11-22 17:41:13 [807/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_restart.csv
+2026-11-22 17:41:13 [808/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.6.csv (18 s)
+2026-11-22 17:41:13 [809/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.7.csv (18 s)
+2026-11-22 17:41:13 [810/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.6.csv (6 s)
+2026-11-22 17:41:13 [811/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.4.csv (18 s)
+2026-11-22 17:41:13 [812/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.1.csv (18 s)
+2026-11-22 17:41:13 [813/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.2.csv (19 s)
+2026-11-22 17:41:13 [814/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed30_0.6.csv (10 s)
+2026-11-22 17:41:14 [815/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.8.csv (6 s)
+2026-11-22 17:41:14 [816/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.2.csv (18 s)
+2026-11-22 17:41:14 [817/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.1.csv (19 s)
+2026-11-22 17:41:14 [818/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_quantile.csv
+2026-11-22 17:41:14 [819/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_adaptive.csv
+2026-11-22 17:41:14 [820/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_mean.csv
+2026-11-22 17:41:14 [821/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_dcop.csv
+2026-11-22 17:41:14 [822/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_standard.csv
+2026-11-22 17:41:14 [823/960] skipped runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_restart.csv
+2026-11-22 17:41:14 [824/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_0.9.csv (6 s)
+2026-11-22 17:41:14 [825/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed2210_1.csv (6 s)
+2026-11-22 17:41:14 [826/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed30_0.8.csv (9 s)
+2026-11-22 17:41:14 [827/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_0.9.csv (19 s)
+2026-11-22 17:41:14 [828/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.9.csv (11 s)
+2026-11-22 17:41:14 [829/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.3.csv (18 s)
+2026-11-22 17:41:14 [830/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed32_1.csv (19 s)
+2026-11-22 17:41:15 [831/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.6.csv (9 s)
+2026-11-22 17:41:15 [832/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.5.csv (18 s)
+2026-11-22 17:41:15 [833/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed2210_0.2.csv (8 s)
+2026-11-22 17:41:15 [834/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.4.csv (18 s)
+2026-11-22 17:41:15 [835/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed20_0.7.csv (12 s)
+2026-11-22 17:41:15 [836/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.6.csv (18 s)
+2026-11-22 17:41:15 [837/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.9.csv (9 s)
+2026-11-22 17:41:15 [838/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.9.csv (18 s)
+2026-11-22 17:41:15 [839/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.8.csv (18 s)
+2026-11-22 17:41:15 [840/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.7.csv (9 s)
+2026-11-22 17:41:15 [841/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.8.csv (9 s)
+2026-11-22 17:41:15 [842/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.1.csv (10 s)
+2026-11-22 17:41:15 [843/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.6.csv (9 s)
+2026-11-22 17:41:15 [844/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_0.7.csv (18 s)
+2026-11-22 17:41:15 [845/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.3.csv (9 s)
+2026-11-22 17:41:16 [846/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.5.csv (9 s)
+2026-11-22 17:41:16 [847/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.7.csv (9 s)
+2026-11-22 17:41:16 [848/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.9.csv (9 s)
+2026-11-22 17:41:16 [849/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.8.csv (9 s)
+2026-11-22 17:41:16 [850/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_1.csv (9 s)
+2026-11-22 17:41:16 [851/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.2.csv (6 s)
+2026-11-22 17:41:16 [852/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.5.csv (6 s)
+2026-11-22 17:41:16 [853/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.3.csv (6 s)
+2026-11-22 17:41:16 [854/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta5000_seed32_1.csv (18 s)
+2026-11-22 17:41:16 [855/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.4.csv (10 s)
+2026-11-22 17:41:16 [856/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.4.csv (6 s)
+2026-11-22 17:41:16 [857/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.7.csv (6 s)
+2026-11-22 17:41:16 [858/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta5000_seed98_0.3.csv (25 s)
+2026-11-22 17:41:16 [859/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.9.csv (6 s)
+2026-11-22 17:41:16 [860/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.8.csv (6 s)
+2026-11-22 17:41:16 [861/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.1.csv (6 s)
+2026-11-22 17:41:16 [862/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.2.csv (6 s)
+2026-11-22 17:41:16 [863/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.3.csv (6 s)
+2026-11-22 17:41:16 [864/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.5.csv (6 s)
+2026-11-22 17:41:16 [865/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.7.csv (6 s)
+2026-11-22 17:41:16 [866/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_1.csv (6 s)
+2026-11-22 17:41:16 [867/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.6.csv (6 s)
+2026-11-22 17:41:16 [868/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.4.csv (6 s)
+2026-11-22 17:41:16 [869/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.5.csv (11 s)
+2026-11-22 17:41:16 [870/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.8.csv (6 s)
+2026-11-22 17:41:16 [871/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_1.csv (6 s)
+2026-11-22 17:41:17 [872/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed98_0.9.csv (6 s)
+2026-11-22 17:41:17 [873/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.4.csv (10 s)
+2026-11-22 17:41:17 [874/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.3.csv (11 s)
+2026-11-22 17:41:17 [875/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_0.2.csv (11 s)
+2026-11-22 17:41:17 [876/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.6.csv (7 s)
+2026-11-22 17:41:17 [877/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed98_0.1.csv (7 s)
+2026-11-22 17:41:17 [878/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.1.csv (9 s)
+2026-11-22 17:41:17 [879/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.2.csv (9 s)
+2026-11-22 17:41:18 [880/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.2.csv (11 s)
+2026-11-22 17:41:18 [881/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.1.csv (6 s)
+2026-11-22 17:41:18 [882/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.4.csv (9 s)
+2026-11-22 17:41:18 [883/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed30_1.csv (12 s)
+2026-11-22 17:41:18 [884/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.2.csv (6 s)
+2026-11-22 17:41:18 [885/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.3.csv (6 s)
+2026-11-22 17:41:18 [886/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.5.csv (9 s)
+2026-11-22 17:41:18 [887/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.4.csv (6 s)
+2026-11-22 17:41:18 [888/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.6.csv (9 s)
+2026-11-22 17:41:18 [889/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.7.csv (6 s)
+2026-11-22 17:41:18 [890/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.7.csv (9 s)
+2026-11-22 17:41:18 [891/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.6.csv (6 s)
+2026-11-22 17:41:18 [892/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.5.csv (6 s)
+2026-11-22 17:41:18 [893/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_1.csv (6 s)
+2026-11-22 17:41:18 [894/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.9.csv (6 s)
+2026-11-22 17:41:18 [895/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.2.csv (9 s)
+2026-11-22 17:41:18 [896/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.9.csv (9 s)
+2026-11-22 17:41:18 [897/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.8.csv (9 s)
+2026-11-22 17:41:18 [898/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_1.csv (9 s)
+2026-11-22 17:41:18 [899/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.1.csv (9 s)
+2026-11-22 17:41:18 [900/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.3.csv (6 s)
+2026-11-22 17:41:19 [901/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.3.csv (9 s)
+2026-11-22 17:41:19 [902/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.5.csv (9 s)
+2026-11-22 17:41:19 [903/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.4.csv (6 s)
+2026-11-22 17:41:19 [904/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.2.csv (6 s)
+2026-11-22 17:41:19 [905/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed30_0.1.csv (12 s)
+2026-11-22 17:41:19 [906/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.5.csv (6 s)
+2026-11-22 17:41:19 [907/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.8.csv (9 s)
+2026-11-22 17:41:19 [908/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_1.csv (9 s)
+2026-11-22 17:41:19 [909/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.1.csv (6 s)
+2026-11-22 17:41:19 [910/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.9.csv (6 s)
+2026-11-22 17:41:19 [911/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.7.csv (6 s)
+2026-11-22 17:41:19 [912/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.6.csv (6 s)
+2026-11-22 17:41:19 [913/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_0.8.csv (6 s)
+2026-11-22 17:41:19 [914/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps1_beta1000_seed32_1.csv (6 s)
+2026-11-22 17:41:19 [915/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.7.csv (9 s)
+2026-11-22 17:41:19 [916/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.9.csv (9 s)
+2026-11-22 17:41:19 [917/960] wrote runs/small-budget/small_budget_cvrp/CMT1_eps0.5_beta1000_seed32_0.8.csv (7 s)
+2026-11-22 17:41:19 [918/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed2210_0.3.csv (10 s)
+2026-11-22 17:41:20 [919/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.1.csv (9 s)
+2026-11-22 17:41:20 [920/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.2.csv (9 s)
+2026-11-22 17:41:20 [921/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.6.csv (10 s)
+2026-11-22 17:41:20 [922/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.7.csv (9 s)
+2026-11-22 17:41:20 [923/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.5.csv (9 s)
+2026-11-22 17:41:20 [924/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.6.csv (9 s)
+2026-11-22 17:41:20 [925/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.8.csv (9 s)
+2026-11-22 17:41:20 [926/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.3.csv (9 s)
+2026-11-22 17:41:20 [927/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.4.csv (9 s)
+2026-11-22 17:41:20 [928/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed2210_0.4.csv (11 s)
+2026-11-22 17:41:20 [929/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_1.csv (9 s)
+2026-11-22 17:41:20 [930/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.1.csv (9 s)
+2026-11-22 17:41:20 [931/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.2.csv (9 s)
+2026-11-22 17:41:20 [932/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.3.csv (9 s)
+2026-11-22 17:41:21 [933/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.4.csv (9 s)
+2026-11-22 17:41:21 [934/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.7.csv (9 s)
+2026-11-22 17:41:21 [935/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed98_0.9.csv (10 s)
+2026-11-22 17:41:21 [936/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_1.csv (9 s)
+2026-11-22 17:41:21 [937/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.8.csv (9 s)
+2026-11-22 17:41:22 [938/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.5.csv (10 s)
+2026-11-22 17:41:22 [939/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.6.csv (10 s)
+2026-11-22 17:41:22 [940/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed98_0.9.csv (10 s)
+2026-11-22 17:41:22 [941/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.1.csv (9 s)
+2026-11-22 17:41:22 [942/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.2.csv (9 s)
+2026-11-22 17:41:22 [943/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.3.csv (9 s)
+2026-11-22 17:41:22 [944/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.5.csv (9 s)
+2026-11-22 17:41:22 [945/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.6.csv (9 s)
+2026-11-22 17:41:22 [946/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.7.csv (9 s)
+2026-11-22 17:41:22 [947/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.9.csv (9 s)
+2026-11-22 17:41:22 [948/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.4.csv (9 s)
+2026-11-22 17:41:23 [949/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.1.csv (9 s)
+2026-11-22 17:41:23 [950/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.2.csv (9 s)
+2026-11-22 17:41:23 [951/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_1.csv (9 s)
+2026-11-22 17:41:23 [952/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps0.5_beta1000_seed32_0.8.csv (9 s)
+2026-11-22 17:41:23 [953/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.3.csv (9 s)
+2026-11-22 17:41:23 [954/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.5.csv (9 s)
+2026-11-22 17:41:23 [955/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.6.csv (9 s)
+2026-11-22 17:41:23 [956/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.4.csv (9 s)
+2026-11-22 17:41:23 [957/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.7.csv (9 s)
+2026-11-22 17:41:23 [958/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.9.csv (9 s)
+2026-11-22 17:41:24 [959/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_1.csv (9 s)
+2026-11-22 17:41:24 [960/960] wrote runs/small-budget/small_budget_cvrp/CMT2_eps1_beta1000_seed32_0.8.csv (9 s)
+2026-11-22 17:41:24 finished

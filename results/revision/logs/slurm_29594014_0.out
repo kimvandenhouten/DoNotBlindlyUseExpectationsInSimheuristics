@@ -1,0 +1,965 @@
+/gpfs/home5/jberkhout/DoNotUseExpectationsInSimheuristics/.venv/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:8: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version  # type: ignore
+2026-11-22 17:40:00 label small-budget, experiment small_budget_pfsp, task 0 of 1, 960 runs
+2026-11-22 17:40:00 code d5beb44, host tcn165.local.snellius.surf.nl, 128 workers, Slurm job 29594014
+2026-11-22 17:40:01 [1/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [2/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [3/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [4/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [5/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [6/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [7/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [8/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [9/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [10/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [11/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [12/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [13/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [14/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [15/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [16/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [17/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [18/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [19/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_adaptive.csv
+2026-11-22 17:40:01 [20/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_quantile.csv
+2026-11-22 17:40:01 [21/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_mean.csv
+2026-11-22 17:40:01 [22/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_dcop.csv
+2026-11-22 17:40:01 [23/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_restart.csv
+2026-11-22 17:40:01 [24/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_standard.csv
+2026-11-22 17:40:01 [25/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [26/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [27/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [28/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [29/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [30/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [31/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [32/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [33/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [34/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [35/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [36/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [37/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [38/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [39/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [40/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [41/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [42/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [43/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_quantile.csv
+2026-11-22 17:40:01 [44/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_adaptive.csv
+2026-11-22 17:40:01 [45/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_mean.csv
+2026-11-22 17:40:01 [46/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_standard.csv
+2026-11-22 17:40:01 [47/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_restart.csv
+2026-11-22 17:40:01 [48/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_dcop.csv
+2026-11-22 17:40:01 [49/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [50/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [51/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [52/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [53/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [54/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [55/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [56/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [57/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [58/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [59/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [60/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [61/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [62/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [63/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [64/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [65/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_quantile.csv
+2026-11-22 17:40:01 [66/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_standard.csv
+2026-11-22 17:40:01 [67/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [68/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_dcop.csv
+2026-11-22 17:40:01 [69/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [70/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_mean.csv
+2026-11-22 17:40:01 [71/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_adaptive.csv
+2026-11-22 17:40:01 [72/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_quantile.csv
+2026-11-22 17:40:01 [73/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_dcop.csv
+2026-11-22 17:40:01 [74/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_adaptive.csv
+2026-11-22 17:40:01 [75/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_restart.csv
+2026-11-22 17:40:01 [76/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_restart.csv
+2026-11-22 17:40:01 [77/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_standard.csv
+2026-11-22 17:40:01 [78/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_mean.csv
+2026-11-22 17:43:48 [79/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.2.csv (227 s)
+2026-11-22 17:43:49 [80/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.3.csv (228 s)
+2026-11-22 17:43:50 [81/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.5.csv (229 s)
+2026-11-22 17:43:50 [82/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_quantile.csv
+2026-11-22 17:43:50 [83/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_adaptive.csv
+2026-11-22 17:43:50 [84/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_mean.csv
+2026-11-22 17:43:50 [85/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_dcop.csv
+2026-11-22 17:43:50 [86/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_standard.csv
+2026-11-22 17:43:50 [87/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_restart.csv
+2026-11-22 17:43:50 [88/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.4.csv (229 s)
+2026-11-22 17:43:51 [89/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.9.csv (230 s)
+2026-11-22 17:43:52 [90/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.9.csv (231 s)
+2026-11-22 17:43:53 [91/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.5.csv (232 s)
+2026-11-22 17:43:53 [92/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.3.csv (232 s)
+2026-11-22 17:43:53 [93/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.2.csv (232 s)
+2026-11-22 17:43:54 [94/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.6.csv (233 s)
+2026-11-22 17:43:54 [95/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.7.csv (233 s)
+2026-11-22 17:43:54 [96/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_1.csv (233 s)
+2026-11-22 17:43:54 [97/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.7.csv (233 s)
+2026-11-22 17:43:54 [98/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_quantile.csv
+2026-11-22 17:43:54 [99/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_adaptive.csv
+2026-11-22 17:43:54 [100/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_mean.csv
+2026-11-22 17:43:54 [101/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_dcop.csv
+2026-11-22 17:43:54 [102/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_standard.csv
+2026-11-22 17:43:54 [103/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_restart.csv
+2026-11-22 17:43:54 [104/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.1.csv (233 s)
+2026-11-22 17:43:55 [105/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.2.csv (234 s)
+2026-11-22 17:43:55 [106/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.6.csv (234 s)
+2026-11-22 17:43:55 [107/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.6.csv (234 s)
+2026-11-22 17:43:55 [108/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.2.csv (234 s)
+2026-11-22 17:43:55 [109/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.9.csv (234 s)
+2026-11-22 17:43:55 [110/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_1.csv (235 s)
+2026-11-22 17:43:56 [111/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.1.csv (235 s)
+2026-11-22 17:43:56 [112/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.4.csv (235 s)
+2026-11-22 17:43:56 [113/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.6.csv (235 s)
+2026-11-22 17:43:56 [114/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_quantile.csv
+2026-11-22 17:43:56 [115/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_adaptive.csv
+2026-11-22 17:43:56 [116/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_mean.csv
+2026-11-22 17:43:56 [117/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_dcop.csv
+2026-11-22 17:43:56 [118/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_standard.csv
+2026-11-22 17:43:56 [119/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_restart.csv
+2026-11-22 17:43:56 [120/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.8.csv (235 s)
+2026-11-22 17:43:56 [121/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.6.csv (235 s)
+2026-11-22 17:43:56 [122/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.1.csv (235 s)
+2026-11-22 17:43:56 [123/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.3.csv (235 s)
+2026-11-22 17:43:56 [124/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.9.csv (236 s)
+2026-11-22 17:43:56 [125/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.7.csv (236 s)
+2026-11-22 17:43:57 [126/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.5.csv (236 s)
+2026-11-22 17:43:57 [127/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.7.csv (236 s)
+2026-11-22 17:43:57 [128/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.9.csv (236 s)
+2026-11-22 17:43:57 [129/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.1.csv (236 s)
+2026-11-22 17:43:57 [130/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_quantile.csv
+2026-11-22 17:43:57 [131/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_adaptive.csv
+2026-11-22 17:43:57 [132/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_mean.csv
+2026-11-22 17:43:57 [133/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_dcop.csv
+2026-11-22 17:43:57 [134/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_standard.csv
+2026-11-22 17:43:57 [135/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_restart.csv
+2026-11-22 17:43:57 [136/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.8.csv (236 s)
+2026-11-22 17:43:57 [137/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.1.csv (236 s)
+2026-11-22 17:43:57 [138/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.3.csv (236 s)
+2026-11-22 17:43:57 [139/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.2.csv (236 s)
+2026-11-22 17:43:58 [140/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.2.csv (237 s)
+2026-11-22 17:43:58 [141/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.1.csv (237 s)
+2026-11-22 17:43:58 [142/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.8.csv (237 s)
+2026-11-22 17:43:58 [143/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_1.csv (238 s)
+2026-11-22 17:43:58 [144/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.1.csv (238 s)
+2026-11-22 17:43:58 [145/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.9.csv (238 s)
+2026-11-22 17:43:58 [146/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_quantile.csv
+2026-11-22 17:43:58 [147/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_adaptive.csv
+2026-11-22 17:43:58 [148/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_mean.csv
+2026-11-22 17:43:58 [149/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_dcop.csv
+2026-11-22 17:43:58 [150/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_standard.csv
+2026-11-22 17:43:58 [151/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_restart.csv
+2026-11-22 17:43:59 [152/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.7.csv (238 s)
+2026-11-22 17:43:59 [153/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.2.csv (238 s)
+2026-11-22 17:43:59 [154/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.5.csv (238 s)
+2026-11-22 17:43:59 [155/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.4.csv (238 s)
+2026-11-22 17:43:59 [156/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.1.csv (239 s)
+2026-11-22 17:43:59 [157/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.2.csv (239 s)
+2026-11-22 17:44:00 [158/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.7.csv (239 s)
+2026-11-22 17:44:00 [159/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.4.csv (239 s)
+2026-11-22 17:44:00 [160/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.5.csv (239 s)
+2026-11-22 17:44:00 [161/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.2.csv (239 s)
+2026-11-22 17:44:00 [162/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_quantile.csv
+2026-11-22 17:44:00 [163/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_adaptive.csv
+2026-11-22 17:44:00 [164/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_mean.csv
+2026-11-22 17:44:00 [165/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_dcop.csv
+2026-11-22 17:44:00 [166/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_standard.csv
+2026-11-22 17:44:00 [167/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_restart.csv
+2026-11-22 17:44:00 [168/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.2.csv (239 s)
+2026-11-22 17:44:00 [169/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.8.csv (240 s)
+2026-11-22 17:44:00 [170/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.8.csv (240 s)
+2026-11-22 17:44:01 [171/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.7.csv (240 s)
+2026-11-22 17:44:01 [172/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_1.csv (240 s)
+2026-11-22 17:44:01 [173/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.5.csv (240 s)
+2026-11-22 17:44:01 [174/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.1.csv (240 s)
+2026-11-22 17:44:01 [175/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.5.csv (240 s)
+2026-11-22 17:44:01 [176/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_1.csv (240 s)
+2026-11-22 17:44:01 [177/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.1.csv (241 s)
+2026-11-22 17:44:01 [178/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_quantile.csv
+2026-11-22 17:44:01 [179/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_adaptive.csv
+2026-11-22 17:44:01 [180/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_mean.csv
+2026-11-22 17:44:01 [181/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_dcop.csv
+2026-11-22 17:44:01 [182/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_standard.csv
+2026-11-22 17:44:01 [183/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_restart.csv
+2026-11-22 17:44:02 [184/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_1.csv (241 s)
+2026-11-22 17:44:02 [185/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.4.csv (241 s)
+2026-11-22 17:44:02 [186/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.6.csv (241 s)
+2026-11-22 17:44:02 [187/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.1.csv (241 s)
+2026-11-22 17:44:02 [188/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.1.csv (241 s)
+2026-11-22 17:44:02 [189/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.5.csv (242 s)
+2026-11-22 17:44:03 [190/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.4.csv (242 s)
+2026-11-22 17:44:03 [191/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.4.csv (242 s)
+2026-11-22 17:44:03 [192/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_1.csv (242 s)
+2026-11-22 17:44:03 [193/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.8.csv (242 s)
+2026-11-22 17:44:03 [194/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_quantile.csv
+2026-11-22 17:44:03 [195/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_adaptive.csv
+2026-11-22 17:44:03 [196/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_mean.csv
+2026-11-22 17:44:03 [197/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_dcop.csv
+2026-11-22 17:44:03 [198/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_standard.csv
+2026-11-22 17:44:03 [199/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_restart.csv
+2026-11-22 17:44:03 [200/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.2.csv (242 s)
+2026-11-22 17:44:03 [201/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.7.csv (242 s)
+2026-11-22 17:44:03 [202/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.8.csv (242 s)
+2026-11-22 17:44:03 [203/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.9.csv (242 s)
+2026-11-22 17:44:03 [204/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.5.csv (242 s)
+2026-11-22 17:44:03 [205/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.6.csv (242 s)
+2026-11-22 17:44:03 [206/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.4.csv (243 s)
+2026-11-22 17:44:03 [207/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.5.csv (243 s)
+2026-11-22 17:44:04 [208/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.4.csv (243 s)
+2026-11-22 17:44:04 [209/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.2.csv (243 s)
+2026-11-22 17:44:04 [210/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_quantile.csv
+2026-11-22 17:44:04 [211/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_adaptive.csv
+2026-11-22 17:44:04 [212/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_mean.csv
+2026-11-22 17:44:04 [213/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_dcop.csv
+2026-11-22 17:44:04 [214/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_standard.csv
+2026-11-22 17:44:04 [215/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_restart.csv
+2026-11-22 17:44:04 [216/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.6.csv (243 s)
+2026-11-22 17:44:04 [217/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.3.csv (243 s)
+2026-11-22 17:44:04 [218/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.5.csv (243 s)
+2026-11-22 17:44:04 [219/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_1.csv (244 s)
+2026-11-22 17:44:04 [220/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.4.csv (244 s)
+2026-11-22 17:44:04 [221/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.6.csv (244 s)
+2026-11-22 17:44:05 [222/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.4.csv (244 s)
+2026-11-22 17:44:05 [223/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.8.csv (244 s)
+2026-11-22 17:44:05 [224/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.3.csv (244 s)
+2026-11-22 17:44:05 [225/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.3.csv (244 s)
+2026-11-22 17:44:05 [226/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_quantile.csv
+2026-11-22 17:44:05 [227/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_adaptive.csv
+2026-11-22 17:44:05 [228/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_mean.csv
+2026-11-22 17:44:05 [229/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_dcop.csv
+2026-11-22 17:44:05 [230/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_standard.csv
+2026-11-22 17:44:05 [231/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_restart.csv
+2026-11-22 17:44:05 [232/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.9.csv (244 s)
+2026-11-22 17:44:05 [233/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed2210_0.3.csv (244 s)
+2026-11-22 17:44:06 [234/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.7.csv (245 s)
+2026-11-22 17:44:06 [235/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.3.csv (245 s)
+2026-11-22 17:44:06 [236/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.9.csv (245 s)
+2026-11-22 17:44:06 [237/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_1.csv (245 s)
+2026-11-22 17:44:06 [238/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.2.csv (245 s)
+2026-11-22 17:44:06 [239/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.4.csv (245 s)
+2026-11-22 17:44:06 [240/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.1.csv (246 s)
+2026-11-22 17:44:06 [241/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.4.csv (246 s)
+2026-11-22 17:44:06 [242/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_1.csv (246 s)
+2026-11-22 17:44:06 [243/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_quantile.csv
+2026-11-22 17:44:06 [244/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_adaptive.csv
+2026-11-22 17:44:06 [245/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_mean.csv
+2026-11-22 17:44:06 [246/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_dcop.csv
+2026-11-22 17:44:06 [247/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_restart.csv
+2026-11-22 17:44:06 [248/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_standard.csv
+2026-11-22 17:44:07 [249/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.6.csv (246 s)
+2026-11-22 17:44:07 [250/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.7.csv (246 s)
+2026-11-22 17:44:07 [251/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.9.csv (246 s)
+2026-11-22 17:44:07 [252/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.9.csv (246 s)
+2026-11-22 17:44:07 [253/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.6.csv (246 s)
+2026-11-22 17:44:07 [254/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed20_0.3.csv (247 s)
+2026-11-22 17:44:07 [255/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.3.csv (247 s)
+2026-11-22 17:44:07 [256/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.7.csv (247 s)
+2026-11-22 17:44:08 [257/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed20_0.8.csv (247 s)
+2026-11-22 17:44:08 [258/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_quantile.csv
+2026-11-22 17:44:08 [259/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_adaptive.csv
+2026-11-22 17:44:08 [260/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_mean.csv
+2026-11-22 17:44:08 [261/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_dcop.csv
+2026-11-22 17:44:08 [262/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_standard.csv
+2026-11-22 17:44:08 [263/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed30_0.3.csv (247 s)
+2026-11-22 17:44:08 [264/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_restart.csv
+2026-11-22 17:44:08 [265/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.8.csv (247 s)
+2026-11-22 17:44:09 [266/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_1.csv (248 s)
+2026-11-22 17:44:09 [267/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.8.csv (248 s)
+2026-11-22 17:44:10 [268/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed30_0.8.csv (249 s)
+2026-11-22 17:44:10 [269/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_1.csv (249 s)
+2026-11-22 17:44:10 [270/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.3.csv (250 s)
+2026-11-22 17:44:11 [271/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed2210_0.7.csv (250 s)
+2026-11-22 17:44:11 [272/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.9.csv (250 s)
+2026-11-22 17:44:13 [273/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed30_0.5.csv (252 s)
+2026-11-22 17:44:13 [274/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_quantile.csv
+2026-11-22 17:44:13 [275/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_adaptive.csv
+2026-11-22 17:44:13 [276/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_mean.csv
+2026-11-22 17:44:13 [277/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_dcop.csv
+2026-11-22 17:44:13 [278/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_standard.csv
+2026-11-22 17:44:13 [279/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_restart.csv
+2026-11-22 17:44:13 [280/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed30_0.5.csv (253 s)
+2026-11-22 17:44:13 [281/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed20_0.6.csv (253 s)
+2026-11-22 17:44:14 [282/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed20_0.8.csv (253 s)
+2026-11-22 17:44:15 [283/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed2210_0.6.csv (254 s)
+2026-11-22 17:44:17 [284/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed2210_0.7.csv (256 s)
+2026-11-22 17:46:42 [285/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.2.csv (154 s)
+2026-11-22 17:46:42 [286/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_1.csv (158 s)
+2026-11-22 17:46:42 [287/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.9.csv (158 s)
+2026-11-22 17:46:43 [288/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.4.csv (158 s)
+2026-11-22 17:46:43 [289/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.2.csv (160 s)
+2026-11-22 17:46:43 [290/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_quantile.csv
+2026-11-22 17:46:43 [291/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_adaptive.csv
+2026-11-22 17:46:43 [292/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_mean.csv
+2026-11-22 17:46:43 [293/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_dcop.csv
+2026-11-22 17:46:43 [294/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_standard.csv
+2026-11-22 17:46:43 [295/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_restart.csv
+2026-11-22 17:46:43 [296/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.3.csv (158 s)
+2026-11-22 17:46:44 [297/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.1.csv (161 s)
+2026-11-22 17:46:45 [298/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.2.csv (159 s)
+2026-11-22 17:46:45 [299/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.2.csv (161 s)
+2026-11-22 17:46:45 [300/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.6.csv (162 s)
+2026-11-22 17:46:45 [301/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.1.csv (161 s)
+2026-11-22 17:46:46 [302/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.7.csv (163 s)
+2026-11-22 17:46:46 [303/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.9.csv (162 s)
+2026-11-22 17:46:46 [304/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.7.csv (160 s)
+2026-11-22 17:46:46 [305/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.1.csv (162 s)
+2026-11-22 17:46:46 [306/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_quantile.csv
+2026-11-22 17:46:46 [307/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_adaptive.csv
+2026-11-22 17:46:46 [308/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_mean.csv
+2026-11-22 17:46:46 [309/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_dcop.csv
+2026-11-22 17:46:46 [310/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_standard.csv
+2026-11-22 17:46:46 [311/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_restart.csv
+2026-11-22 17:46:47 [312/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.3.csv (164 s)
+2026-11-22 17:46:47 [313/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.5.csv (158 s)
+2026-11-22 17:46:47 [314/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.1.csv (160 s)
+2026-11-22 17:46:47 [315/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.5.csv (161 s)
+2026-11-22 17:46:47 [316/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.6.csv (157 s)
+2026-11-22 17:46:47 [317/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.6.csv (163 s)
+2026-11-22 17:46:48 [318/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.4.csv (165 s)
+2026-11-22 17:46:48 [319/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_1.csv (163 s)
+2026-11-22 17:46:48 [320/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.2.csv (161 s)
+2026-11-22 17:46:49 [321/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.3.csv (162 s)
+2026-11-22 17:46:49 [322/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_quantile.csv
+2026-11-22 17:46:49 [323/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_adaptive.csv
+2026-11-22 17:46:49 [324/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_mean.csv
+2026-11-22 17:46:49 [325/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_dcop.csv
+2026-11-22 17:46:49 [326/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_standard.csv
+2026-11-22 17:46:49 [327/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_restart.csv
+2026-11-22 17:46:49 [328/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.5.csv (166 s)
+2026-11-22 17:46:49 [329/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed20_0.8.csv (165 s)
+2026-11-22 17:46:49 [330/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.8.csv (161 s)
+2026-11-22 17:46:49 [331/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.7.csv (165 s)
+2026-11-22 17:46:49 [332/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.8.csv (159 s)
+2026-11-22 17:46:50 [333/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.9.csv (163 s)
+2026-11-22 17:46:50 [334/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_1.csv (163 s)
+2026-11-22 17:46:50 [335/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.4.csv (163 s)
+2026-11-22 17:46:50 [336/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.3.csv (166 s)
+2026-11-22 17:46:50 [337/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.5.csv (165 s)
+2026-11-22 17:46:50 [338/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_quantile.csv
+2026-11-22 17:46:50 [339/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_adaptive.csv
+2026-11-22 17:46:50 [340/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_mean.csv
+2026-11-22 17:46:50 [341/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_dcop.csv
+2026-11-22 17:46:50 [342/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_standard.csv
+2026-11-22 17:46:50 [343/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_restart.csv
+2026-11-22 17:46:50 [344/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.4.csv (164 s)
+2026-11-22 17:46:50 [345/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.5.csv (163 s)
+2026-11-22 17:46:50 [346/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.9.csv (160 s)
+2026-11-22 17:46:50 [347/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.1.csv (163 s)
+2026-11-22 17:46:51 [348/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.7.csv (164 s)
+2026-11-22 17:46:51 [349/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_1.csv (164 s)
+2026-11-22 17:46:51 [350/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed20_0.8.csv (167 s)
+2026-11-22 17:46:52 [351/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_1.csv (161 s)
+2026-11-22 17:46:52 [352/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.3.csv (158 s)
+2026-11-22 17:46:52 [353/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.3.csv (164 s)
+2026-11-22 17:46:52 [354/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_quantile.csv
+2026-11-22 17:46:52 [355/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_adaptive.csv
+2026-11-22 17:46:52 [356/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_mean.csv
+2026-11-22 17:46:52 [357/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_dcop.csv
+2026-11-22 17:46:52 [358/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_standard.csv
+2026-11-22 17:46:52 [359/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_restart.csv
+2026-11-22 17:46:52 [360/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.7.csv (162 s)
+2026-11-22 17:46:53 [361/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.6.csv (167 s)
+2026-11-22 17:46:53 [362/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.9.csv (165 s)
+2026-11-22 17:46:53 [363/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.5.csv (158 s)
+2026-11-22 17:46:53 [364/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed30_0.4.csv (164 s)
+2026-11-22 17:46:54 [365/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.4.csv (160 s)
+2026-11-22 17:46:54 [366/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed20_0.8.csv (168 s)
+2026-11-22 17:46:54 [367/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.2.csv (161 s)
+2026-11-22 17:46:55 [368/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed20_0.6.csv (168 s)
+2026-11-22 17:46:58 [369/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.1.csv (164 s)
+2026-11-22 17:46:58 [370/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_quantile.csv
+2026-11-22 17:46:58 [371/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_adaptive.csv
+2026-11-22 17:46:58 [372/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_mean.csv
+2026-11-22 17:46:58 [373/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_dcop.csv
+2026-11-22 17:46:58 [374/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_standard.csv
+2026-11-22 17:46:58 [375/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_restart.csv
+2026-11-22 17:47:04 [376/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.6.csv (166 s)
+2026-11-22 17:47:39 [377/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.2.csv (228 s)
+2026-11-22 17:47:41 [378/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_1.csv (232 s)
+2026-11-22 17:47:44 [379/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.3.csv (233 s)
+2026-11-22 17:47:45 [380/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.1.csv (234 s)
+2026-11-22 17:47:46 [381/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed98_0.9.csv (238 s)
+2026-11-22 17:47:48 [382/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_1.csv (234 s)
+2026-11-22 17:47:49 [383/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.3.csv (232 s)
+2026-11-22 17:47:50 [384/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.9.csv (236 s)
+2026-11-22 17:47:50 [385/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.2.csv (234 s)
+2026-11-22 17:47:50 [386/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_quantile.csv
+2026-11-22 17:47:50 [387/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_adaptive.csv
+2026-11-22 17:47:50 [388/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_mean.csv
+2026-11-22 17:47:50 [389/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_dcop.csv
+2026-11-22 17:47:50 [390/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_standard.csv
+2026-11-22 17:47:50 [391/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_restart.csv
+2026-11-22 17:47:50 [392/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.1.csv (233 s)
+2026-11-22 17:47:51 [393/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.3.csv (232 s)
+2026-11-22 17:47:51 [394/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.8.csv (237 s)
+2026-11-22 17:47:51 [395/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.7.csv (238 s)
+2026-11-22 17:47:52 [396/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.9.csv (236 s)
+2026-11-22 17:47:52 [397/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.2.csv (235 s)
+2026-11-22 17:47:52 [398/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.3.csv (237 s)
+2026-11-22 17:47:52 [399/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.5.csv (239 s)
+2026-11-22 17:47:54 [400/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.4.csv (242 s)
+2026-11-22 17:47:54 [401/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.8.csv (232 s)
+2026-11-22 17:47:54 [402/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_quantile.csv
+2026-11-22 17:47:54 [403/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_adaptive.csv
+2026-11-22 17:47:54 [404/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_mean.csv
+2026-11-22 17:47:54 [405/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_dcop.csv
+2026-11-22 17:47:54 [406/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_standard.csv
+2026-11-22 17:47:54 [407/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_restart.csv
+2026-11-22 17:47:55 [408/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.8.csv (240 s)
+2026-11-22 17:47:55 [409/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.8.csv (237 s)
+2026-11-22 17:47:56 [410/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed98_0.6.csv (243 s)
+2026-11-22 17:47:56 [411/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.2.csv (237 s)
+2026-11-22 17:47:56 [412/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.8.csv (236 s)
+2026-11-22 17:47:57 [413/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.6.csv (239 s)
+2026-11-22 17:47:57 [414/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.4.csv (242 s)
+2026-11-22 17:47:57 [415/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_1.csv (239 s)
+2026-11-22 17:47:57 [416/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.6.csv (235 s)
+2026-11-22 17:47:57 [417/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.4.csv (238 s)
+2026-11-22 17:47:57 [418/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_quantile.csv
+2026-11-22 17:47:57 [419/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_adaptive.csv
+2026-11-22 17:47:57 [420/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_mean.csv
+2026-11-22 17:47:57 [421/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_dcop.csv
+2026-11-22 17:47:57 [422/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_standard.csv
+2026-11-22 17:47:57 [423/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_restart.csv
+2026-11-22 17:47:57 [424/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.7.csv (238 s)
+2026-11-22 17:47:58 [425/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.4.csv (241 s)
+2026-11-22 17:47:58 [426/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.9.csv (237 s)
+2026-11-22 17:47:58 [427/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.4.csv (241 s)
+2026-11-22 17:47:58 [428/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_1.csv (241 s)
+2026-11-22 17:47:58 [429/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.7.csv (243 s)
+2026-11-22 17:47:58 [430/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.5.csv (239 s)
+2026-11-22 17:47:58 [431/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.5.csv (241 s)
+2026-11-22 17:47:59 [432/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.9.csv (239 s)
+2026-11-22 17:47:59 [433/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.1.csv (238 s)
+2026-11-22 17:47:59 [434/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_quantile.csv
+2026-11-22 17:47:59 [435/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_adaptive.csv
+2026-11-22 17:47:59 [436/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_mean.csv
+2026-11-22 17:47:59 [437/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_dcop.csv
+2026-11-22 17:47:59 [438/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_standard.csv
+2026-11-22 17:47:59 [439/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_restart.csv
+2026-11-22 17:48:02 [440/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.6.csv (241 s)
+2026-11-22 17:48:02 [441/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.4.csv (240 s)
+2026-11-22 17:48:02 [442/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_1.csv (242 s)
+2026-11-22 17:48:02 [443/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_1.csv (241 s)
+2026-11-22 17:48:02 [444/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.3.csv (246 s)
+2026-11-22 17:48:03 [445/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.9.csv (244 s)
+2026-11-22 17:48:03 [446/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.6.csv (247 s)
+2026-11-22 17:48:03 [447/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.1.csv (243 s)
+2026-11-22 17:48:03 [448/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.6.csv (247 s)
+2026-11-22 17:48:04 [449/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.1.csv (245 s)
+2026-11-22 17:48:04 [450/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_quantile.csv
+2026-11-22 17:48:04 [451/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_adaptive.csv
+2026-11-22 17:48:04 [452/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_mean.csv
+2026-11-22 17:48:04 [453/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_dcop.csv
+2026-11-22 17:48:04 [454/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_standard.csv
+2026-11-22 17:48:04 [455/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_restart.csv
+2026-11-22 17:48:04 [456/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta10000_seed32_0.6.csv (244 s)
+2026-11-22 17:48:04 [457/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.8.csv (247 s)
+2026-11-22 17:48:04 [458/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.2.csv (244 s)
+2026-11-22 17:48:04 [459/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.1.csv (250 s)
+2026-11-22 17:48:05 [460/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.9.csv (248 s)
+2026-11-22 17:48:05 [461/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.2.csv (243 s)
+2026-11-22 17:48:05 [462/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.2.csv (251 s)
+2026-11-22 17:48:05 [463/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.7.csv (244 s)
+2026-11-22 17:48:05 [464/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta10000_seed32_0.7.csv (248 s)
+2026-11-22 17:48:06 [465/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_0.5.csv (251 s)
+2026-11-22 17:48:06 [466/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_quantile.csv
+2026-11-22 17:48:06 [467/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_adaptive.csv
+2026-11-22 17:48:06 [468/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_mean.csv
+2026-11-22 17:48:06 [469/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_dcop.csv
+2026-11-22 17:48:06 [470/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_standard.csv
+2026-11-22 17:48:06 [471/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_restart.csv
+2026-11-22 17:48:06 [472/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed98_1.csv (250 s)
+2026-11-22 17:48:07 [473/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.8.csv (246 s)
+2026-11-22 17:48:09 [474/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.9.csv (246 s)
+2026-11-22 17:48:09 [475/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.7.csv (246 s)
+2026-11-22 17:48:09 [476/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.4.csv (248 s)
+2026-11-22 17:48:09 [477/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.7.csv (252 s)
+2026-11-22 17:48:09 [478/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.1.csv (253 s)
+2026-11-22 17:48:09 [479/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.3.csv (249 s)
+2026-11-22 17:48:10 [480/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta10000_seed32_0.5.csv (249 s)
+2026-11-22 17:48:10 [481/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_1.csv (247 s)
+2026-11-22 17:48:10 [482/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_quantile.csv
+2026-11-22 17:48:10 [483/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_adaptive.csv
+2026-11-22 17:48:10 [484/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_mean.csv
+2026-11-22 17:48:10 [485/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_dcop.csv
+2026-11-22 17:48:10 [486/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_standard.csv
+2026-11-22 17:48:10 [487/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_restart.csv
+2026-11-22 17:48:10 [488/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed98_0.5.csv (254 s)
+2026-11-22 17:48:11 [489/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.5.csv (249 s)
+2026-11-22 17:48:12 [490/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta10000_seed32_0.3.csv (251 s)
+2026-11-22 17:49:18 [491/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.7.csv (156 s)
+2026-11-22 17:49:21 [492/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.1.csv (158 s)
+2026-11-22 17:49:24 [493/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.6.csv (159 s)
+2026-11-22 17:49:24 [494/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.7.csv (158 s)
+2026-11-22 17:49:25 [495/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.2.csv (161 s)
+2026-11-22 17:49:25 [496/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.9.csv (162 s)
+2026-11-22 17:49:26 [497/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.1.csv (156 s)
+2026-11-22 17:49:26 [498/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_quantile.csv
+2026-11-22 17:49:26 [499/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_adaptive.csv
+2026-11-22 17:49:26 [500/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_mean.csv
+2026-11-22 17:49:26 [501/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_dcop.csv
+2026-11-22 17:49:26 [502/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_standard.csv
+2026-11-22 17:49:26 [503/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_restart.csv
+2026-11-22 17:49:26 [504/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_1.csv (164 s)
+2026-11-22 17:49:27 [505/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.1.csv (161 s)
+2026-11-22 17:49:27 [506/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.1.csv (159 s)
+2026-11-22 17:49:28 [507/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.7.csv (157 s)
+2026-11-22 17:49:28 [508/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.4.csv (163 s)
+2026-11-22 17:49:28 [509/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.3.csv (161 s)
+2026-11-22 17:49:28 [510/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.9.csv (158 s)
+2026-11-22 17:49:29 [511/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.3.csv (160 s)
+2026-11-22 17:49:29 [512/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.6.csv (158 s)
+2026-11-22 17:49:29 [513/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_1.csv (163 s)
+2026-11-22 17:49:29 [514/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_quantile.csv
+2026-11-22 17:49:29 [515/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_adaptive.csv
+2026-11-22 17:49:29 [516/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_mean.csv
+2026-11-22 17:49:29 [517/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_dcop.csv
+2026-11-22 17:49:29 [518/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_standard.csv
+2026-11-22 17:49:29 [519/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_restart.csv
+2026-11-22 17:49:29 [520/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.2.csv (163 s)
+2026-11-22 17:49:30 [521/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.3.csv (165 s)
+2026-11-22 17:49:30 [522/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.2.csv (161 s)
+2026-11-22 17:49:31 [523/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.4.csv (164 s)
+2026-11-22 17:49:31 [524/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.4.csv (162 s)
+2026-11-22 17:49:31 [525/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.8.csv (165 s)
+2026-11-22 17:49:31 [526/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.5.csv (162 s)
+2026-11-22 17:49:31 [527/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.8.csv (160 s)
+2026-11-22 17:49:32 [528/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.2.csv (159 s)
+2026-11-22 17:49:32 [529/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.9.csv (164 s)
+2026-11-22 17:49:32 [530/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_quantile.csv
+2026-11-22 17:49:32 [531/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_adaptive.csv
+2026-11-22 17:49:32 [532/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_mean.csv
+2026-11-22 17:49:32 [533/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_dcop.csv
+2026-11-22 17:49:32 [534/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_standard.csv
+2026-11-22 17:49:32 [535/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_restart.csv
+2026-11-22 17:49:32 [536/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.1.csv (160 s)
+2026-11-22 17:49:32 [537/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.7.csv (163 s)
+2026-11-22 17:49:33 [538/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed30_0.8.csv (171 s)
+2026-11-22 17:49:33 [539/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.9.csv (161 s)
+2026-11-22 17:49:33 [540/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.7.csv (165 s)
+2026-11-22 17:49:33 [541/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.8.csv (163 s)
+2026-11-22 17:49:33 [542/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.2.csv (163 s)
+2026-11-22 17:49:33 [543/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.5.csv (168 s)
+2026-11-22 17:49:34 [544/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.6.csv (166 s)
+2026-11-22 17:49:34 [545/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.5.csv (164 s)
+2026-11-22 17:49:34 [546/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_quantile.csv
+2026-11-22 17:49:34 [547/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_adaptive.csv
+2026-11-22 17:49:34 [548/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_mean.csv
+2026-11-22 17:49:34 [549/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_dcop.csv
+2026-11-22 17:49:34 [550/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_standard.csv
+2026-11-22 17:49:34 [551/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_restart.csv
+2026-11-22 17:49:34 [552/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.5.csv (161 s)
+2026-11-22 17:49:35 [553/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.8.csv (161 s)
+2026-11-22 17:49:35 [554/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.3.csv (162 s)
+2026-11-22 17:49:35 [555/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed30_0.9.csv (169 s)
+2026-11-22 17:49:35 [556/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.5.csv (168 s)
+2026-11-22 17:49:35 [557/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_1.csv (166 s)
+2026-11-22 17:49:35 [558/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_0.8.csv (168 s)
+2026-11-22 17:49:35 [559/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.4.csv (165 s)
+2026-11-22 17:49:36 [560/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_0.3.csv (166 s)
+2026-11-22 17:49:37 [561/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed30_1.csv (169 s)
+2026-11-22 17:49:37 [562/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_quantile.csv
+2026-11-22 17:49:37 [563/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_adaptive.csv
+2026-11-22 17:49:37 [564/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_mean.csv
+2026-11-22 17:49:37 [565/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_dcop.csv
+2026-11-22 17:49:37 [566/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_standard.csv
+2026-11-22 17:49:37 [567/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_restart.csv
+2026-11-22 17:49:38 [568/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed2210_1.csv (166 s)
+2026-11-22 17:49:39 [569/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.9.csv (165 s)
+2026-11-22 17:49:40 [570/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.4.csv (167 s)
+2026-11-22 17:49:41 [571/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_1.csv (165 s)
+2026-11-22 17:49:41 [572/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.1.csv (163 s)
+2026-11-22 17:49:42 [573/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.6.csv (168 s)
+2026-11-22 17:49:42 [574/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed2210_0.7.csv (169 s)
+2026-11-22 17:49:44 [575/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed2210_0.6.csv (174 s)
+2026-11-22 17:49:51 [576/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.2.csv (167 s)
+2026-11-22 17:50:21 [577/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.3.csv (162 s)
+2026-11-22 17:50:21 [578/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_quantile.csv
+2026-11-22 17:50:21 [579/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_adaptive.csv
+2026-11-22 17:50:21 [580/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_mean.csv
+2026-11-22 17:50:21 [581/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_dcop.csv
+2026-11-22 17:50:21 [582/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_standard.csv
+2026-11-22 17:50:21 [583/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_restart.csv
+2026-11-22 17:50:25 [584/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.5.csv (162 s)
+2026-11-22 17:50:27 [585/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.4.csv (166 s)
+2026-11-22 17:50:30 [586/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.4.csv (158 s)
+2026-11-22 17:50:30 [587/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_1.csv (156 s)
+2026-11-22 17:50:30 [588/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.6.csv (165 s)
+2026-11-22 17:50:30 [589/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.6.csv (158 s)
+2026-11-22 17:50:30 [590/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.7.csv (158 s)
+2026-11-22 17:50:31 [591/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.1.csv (161 s)
+2026-11-22 17:50:32 [592/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.5.csv (160 s)
+2026-11-22 17:50:32 [593/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.9.csv (163 s)
+2026-11-22 17:50:32 [594/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_quantile.csv
+2026-11-22 17:50:32 [595/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_adaptive.csv
+2026-11-22 17:50:32 [596/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_mean.csv
+2026-11-22 17:50:32 [597/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_dcop.csv
+2026-11-22 17:50:32 [598/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_standard.csv
+2026-11-22 17:50:32 [599/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_restart.csv
+2026-11-22 17:50:32 [600/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.8.csv (160 s)
+2026-11-22 17:50:32 [601/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.2.csv (162 s)
+2026-11-22 17:50:33 [602/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.2.csv (158 s)
+2026-11-22 17:50:33 [603/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.3.csv (162 s)
+2026-11-22 17:50:35 [604/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed98_0.9.csv (162 s)
+2026-11-22 17:50:36 [605/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_1.csv (159 s)
+2026-11-22 17:50:36 [606/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_1.csv (166 s)
+2026-11-22 17:50:36 [607/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.5.csv (160 s)
+2026-11-22 17:50:37 [608/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.7.csv (171 s)
+2026-11-22 17:50:37 [609/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.9.csv (158 s)
+2026-11-22 17:50:37 [610/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_quantile.csv
+2026-11-22 17:50:37 [611/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_adaptive.csv
+2026-11-22 17:50:37 [612/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_mean.csv
+2026-11-22 17:50:37 [613/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_dcop.csv
+2026-11-22 17:50:37 [614/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_standard.csv
+2026-11-22 17:50:37 [615/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_restart.csv
+2026-11-22 17:50:37 [616/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed2210_0.8.csv (169 s)
+2026-11-22 17:50:38 [617/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.4.csv (162 s)
+2026-11-22 17:50:38 [618/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.6.csv (161 s)
+2026-11-22 17:50:38 [619/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.1.csv (163 s)
+2026-11-22 17:50:38 [620/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.8.csv (161 s)
+2026-11-22 17:50:39 [621/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.3.csv (164 s)
+2026-11-22 17:50:39 [622/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.9.csv (162 s)
+2026-11-22 17:50:39 [623/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.2.csv (158 s)
+2026-11-22 17:50:40 [624/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.3.csv (162 s)
+2026-11-22 17:50:41 [625/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.4.csv (163 s)
+2026-11-22 17:50:41 [626/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_quantile.csv
+2026-11-22 17:50:41 [627/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_adaptive.csv
+2026-11-22 17:50:41 [628/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_mean.csv
+2026-11-22 17:50:41 [629/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_dcop.csv
+2026-11-22 17:50:41 [630/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_standard.csv
+2026-11-22 17:50:41 [631/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_restart.csv
+2026-11-22 17:50:41 [632/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.7.csv (163 s)
+2026-11-22 17:50:41 [633/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.6.csv (163 s)
+2026-11-22 17:50:42 [634/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.8.csv (163 s)
+2026-11-22 17:50:42 [635/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed98_0.7.csv (165 s)
+2026-11-22 17:50:42 [636/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.3.csv (158 s)
+2026-11-22 17:50:43 [637/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.2.csv (157 s)
+2026-11-22 17:50:43 [638/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.4.csv (161 s)
+2026-11-22 17:50:44 [639/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.2.csv (166 s)
+2026-11-22 17:50:44 [640/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_1.csv (159 s)
+2026-11-22 17:50:45 [641/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.1.csv (162 s)
+2026-11-22 17:50:45 [642/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_quantile.csv
+2026-11-22 17:50:45 [643/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_adaptive.csv
+2026-11-22 17:50:45 [644/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_mean.csv
+2026-11-22 17:50:45 [645/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_dcop.csv
+2026-11-22 17:50:45 [646/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_standard.csv
+2026-11-22 17:50:45 [647/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_restart.csv
+2026-11-22 17:50:46 [648/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.1.csv (168 s)
+2026-11-22 17:50:46 [649/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.2.csv (162 s)
+2026-11-22 17:50:46 [650/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.5.csv (161 s)
+2026-11-22 17:50:46 [651/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.3.csv (158 s)
+2026-11-22 17:50:46 [652/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.3.csv (164 s)
+2026-11-22 17:50:46 [653/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.1.csv (167 s)
+2026-11-22 17:50:47 [654/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_1.csv (168 s)
+2026-11-22 17:50:47 [655/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.8.csv (162 s)
+2026-11-22 17:50:48 [656/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed98_0.5.csv (170 s)
+2026-11-22 17:50:49 [657/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.5.csv (160 s)
+2026-11-22 17:50:49 [658/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_quantile.csv
+2026-11-22 17:50:49 [659/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_adaptive.csv
+2026-11-22 17:50:49 [660/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_mean.csv
+2026-11-22 17:50:49 [661/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_dcop.csv
+2026-11-22 17:50:49 [662/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_standard.csv
+2026-11-22 17:50:49 [663/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_restart.csv
+2026-11-22 17:50:49 [664/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.6.csv (166 s)
+2026-11-22 17:50:49 [665/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.8.csv (166 s)
+2026-11-22 17:50:49 [666/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_1.csv (166 s)
+2026-11-22 17:50:49 [667/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.9.csv (164 s)
+2026-11-22 17:50:50 [668/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.4.csv (166 s)
+2026-11-22 17:50:50 [669/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.9.csv (161 s)
+2026-11-22 17:50:51 [670/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.6.csv (166 s)
+2026-11-22 17:50:51 [671/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.4.csv (162 s)
+2026-11-22 17:50:51 [672/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.1.csv (161 s)
+2026-11-22 17:50:51 [673/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.9.csv (168 s)
+2026-11-22 17:50:51 [674/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_quantile.csv
+2026-11-22 17:50:51 [675/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_adaptive.csv
+2026-11-22 17:50:51 [676/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_mean.csv
+2026-11-22 17:50:51 [677/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_dcop.csv
+2026-11-22 17:50:51 [678/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_standard.csv
+2026-11-22 17:50:51 [679/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_restart.csv
+2026-11-22 17:50:51 [680/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.7.csv (163 s)
+2026-11-22 17:50:52 [681/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.5.csv (170 s)
+2026-11-22 17:50:52 [682/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.4.csv (160 s)
+2026-11-22 17:50:52 [683/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_1.csv (163 s)
+2026-11-22 17:50:53 [684/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.1.csv (167 s)
+2026-11-22 17:50:53 [685/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed98_0.7.csv (170 s)
+2026-11-22 17:50:55 [686/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.8.csv (165 s)
+2026-11-22 17:50:55 [687/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta5000_seed32_0.7.csv (170 s)
+2026-11-22 17:50:56 [688/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.3.csv (165 s)
+2026-11-22 17:50:58 [689/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.2.csv (168 s)
+2026-11-22 17:50:58 [690/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_quantile.csv
+2026-11-22 17:50:58 [691/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_adaptive.csv
+2026-11-22 17:50:58 [692/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_mean.csv
+2026-11-22 17:50:58 [693/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_dcop.csv
+2026-11-22 17:50:58 [694/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_standard.csv
+2026-11-22 17:50:58 [695/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_restart.csv
+2026-11-22 17:51:01 [696/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta5000_seed32_0.6.csv (172 s)
+2026-11-22 17:51:13 [697/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.2.csv (103 s)
+2026-11-22 17:51:13 [698/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.4.csv (103 s)
+2026-11-22 17:51:14 [699/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.8.csv (103 s)
+2026-11-22 17:51:14 [700/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.3.csv (105 s)
+2026-11-22 17:51:15 [701/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.6.csv (104 s)
+2026-11-22 17:51:15 [702/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.1.csv (105 s)
+2026-11-22 17:51:15 [703/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.5.csv (104 s)
+2026-11-22 17:51:15 [704/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_1.csv (103 s)
+2026-11-22 17:51:15 [705/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.2.csv (102 s)
+2026-11-22 17:51:15 [706/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_quantile.csv
+2026-11-22 17:51:15 [707/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_adaptive.csv
+2026-11-22 17:51:15 [708/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_mean.csv
+2026-11-22 17:51:15 [709/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_dcop.csv
+2026-11-22 17:51:15 [710/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_standard.csv
+2026-11-22 17:51:15 [711/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_restart.csv
+2026-11-22 17:51:16 [712/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.7.csv (105 s)
+2026-11-22 17:51:16 [713/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.7.csv (103 s)
+2026-11-22 17:51:17 [714/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.3.csv (104 s)
+2026-11-22 17:51:17 [715/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.1.csv (103 s)
+2026-11-22 17:51:17 [716/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.9.csv (104 s)
+2026-11-22 17:51:17 [717/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.3.csv (103 s)
+2026-11-22 17:51:18 [718/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed20_0.9.csv (106 s)
+2026-11-22 17:51:18 [719/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.4.csv (105 s)
+2026-11-22 17:51:18 [720/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.8.csv (105 s)
+2026-11-22 17:51:18 [721/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.5.csv (105 s)
+2026-11-22 17:51:18 [722/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_quantile.csv
+2026-11-22 17:51:18 [723/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_adaptive.csv
+2026-11-22 17:51:18 [724/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_mean.csv
+2026-11-22 17:51:18 [725/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.2.csv (104 s)
+2026-11-22 17:51:18 [726/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_dcop.csv
+2026-11-22 17:51:18 [727/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_standard.csv
+2026-11-22 17:51:18 [728/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_restart.csv
+2026-11-22 17:51:18 [729/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.9.csv (103 s)
+2026-11-22 17:51:19 [730/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.6.csv (103 s)
+2026-11-22 17:51:19 [731/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.4.csv (104 s)
+2026-11-22 17:51:19 [732/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.5.csv (104 s)
+2026-11-22 17:51:20 [733/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.7.csv (104 s)
+2026-11-22 17:51:20 [734/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.1.csv (108 s)
+2026-11-22 17:51:20 [735/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_1.csv (106 s)
+2026-11-22 17:51:20 [736/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_0.8.csv (104 s)
+2026-11-22 17:51:20 [737/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed20_0.6.csv (107 s)
+2026-11-22 17:51:20 [738/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_quantile.csv
+2026-11-22 17:51:20 [739/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_adaptive.csv
+2026-11-22 17:51:20 [740/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_mean.csv
+2026-11-22 17:51:20 [741/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_dcop.csv
+2026-11-22 17:51:20 [742/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_standard.csv
+2026-11-22 17:51:20 [743/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_restart.csv
+2026-11-22 17:51:22 [744/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.1.csv (105 s)
+2026-11-22 17:51:23 [745/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.4.csv (103 s)
+2026-11-22 17:51:24 [746/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed20_1.csv (107 s)
+2026-11-22 17:51:24 [747/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.2.csv (106 s)
+2026-11-22 17:51:25 [748/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.3.csv (105 s)
+2026-11-22 17:51:25 [749/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.5.csv (104 s)
+2026-11-22 17:51:25 [750/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.7.csv (103 s)
+2026-11-22 17:51:26 [751/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.6.csv (105 s)
+2026-11-22 17:51:27 [752/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.8.csv (105 s)
+2026-11-22 17:51:29 [753/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_0.9.csv (105 s)
+2026-11-22 17:51:29 [754/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_quantile.csv
+2026-11-22 17:51:29 [755/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_adaptive.csv
+2026-11-22 17:51:29 [756/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_mean.csv
+2026-11-22 17:51:29 [757/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_dcop.csv
+2026-11-22 17:51:29 [758/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_standard.csv
+2026-11-22 17:51:29 [759/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_restart.csv
+2026-11-22 17:51:37 [760/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed20_1.csv (105 s)
+2026-11-22 17:51:58 [761/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.6.csv (157 s)
+2026-11-22 17:52:03 [762/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.9.csv (158 s)
+2026-11-22 17:52:04 [763/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.5.csv (165 s)
+2026-11-22 17:52:06 [764/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.6.csv (158 s)
+2026-11-22 17:52:06 [765/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.7.csv (162 s)
+2026-11-22 17:52:06 [766/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.1.csv (105 s)
+2026-11-22 17:52:06 [767/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.1.csv (160 s)
+2026-11-22 17:52:08 [768/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.4.csv (160 s)
+2026-11-22 17:52:08 [769/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.2.csv (162 s)
+2026-11-22 17:52:08 [770/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_quantile.csv
+2026-11-22 17:52:08 [771/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_adaptive.csv
+2026-11-22 17:52:08 [772/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_mean.csv
+2026-11-22 17:52:08 [773/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_dcop.csv
+2026-11-22 17:52:08 [774/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_standard.csv
+2026-11-22 17:52:08 [775/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_restart.csv
+2026-11-22 17:52:09 [776/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.8.csv (160 s)
+2026-11-22 17:52:09 [777/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_1.csv (164 s)
+2026-11-22 17:52:10 [778/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta5000_seed32_0.8.csv (166 s)
+2026-11-22 17:52:11 [779/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.2.csv (105 s)
+2026-11-22 17:52:12 [780/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.7.csv (102 s)
+2026-11-22 17:52:13 [781/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.3.csv (106 s)
+2026-11-22 17:52:13 [782/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.7.csv (165 s)
+2026-11-22 17:52:13 [783/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_1.csv (165 s)
+2026-11-22 17:52:14 [784/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.8.csv (104 s)
+2026-11-22 17:52:15 [785/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.5.csv (167 s)
+2026-11-22 17:52:15 [786/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_quantile.csv
+2026-11-22 17:52:15 [787/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_adaptive.csv
+2026-11-22 17:52:15 [788/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_mean.csv
+2026-11-22 17:52:15 [789/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_dcop.csv
+2026-11-22 17:52:15 [790/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_standard.csv
+2026-11-22 17:52:15 [791/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_restart.csv
+2026-11-22 17:52:15 [792/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.6.csv (105 s)
+2026-11-22 17:52:15 [793/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.9.csv (166 s)
+2026-11-22 17:52:15 [794/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta5000_seed32_0.3.csv (168 s)
+2026-11-22 17:52:15 [795/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_1.csv (104 s)
+2026-11-22 17:52:16 [796/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.2.csv (104 s)
+2026-11-22 17:52:16 [797/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.4.csv (103 s)
+2026-11-22 17:52:16 [798/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.4.csv (107 s)
+2026-11-22 17:52:16 [799/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.3.csv (104 s)
+2026-11-22 17:52:17 [800/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.9.csv (106 s)
+2026-11-22 17:52:18 [801/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed30_0.5.csv (108 s)
+2026-11-22 17:52:18 [802/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_quantile.csv
+2026-11-22 17:52:18 [803/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_adaptive.csv
+2026-11-22 17:52:18 [804/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_mean.csv
+2026-11-22 17:52:18 [805/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_dcop.csv
+2026-11-22 17:52:18 [806/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_standard.csv
+2026-11-22 17:52:18 [807/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_restart.csv
+2026-11-22 17:52:19 [808/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.1.csv (107 s)
+2026-11-22 17:52:20 [809/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.7.csv (104 s)
+2026-11-22 17:52:20 [810/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.5.csv (107 s)
+2026-11-22 17:52:20 [811/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.4.csv (102 s)
+2026-11-22 17:52:21 [812/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.6.csv (106 s)
+2026-11-22 17:52:22 [813/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.9.csv (105 s)
+2026-11-22 17:52:22 [814/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.2.csv (104 s)
+2026-11-22 17:52:22 [815/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.1.csv (105 s)
+2026-11-22 17:52:23 [816/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_0.8.csv (107 s)
+2026-11-22 17:52:23 [817/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.6.csv (105 s)
+2026-11-22 17:52:23 [818/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_quantile.csv
+2026-11-22 17:52:23 [819/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_adaptive.csv
+2026-11-22 17:52:23 [820/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_mean.csv
+2026-11-22 17:52:23 [821/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_dcop.csv
+2026-11-22 17:52:23 [822/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_standard.csv
+2026-11-22 17:52:23 [823/960] skipped runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_restart.csv
+2026-11-22 17:52:23 [824/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.5.csv (105 s)
+2026-11-22 17:52:24 [825/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.7.csv (105 s)
+2026-11-22 17:52:25 [826/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.8.csv (105 s)
+2026-11-22 17:52:25 [827/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_1.csv (105 s)
+2026-11-22 17:52:25 [828/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.9.csv (105 s)
+2026-11-22 17:52:25 [829/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed30_1.csv (108 s)
+2026-11-22 17:52:25 [830/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.1.csv (104 s)
+2026-11-22 17:52:26 [831/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed30_0.3.csv (108 s)
+2026-11-22 17:52:26 [832/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.4.csv (104 s)
+2026-11-22 17:52:26 [833/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.3.csv (104 s)
+2026-11-22 17:52:26 [834/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.6.csv (104 s)
+2026-11-22 17:52:27 [835/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.5.csv (105 s)
+2026-11-22 17:52:28 [836/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.7.csv (105 s)
+2026-11-22 17:52:28 [837/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_1.csv (104 s)
+2026-11-22 17:52:28 [838/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.2.csv (107 s)
+2026-11-22 17:52:29 [839/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.9.csv (105 s)
+2026-11-22 17:52:30 [840/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed30_0.8.csv (107 s)
+2026-11-22 17:52:31 [841/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.5.csv (105 s)
+2026-11-22 17:52:31 [842/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.3.csv (105 s)
+2026-11-22 17:52:31 [843/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.1.csv (106 s)
+2026-11-22 17:52:32 [844/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.6.csv (105 s)
+2026-11-22 17:52:32 [845/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.2.csv (106 s)
+2026-11-22 17:52:32 [846/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.7.csv (106 s)
+2026-11-22 17:52:33 [847/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.8.csv (106 s)
+2026-11-22 17:52:33 [848/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.4.csv (107 s)
+2026-11-22 17:52:34 [849/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_0.9.csv (107 s)
+2026-11-22 17:52:34 [850/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.5.csv (105 s)
+2026-11-22 17:52:35 [851/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.1.csv (106 s)
+2026-11-22 17:52:35 [852/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.4.csv (106 s)
+2026-11-22 17:52:35 [853/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.6.csv (105 s)
+2026-11-22 17:52:35 [854/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.3.csv (106 s)
+2026-11-22 17:52:35 [855/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.7.csv (105 s)
+2026-11-22 17:52:36 [856/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed2210_1.csv (107 s)
+2026-11-22 17:52:36 [857/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.2.csv (107 s)
+2026-11-22 17:52:37 [858/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.5.csv (104 s)
+2026-11-22 17:52:37 [859/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.2.csv (106 s)
+2026-11-22 17:52:37 [860/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.3.csv (105 s)
+2026-11-22 17:52:38 [861/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.6.csv (105 s)
+2026-11-22 17:52:38 [862/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.9.csv (107 s)
+2026-11-22 17:52:38 [863/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.4.csv (106 s)
+2026-11-22 17:52:39 [864/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_1.csv (108 s)
+2026-11-22 17:52:40 [865/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.9.csv (105 s)
+2026-11-22 17:52:40 [866/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed2210_0.8.csv (109 s)
+2026-11-22 17:52:41 [867/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.7.csv (108 s)
+2026-11-22 17:52:41 [868/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.1.csv (110 s)
+2026-11-22 17:52:42 [869/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_0.8.csv (107 s)
+2026-11-22 17:52:43 [870/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed2210_1.csv (106 s)
+2026-11-22 17:52:46 [871/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.1.csv (108 s)
+2026-11-22 17:52:47 [872/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.2.csv (106 s)
+2026-11-22 17:52:58 [873/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.3.csv (104 s)
+2026-11-22 17:52:58 [874/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.5.csv (104 s)
+2026-11-22 17:52:58 [875/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.4.csv (105 s)
+2026-11-22 17:52:58 [876/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.1.csv (103 s)
+2026-11-22 17:52:59 [877/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.9.csv (104 s)
+2026-11-22 17:53:00 [878/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.6.csv (105 s)
+2026-11-22 17:53:00 [879/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.2.csv (103 s)
+2026-11-22 17:53:00 [880/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.3.csv (104 s)
+2026-11-22 17:53:00 [881/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.7.csv (105 s)
+2026-11-22 17:53:00 [882/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.7.csv (103 s)
+2026-11-22 17:53:01 [883/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.8.csv (103 s)
+2026-11-22 17:53:01 [884/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_1.csv (106 s)
+2026-11-22 17:53:01 [885/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed2210_0.8.csv (106 s)
+2026-11-22 17:53:01 [886/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.6.csv (103 s)
+2026-11-22 17:53:02 [887/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.4.csv (105 s)
+2026-11-22 17:53:03 [888/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.5.csv (105 s)
+2026-11-22 17:53:03 [889/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.6.csv (104 s)
+2026-11-22 17:53:03 [890/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_0.9.csv (105 s)
+2026-11-22 17:53:03 [891/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.3.csv (105 s)
+2026-11-22 17:53:03 [892/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.1.csv (105 s)
+2026-11-22 17:53:03 [893/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed98_1.csv (105 s)
+2026-11-22 17:53:03 [894/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.4.csv (105 s)
+2026-11-22 17:53:03 [895/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.2.csv (105 s)
+2026-11-22 17:53:04 [896/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.8.csv (104 s)
+2026-11-22 17:53:04 [897/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.9.csv (104 s)
+2026-11-22 17:53:04 [898/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.5.csv (105 s)
+2026-11-22 17:53:04 [899/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_1.csv (104 s)
+2026-11-22 17:53:05 [900/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed98_0.7.csv (105 s)
+2026-11-22 17:53:08 [901/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.3.csv (105 s)
+2026-11-22 17:53:08 [902/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.1.csv (108 s)
+2026-11-22 17:53:09 [903/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.2.csv (106 s)
+2026-11-22 17:53:09 [904/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.6.csv (104 s)
+2026-11-22 17:53:09 [905/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.7.csv (104 s)
+2026-11-22 17:53:10 [906/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.5.csv (106 s)
+2026-11-22 17:53:11 [907/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.9.csv (104 s)
+2026-11-22 17:53:11 [908/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.8.csv (105 s)
+2026-11-22 17:53:11 [909/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_0.4.csv (108 s)
+2026-11-22 17:53:13 [910/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed98_1.csv (105 s)
+2026-11-22 17:53:15 [911/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.1.csv (106 s)
+2026-11-22 17:53:23 [912/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.2.csv (106 s)
+2026-11-22 17:53:43 [913/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.3.csv (105 s)
+2026-11-22 17:53:47 [914/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.4.csv (105 s)
+2026-11-22 17:53:50 [915/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.5.csv (106 s)
+2026-11-22 17:53:50 [916/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.6.csv (104 s)
+2026-11-22 17:53:50 [917/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.8.csv (104 s)
+2026-11-22 17:53:51 [918/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.9.csv (104 s)
+2026-11-22 17:53:53 [919/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_0.7.csv (107 s)
+2026-11-22 17:53:53 [920/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.1.csv (105 s)
+2026-11-22 17:53:53 [921/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.3.csv (104 s)
+2026-11-22 17:53:54 [922/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.2.csv (105 s)
+2026-11-22 17:53:54 [923/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed98_1.csv (106 s)
+2026-11-22 17:53:56 [924/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.4.csv (106 s)
+2026-11-22 17:53:57 [925/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.5.csv (106 s)
+2026-11-22 17:53:57 [926/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.6.csv (104 s)
+2026-11-22 17:53:58 [927/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.9.csv (105 s)
+2026-11-22 17:53:59 [928/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.7.csv (106 s)
+2026-11-22 17:53:59 [929/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.2.csv (104 s)
+2026-11-22 17:54:00 [930/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_1.csv (105 s)
+2026-11-22 17:54:00 [931/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.1.csv (105 s)
+2026-11-22 17:54:00 [932/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.4.csv (105 s)
+2026-11-22 17:54:00 [933/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps0.5_beta1000_seed32_0.8.csv (107 s)
+2026-11-22 17:54:01 [934/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.8.csv (104 s)
+2026-11-22 17:54:01 [935/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.3.csv (106 s)
+2026-11-22 17:54:01 [936/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.6.csv (106 s)
+2026-11-22 17:54:02 [937/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.5.csv (106 s)
+2026-11-22 17:54:03 [938/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.7.csv (107 s)
+2026-11-22 17:54:04 [939/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_0.9.csv (107 s)
+2026-11-22 17:54:04 [940/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.1.csv (106 s)
+2026-11-22 17:54:05 [941/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.2.csv (106 s)
+2026-11-22 17:54:05 [942/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_1_deadlines_eps1_beta1000_seed32_1.csv (107 s)
+2026-11-22 17:54:05 [943/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.5.csv (105 s)
+2026-11-22 17:54:05 [944/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.4.csv (105 s)
+2026-11-22 17:54:06 [945/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.3.csv (106 s)
+2026-11-22 17:54:07 [946/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.8.csv (105 s)
+2026-11-22 17:54:07 [947/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.7.csv (105 s)
+2026-11-22 17:54:07 [948/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.6.csv (106 s)
+2026-11-22 17:54:08 [949/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_0.9.csv (105 s)
+2026-11-22 17:54:08 [950/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.2.csv (105 s)
+2026-11-22 17:54:09 [951/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps0.5_beta1000_seed32_1.csv (106 s)
+2026-11-22 17:54:09 [952/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.1.csv (106 s)
+2026-11-22 17:54:10 [953/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.6.csv (105 s)
+2026-11-22 17:54:10 [954/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.4.csv (106 s)
+2026-11-22 17:54:11 [955/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_1.csv (105 s)
+2026-11-22 17:54:11 [956/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.5.csv (106 s)
+2026-11-22 17:54:11 [957/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.3.csv (107 s)
+2026-11-22 17:54:11 [958/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.8.csv (106 s)
+2026-11-22 17:54:12 [959/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.9.csv (107 s)
+2026-11-22 17:54:12 [960/960] wrote runs/small-budget/small_budget_pfsp/tai50_20_8_deadlines_eps1_beta1000_seed32_0.7.csv (107 s)
+2026-11-22 17:54:12 finished
