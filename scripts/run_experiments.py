@@ -73,8 +73,8 @@ EXPERIMENTS: Dict[str, dict] = {
     "low_variance_pfsp": {"problem": "pfsp_tardiness", "noise": [0.25], "strategies": METHODS},
     "skewed_cvrp": {"problem": "cvrp", "noise": [0.1], "strategies": METHODS, "skewed": True},
     "skewed_pfsp": {"problem": "pfsp_tardiness", "noise": [0.1], "strategies": METHODS, "skewed": True},
-    "small_budget_cvrp": {"problem": "cvrp", "noise": [0.5, 1], "strategies": METHODS, "betas": SMALL_BETAS},
-    "small_budget_pfsp": {"problem": "pfsp_tardiness", "noise": [0.5, 1], "strategies": METHODS, "betas": SMALL_BETAS},
+    "small_budget_cvrp": {"problem": "cvrp", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES, "betas": SMALL_BETAS},
+    "small_budget_pfsp": {"problem": "pfsp_tardiness", "noise": [0.5, 1], "strategies": METHODS + SINGLE_STRATEGIES, "betas": SMALL_BETAS},
     "tuning_cvrp": {"problem": "cvrp", "instances": ["CMT1"], **TUNING_SPEC},
     "tuning_pfsp": {"problem": "pfsp_tardiness", "instances": ["tai50_20_1_deadlines"], **TUNING_SPEC},
 }

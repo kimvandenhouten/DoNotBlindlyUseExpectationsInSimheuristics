@@ -3,8 +3,8 @@ Writes every results table of the paper as a LaTeX tabular, one .tex file per ta
 
 Costs are shown as the relative gap 100 * (cost - best) / best, in percent, where best is the lowest cost found for the
 same instance, seed and noise level by any method at any budget in the table. The tables of the preliminary check of eta
-and tau show the mean cost and its standard deviation over the seeds. The tables of the small budgets use the best cost
-of the main experiments. Both are only made if their results are present.
+and tau show the mean cost and its standard deviation over the seeds. The tables of the small budgets (results and paired
+t-tests) use the best cost of the main experiments. Both are only made if their results are present.
 
 Usage, from the repository root: python -m scripts.make_tables --results-dir results/revision --out-dir tables
 """
@@ -56,7 +56,7 @@ def mean_with_ci(values: pd.Series) -> str:
     return f"{mean:.2f} [{mean - half_width:.2f}, {mean + half_width:.2f}]"
 
 
-def main_table(df: pd.DataFrame, betas: List[int] = BETAS, single_strategies: bool = True) -> str:
+def main_table(df: pd.DataFrame, betas: List[int] = BETAS) -> str:
     """Mean relative gap with its 95% confidence interval per method and budget, in groups of methods."""
     cells = df.groupby(["strategy", "beta"])["normalized"].apply(mean_with_ci)
     header = "$\\beta$ & " + " & ".join(f"\\textbf{{{budget(beta)}}}" for beta in betas) + " \\\\"
@@ -65,9 +65,7 @@ def main_table(df: pd.DataFrame, betas: List[int] = BETAS, single_strategies: bo
         return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in betas]) + " \\\\" for s in strategies]
 
     lines = ["\\begin{tabular}{" + "l" * (len(betas) + 1) + "}", "\\toprule", header, "\\midrule"]
-    groups = [("quantile methods", QUANTILE_METHODS), ("baseline methods", BASELINES)]
-    if single_strategies:
-        groups.append(("single strategies", SINGLE_STRATEGIES))
+    groups = [("quantile methods", QUANTILE_METHODS), ("baseline methods", BASELINES), ("single strategies", SINGLE_STRATEGIES)]
     for i, (title, strategies) in enumerate(groups):
         lines += [f"\\multicolumn{{{len(betas) + 1}}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
         lines[-1] += "" if i == len(groups) - 1 else " \\hline"
@@ -160,7 +158,8 @@ def make_tables(results_dir: str) -> Dict[str, str]:
             assert (best_small >= best_main.loc[best_small.index]).all(), "a small-budget run beats the main experiments"
             small_normalized = normalize(pd.concat([main, small]), METHODS + SINGLE_STRATEGIES)
             small_normalized = small_normalized[small_normalized["beta"].isin(SMALL_BETAS)]
-            tables[f"small_budget_{problem}"] = main_table(small_normalized, SMALL_BETAS, single_strategies=False)
+            tables[f"small_budget_{problem}"] = main_table(small_normalized, SMALL_BETAS)
+            tables[f"stat_small_budget_{problem}"] = test_table(small_normalized)
 
         tuning_path = os.path.join(results_dir, f"tuning_{problem}.csv")
         if os.path.exists(tuning_path):
