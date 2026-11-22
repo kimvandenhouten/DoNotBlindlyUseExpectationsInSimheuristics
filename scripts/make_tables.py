@@ -3,7 +3,8 @@ Writes every results table of the paper as a LaTeX tabular, one .tex file per ta
 
 Costs are shown as the relative gap 100 * (cost - best) / best, in percent, where best is the lowest cost found for the
 same instance, seed and noise level by any method at any budget in the table. The tables of the preliminary check of eta
-and tau show the mean cost and its standard deviation over the seeds; they are only made if its results are present.
+and tau show the mean cost and its standard deviation over the seeds. The tables of the small budgets use the best cost
+of the main experiments. Both are only made if their results are present.
 
 Usage, from the repository root: python -m scripts.make_tables --results-dir results/revision --out-dir tables
 """
@@ -20,6 +21,7 @@ import scipy.stats as stats
 # The seeds and budgets of the experiments in scripts/run_experiments.py
 SEEDS = {"cvrp": [20, 30, 2210, 98, 32], "pfsp": [20, 30, 2210, 98, 32]}
 BETAS = [50000, 100000, 150000, 200000]
+SMALL_BETAS = [1000, 5000, 10000]
 SINGLE_STRATEGIES = ["0.1", "0.2", "0.3", "0.4", "0.5", "0.6", "0.7", "0.8", "0.9", "1"]
 # The order of the rows in the tables: first the quantile methods, then the baselines
 QUANTILE_METHODS = ["quantile", "adaptive"]
@@ -33,11 +35,11 @@ def budget(beta: int, math: bool = False) -> str:
     return f"{beta:,}".replace(",", "{,}" if math else ",")
 
 
-def load(results_dir: str, file: str, problem: str, noise_levels: List[float]) -> pd.DataFrame:
+def load(results_dir: str, file: str, problem: str, noise_levels: List[float], betas: List[int] = BETAS) -> pd.DataFrame:
     df = pd.read_csv(os.path.join(results_dir, f"{file}_{problem}.csv"), index_col=0)
     df["strategy"] = df["strategy"].astype(str)
     df.loc[df["method"] == "random_restart", "strategy"] = "restart"
-    return df[df["seed"].isin(SEEDS[problem]) & df["var_factor"].isin(noise_levels) & df["beta"].isin(BETAS)]
+    return df[df["seed"].isin(SEEDS[problem]) & df["var_factor"].isin(noise_levels) & df["beta"].isin(betas)]
 
 
 def normalize(df: pd.DataFrame, strategies: List[str]) -> pd.DataFrame:
@@ -54,21 +56,20 @@ def mean_with_ci(values: pd.Series) -> str:
     return f"{mean:.2f} [{mean - half_width:.2f}, {mean + half_width:.2f}]"
 
 
-def main_table(df: pd.DataFrame) -> str:
+def main_table(df: pd.DataFrame, betas: List[int] = BETAS, single_strategies: bool = True) -> str:
+    """Mean relative gap with its 95% confidence interval per method and budget, in groups of methods."""
     cells = df.groupby(["strategy", "beta"])["normalized"].apply(mean_with_ci)
-    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{budget(beta)}}}" for beta in BETAS) + " \\\\"
+    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{budget(beta)}}}" for beta in betas) + " \\\\"
 
     def rows(strategies: List[str]) -> List[str]:
-        return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in BETAS]) + " \\\\" for s in strategies]
+        return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in betas]) + " \\\\" for s in strategies]
 
-    lines = ["\\begin{tabular}{lllll}", "\\toprule", header, "\\midrule"]
-    groups = [
-        ("quantile methods", QUANTILE_METHODS),
-        ("baseline methods", BASELINES),
-        ("single strategies", SINGLE_STRATEGIES),
-    ]
+    lines = ["\\begin{tabular}{" + "l" * (len(betas) + 1) + "}", "\\toprule", header, "\\midrule"]
+    groups = [("quantile methods", QUANTILE_METHODS), ("baseline methods", BASELINES)]
+    if single_strategies:
+        groups.append(("single strategies", SINGLE_STRATEGIES))
     for i, (title, strategies) in enumerate(groups):
-        lines += [f"\\multicolumn{{5}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
+        lines += [f"\\multicolumn{{{len(betas) + 1}}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
         lines[-1] += "" if i == len(groups) - 1 else " \\hline"
     return "\n".join(lines + ["\\bottomrule", "\\end{tabular}"]) + "\n"
 
@@ -149,6 +150,17 @@ def make_tables(results_dir: str) -> Dict[str, str]:
 
         skewed = normalize(load(results_dir, "experiments_skewed", problem, [0.1]), METHODS)
         tables[f"skewness_{problem}_0.1"] = costs_table(skewed, [0.1])
+
+        # The small budgets use the best cost of the main experiments, so that their gaps are comparable with the main
+        # table; the check makes sure that no small-budget run finds a lower cost, which would change that best cost
+        if os.path.exists(os.path.join(results_dir, f"experiments_small_budget_{problem}.csv")):
+            small = load(results_dir, "experiments_small_budget", problem, [0.5, 1], SMALL_BETAS)
+            groups = ["instance", "seed", "var_factor"]
+            best_main, best_small = main.groupby(groups)["best_scop"].min(), small.groupby(groups)["best_scop"].min()
+            assert (best_small >= best_main.loc[best_small.index]).all(), "a small-budget run beats the main experiments"
+            small_normalized = normalize(pd.concat([main, small]), METHODS + SINGLE_STRATEGIES)
+            small_normalized = small_normalized[small_normalized["beta"].isin(SMALL_BETAS)]
+            tables[f"small_budget_{problem}"] = main_table(small_normalized, SMALL_BETAS, single_strategies=False)
 
         tuning_path = os.path.join(results_dir, f"tuning_{problem}.csv")
         if os.path.exists(tuning_path):

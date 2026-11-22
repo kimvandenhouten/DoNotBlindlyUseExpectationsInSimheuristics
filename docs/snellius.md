@@ -96,7 +96,8 @@ uv run python -m scripts.run_experiments compare --label repro --experiment low_
 Submit each experiment under the same label; the trial runs are then skipped. All experiments can run at the same time, as separate jobs.
 
 ```bash
-for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp; do
+for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp \
+         small_budget_cvrp small_budget_pfsp; do
     sbatch --array=0 --export=ALL,LABEL=repro,EXPERIMENT=$e scripts/snellius_job.sh
 done
 ```
@@ -108,7 +109,8 @@ A job that hit the time limit or failed can be submitted again with the same com
 When `status` shows all runs as done:
 
 ```bash
-for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp; do
+for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp \
+         small_budget_cvrp small_budget_pfsp; do
     uv run python -m scripts.run_experiments merge --label repro --experiment $e
     uv run python -m scripts.run_experiments compare --label repro --experiment $e
 done

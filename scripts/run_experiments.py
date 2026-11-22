@@ -2,8 +2,8 @@
 Runs the experiments of the paper in parallel, one result file per run, and merges them into the result CSVs.
 
 The run grids and configurations are those behind the results tables of the paper (main experiments, lower variance,
-skewness, each including restart) and the preliminary check of eta and tau in its appendix. Each run is seeded
-through its own configuration, so results do not depend on the order or the number of parallel workers.
+skewness, small budgets, each including restart) and the preliminary check of eta and tau in its appendix. Each run is
+seeded through its own configuration, so results do not depend on the order or the number of parallel workers.
 
 Every set of runs gets a label (for instance the phase of the revision it belongs to), which keeps the run files, merged
 results and logs of different code versions apart: runs/<label>/, results_new/<label>/ and logs/<label>/.
@@ -44,6 +44,8 @@ from src.solvers.pfsp_solver import PFSPSolver
 SEEDS = [20, 30, 2210, 98, 32]
 INSTANCES = {"cvrp": ["CMT1", "CMT2"], "pfsp_tardiness": ["tai50_20_1_deadlines", "tai50_20_8_deadlines"]}
 BETAS = [50000, 100000, 150000, 200000]
+# Small budgets, asked for by a reviewer, run with the settings of the main experiments
+SMALL_BETAS = [1000, 5000, 10000]
 SINGLE_STRATEGIES: List[object] = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
 METHODS = ["quantile", "adaptive", "mean", "dcop", "standard", "restart"]
 # Simulation budget per solution and number of iterations without improvement that ends a search (max_iters_no_improv)
@@ -71,6 +73,8 @@ EXPERIMENTS: Dict[str, dict] = {
     "low_variance_pfsp": {"problem": "pfsp_tardiness", "noise": [0.25], "strategies": METHODS},
     "skewed_cvrp": {"problem": "cvrp", "noise": [0.1], "strategies": METHODS, "skewed": True},
     "skewed_pfsp": {"problem": "pfsp_tardiness", "noise": [0.1], "strategies": METHODS, "skewed": True},
+    "small_budget_cvrp": {"problem": "cvrp", "noise": [0.5, 1], "strategies": METHODS, "betas": SMALL_BETAS},
+    "small_budget_pfsp": {"problem": "pfsp_tardiness", "noise": [0.5, 1], "strategies": METHODS, "betas": SMALL_BETAS},
     "tuning_cvrp": {"problem": "cvrp", "instances": ["CMT1"], **TUNING_SPEC},
     "tuning_pfsp": {"problem": "pfsp_tardiness", "instances": ["tai50_20_1_deadlines"], **TUNING_SPEC},
 }
@@ -83,6 +87,8 @@ RESULT_FILES = {
     "low_variance_pfsp": "experiments_low_variance_pfsp.csv",
     "skewed_cvrp": "experiments_skewed_cvrp.csv",
     "skewed_pfsp": "experiments_skewed_pfsp.csv",
+    "small_budget_cvrp": "experiments_small_budget_cvrp.csv",
+    "small_budget_pfsp": "experiments_small_budget_pfsp.csv",
     "tuning_cvrp": "tuning_cvrp.csv",
     "tuning_pfsp": "tuning_pfsp.csv",
 }

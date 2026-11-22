@@ -41,13 +41,15 @@ uv sync --frozen --all-extras --all-groups
 | `main_cvrp`, `main_pfsp` | uniform distributions with ε ∈ {0.5, 1}; the six methods and the single-p strategies | 1,280 each |
 | `low_variance_cvrp`, `low_variance_pfsp` | uniform distributions with ε = 0.25; the six methods | 240 each |
 | `skewed_cvrp`, `skewed_pfsp` | nominal value plus a geometric distribution with λ = 0.1; the six methods | 240 each |
+| `small_budget_cvrp`, `small_budget_pfsp` | as `main_cvrp` and `main_pfsp`, with β ∈ {1,000, 5,000, 10,000}; the six methods | 360 each |
 
-All experiments except the preliminary check use seeds 20, 30, 2210, 98 and 32, two instances per problem and budgets β ∈ {50,000, 100,000, 150,000, 200,000}. They use η = 50 and τ = 50, except τ = 100 for `restart`, as chosen from the preliminary check (`ETA`, `TAU` and `TAU_RESTART` in the runner).
+All experiments except the preliminary check use seeds 20, 30, 2210, 98 and 32 and two instances per problem, and all except the small-budget experiments use budgets β ∈ {50,000, 100,000, 150,000, 200,000}. They use η = 50 and τ = 50, except τ = 100 for `restart`, as chosen from the preliminary check (`ETA`, `TAU` and `TAU_RESTART` in the runner).
 
 The following commands run all experiments, merge them and make the tables:
 
 ```bash
-for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp; do
+for e in tuning_cvrp tuning_pfsp main_cvrp main_pfsp low_variance_cvrp low_variance_pfsp skewed_cvrp skewed_pfsp \
+         small_budget_cvrp small_budget_pfsp; do
     uv run python -m scripts.run_experiments run --label repro --experiment $e
     uv run python -m scripts.run_experiments merge --label repro --experiment $e
     uv run python -m scripts.run_experiments compare --label repro --experiment $e
