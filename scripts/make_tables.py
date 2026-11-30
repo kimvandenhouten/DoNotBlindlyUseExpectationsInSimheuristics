@@ -51,24 +51,29 @@ def normalize(df: pd.DataFrame, strategies: List[str]) -> pd.DataFrame:
 
 
 def mean_with_ci(values: pd.Series) -> str:
+    """The mean and its 95% confidence interval, as two table cells."""
     mean, n = values.mean(), len(values)
     half_width = stats.t.ppf(0.975, n - 1) * values.std() / np.sqrt(n)
-    return f"{mean:.2f} [{mean - half_width:.2f}, {mean + half_width:.2f}]"
+    return f"{mean:.2f} & [{mean - half_width:.2f}, {mean + half_width:.2f}]"
 
 
 def main_table(df: pd.DataFrame, betas: List[int] = BETAS) -> str:
-    """Mean relative gap with its 95% confidence interval per method and budget, in groups of methods."""
+    """Mean relative gap with its 95% confidence interval per method and budget, in groups of methods. Each budget has two
+    columns, one for the mean and one for the interval, so that the numbers are aligned."""
     cells = df.groupby(["strategy", "beta"])["normalized"].apply(mean_with_ci)
-    header = "$\\beta$ & " + " & ".join(f"\\textbf{{{budget(beta)}}}" for beta in betas) + " \\\\"
+    n_columns = 2 * len(betas) + 1
+    header = "$\\beta$ & " + " & ".join(f"\\multicolumn{{2}}{{c}}{{\\textbf{{{budget(beta)}}}}}" for beta in betas) + " \\\\"
+    rules = "".join(f"\\cmidrule(lr){{{2 * k + 2}-{2 * k + 3}}}" for k in range(len(betas)))
+    subheader = " & " + " & ".join("gap & 95\\% CI" for _ in betas) + " \\\\"
 
     def rows(strategies: List[str]) -> List[str]:
         return [" & ".join([MACROS.get(s, s)] + [cells[s, beta] for beta in betas]) + " \\\\" for s in strategies]
 
-    lines = ["\\begin{tabular}{" + "l" * (len(betas) + 1) + "}", "\\toprule", header, "\\midrule"]
+    lines = ["\\begin{tabular}{l" + "rr" * len(betas) + "}", "\\toprule", header, rules, subheader, "\\midrule"]
     groups = [("quantile methods", QUANTILE_METHODS), ("baseline methods", BASELINES), ("single strategies", SINGLE_STRATEGIES)]
     for i, (title, strategies) in enumerate(groups):
-        lines += [f"\\multicolumn{{{len(betas) + 1}}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\hline"] + rows(strategies)
-        lines[-1] += "" if i == len(groups) - 1 else " \\hline"
+        lines += [f"\\multicolumn{{{n_columns}}}{{l}}{{\\textbf{{{title}}}}} \\\\ \\midrule"] + rows(strategies)
+        lines[-1] += "" if i == len(groups) - 1 else " \\midrule"
     return "\n".join(lines + ["\\bottomrule", "\\end{tabular}"]) + "\n"
 
 
@@ -105,8 +110,8 @@ def costs_table(df: pd.DataFrame, noise_levels: List[float], noise_label: Option
 
 
 def tuning_table(df: pd.DataFrame, default: int = 50) -> str:
-    """Mean cost and standard deviation over the seeds per method and budget: first eta varied for mean, then tau varied for
-    each method, with the other parameter at its default. Missing cells are shown as --."""
+    """Mean cost and standard deviation over the seeds per method and budget, in two columns per budget: first eta varied
+    for mean, then tau varied for each method, with the other parameter at its default. Missing cells are shown as --."""
     df = df.copy()
     df["strategy"] = df["strategy"].astype(str)
     df.loc[df["method"] == "random_restart", "strategy"] = "restart"
@@ -115,16 +120,17 @@ def tuning_table(df: pd.DataFrame, default: int = 50) -> str:
 
     def row(label: str, eta: int, tau: int, strategy: str) -> str:
         values = [
-            f"{cells.loc[(eta, tau, strategy, beta), 'mean']:.1f} ({cells.loc[(eta, tau, strategy, beta), 'std']:.1f})"
+            f"{cells.loc[(eta, tau, strategy, beta), 'mean']:.1f} & ({cells.loc[(eta, tau, strategy, beta), 'std']:.1f})"
             if (eta, tau, strategy, beta) in cells.index
-            else "--"
+            else "\\multicolumn{2}{c}{--}"
             for beta in betas
         ]
         return " & ".join([label, MACROS.get(strategy, strategy)] + values) + " \\\\"
 
-    header = "\\textbf{Setting} & \\textbf{Method} & " + " & ".join(f"$\\beta = {budget(beta, math=True)}$" for beta in betas)
+    header = "\\textbf{Setting} & \\textbf{Method} & "
+    header += " & ".join(f"\\multicolumn{{2}}{{c}}{{$\\beta = {budget(beta, math=True)}$}}" for beta in betas)
     header += " \\\\"
-    lines = ["\\begin{tabular}{ll" + "r" * len(betas) + "}", "\\hline", header, "\\hline"]
+    lines = ["\\begin{tabular}{ll" + "rr" * len(betas) + "}", "\\hline", header, "\\hline"]
     settings = cells.index.droplevel("beta").unique()
     lines += [row(f"$\\eta = {eta}$", eta, tau, s) for eta, tau, s in sorted(settings) if tau == default and s == "mean"]
     lines.append("\\hline")
